@@ -88,8 +88,15 @@ DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.sqlite3',
         'NAME': BASE_DIR / 'db.sqlite3',
+    },
+    'user_db': {
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': BASE_DIR / 'user_db.sqlite3',
     }
 }
+
+# Database routing
+DATABASE_ROUTERS = ['igx.routers.DatabaseRouter']
 
 
 # Password validation
