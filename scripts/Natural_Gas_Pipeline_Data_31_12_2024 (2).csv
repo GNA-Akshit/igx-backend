@@ -1,0 +1,37 @@
+nature,length_km,capacity_mmscmd,company,year
+Operational,11007.0,233.2,GAIL,2024
+Operational,2761.0,43.0,GSPL,2024
+Operational,1483.0,85.0,PIL,2024
+Operational,143.0,20.0,IOCL,2024
+Operational,107.0,2.4,AGCL,2024
+Operational,304.0,3.5,RGPL,2024
+Operational,73.0,5.1,GGL,2024
+Operational,42.0,0.7,DFPCL,2024
+Operational,24.0,6.0,ONGC,2024
+Operational,0.0,,GIGL,2024
+Operational,0.0,,GITL,2024
+Operational,0.0,,Others,2024
+Partially commissioned,5062.0,,GAIL,2024
+Partially commissioned,0.0,,GSPL,2024
+Partially commissioned,0.0,,PIL,2024
+Partially commissioned,1080.0,,IOCL,2024
+Partially commissioned,0.0,,AGCL,2024
+Partially commissioned,0.0,,RGPL,2024
+Partially commissioned,0.0,,GGL,2024
+Partially commissioned,0.0,,DFPCL,2024
+Partially commissioned,0.0,,ONGC,2024
+Partially commissioned,1302.0,,GIGL,2024
+Partially commissioned,364.0,,GITL,2024
+Partially commissioned,0.0,,Others,2024
+Under construction,3607.0,26.3,GAIL,2024
+Under construction,100.0,3.0,GSPL,2024
+Under construction,0.0,,PIL,2024
+Under construction,416.0,1.0,IOCL,2024
+Under construction,0.0,,AGCL,2024
+Under construction,0.0,,RGPL,2024
+Under construction,0.0,,GGL,2024
+Under construction,0.0,,DFPCL,2024
+Under construction,0.0,,ONGC,2024
+Under construction,899.0,,GIGL,2024
+Under construction,1737.0,,GITL,2024
+Under construction,2640.0,,Others,2024

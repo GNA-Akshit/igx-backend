@@ -1,0 +1,311 @@
+S.No,GA ID,Geographical Area/ CGD Networks,State/ Union Territory,Authorized CGD Entity,Date of Authorization,PNG Domestic Connections (Nos.) Total MWP Target,PNG Domestic Connections (Nos.)  Pro-Rata Target,PNG Domestic Connections (Nos.) Achievement,CNG Stations (Nos.) Total MWP Target,CNG Stations (Nos.) Pro-Rata Target,CNG Stations (Nos.) Achievement,Pipeline (inch-Km) Total MWP Target,Pipeline (inch-Km) Pro-Rata Target,Pipeline (inch-Km) Achievement,Date
+1,1.01,Dewas,Madhya Pradesh,GAIL Gas Limited,01-06-2009,40000,40000,22787,2,2,6,320.0,320.0,400,31.05.2025
+2,1.02,Kota,Rajasthan,Rajasthan State Gas Limited,01-06-2009,100000,100000,55164,6,6,12,344.0,344.0,357,31.05.2025
+3,1.03,Mathura,Uttar Pradesh,Torrent Gas Limited,11-06-2009,65000,65000,19926,5,5,13,347.0,347.0,397,31.05.2025
+4,1.04,Kakinada,Andhra Pradesh,Bhagyanagar Gas Limited,12-06-2009,50000,50000,66330,9,9,13,622.0,622.0,366,31.05.2025
+5,1.05,Sonipat,Haryana,GAIL Gas Limited,12-06-2009,60000,60000,39570,3,3,28,329.0,329.0,581,31.05.2025
+6,1.06,Meerut,Uttar Pradesh,GAIL Gas Limited,12-06-2009,125000,125000,60759,5,5,22,643.0,643.0,1285,31.05.2025
+7,2.01,Chandigarh,"Chandigarh, Haryana, Punjab & Himachal Pradesh",Indian-Oil Adani Gas Private Limited,08-05-2013,700000,700000,30532,0,0,35,1750.0,1750.0,1767,31.05.2025
+8,2.02,Allahabad,Uttar Pradesh,Indian-Oil Adani Gas Private Limited,08-05-2013,225000,225000,24127,0,0,9,480.0,480.0,534,31.05.2025
+9,2.03,Jhansi,Uttar Pradesh,Central UP Gas Limited,26-02-2014,23706,23706,27399,0,0,10,72.0,72.0,116,31.05.2025
+10,3.01,Jalandhar *,Punjab,Adani Total Gas Limited,06-09-2013,187200,187200,0,0,0,7,23400.0,23400.0,12,31.05.2025
+11,3.02,Bhavnagar,Gujarat,Gujarat Gas Limited,05-03-2014,490000,490000,76573,0,0,41,8986.0,8986.0,581,31.05.2025
+12,3.03,Jamnagar,Gujarat,Gujarat Gas Limited,17-01-2014,368000,368000,58315,0,0,30,12856.0,12856.0,654,31.05.2025
+13,3.04,Kutch (West),Gujarat,Gujarat Gas Limited,19-12-2014,166000,166000,13872,0,0,19,10271.0,10271.0,610,31.05.2025
+14,3.05,Kutch (East)*,Gujarat,Jay Madhok Energy Private Limited led Consortium,12-03-2015,142000,142000,0,0,0,0,44500.0,44500.0,0,31.05.2025
+15,3.06,Ludhiana*,Punjab,Jay Madhok Energy Private Limited led Consortium,25-06-2015,298000,298000,0,0,0,3,26000.0,26000.0,41,31.05.2025
+16,4.01,Bengaluru Rural and Urban Districts,Karnataka,GAIL Gas Limited,18-02-2015,131156,131156,278881,0,0,137,1582.0,1582.0,5472,31.05.2025
+17,4.02,Panipat District,Haryana,Indian-Oil Adani Gas Private Limited,01-04-2015,11782,11782,17645,0,0,19,650.0,650.0,1418,31.05.2025
+18,4.03,Palghar District & Thane Rural,Maharashtra,Gujarat Gas Limited,01-04-2015,51452,51452,54772,0,0,37,1800.0,1800.0,2076,31.05.2025
+19,4.04,Raigarh District (EAAA),Maharashtra,Mahanagar Gas Limited,01-04-2015,26476,26476,95839,0,0,65,1800.0,1800.0,2450,31.05.2025
+20,4.05,UT of Dadra & Nagar Haveli,Dadra & Nagra Haveli,Gujarat Gas Limited,01-04-2015,3823,3823,13490,0,0,6,320.0,320.0,1467,31.05.2025
+21,4.06,UT of Daman,Daman and Diu,Indian-Oil Adani Gas Private Limited,01-04-2015,2519,2519,5342,0,0,5,33.0,33.0,786,31.05.2025
+22,4.07,Amritsar  District,Punjab,Gujarat Gas Limited,05-05-2015,24445,24445,31390,0,0,17,953.0,953.0,3324,31.05.2025
+23,4.08,Pune District (EAAA),Maharashtra,Torrent Gas Limited,18-05-2015,52810,52810,23288,0,0,70,1800.0,1800.0,2863,31.05.2025
+24,4.09,Ernakulam District,Kerala,Indian-Oil Adani Gas Private Limited,14-10-2015,40701,40701,42271,0,0,21,1099.0,1099.0,1667,31.05.2025
+25,5.01,Udham Singh Nagar District,Uttarakhand,Indian-Oil Adani Gas Private Limited,28-07-2015,15429,15429,17925,0,0,13,921.0,921.0,1862,31.05.2025
+26,5.02,Haridwar District,Uttarakhand,Haridwar Natural Gas Private Limited,27-07-2015,16905,16905,25482,0,0,11,830.0,830.0,1395,31.05.2025
+27,5.03,East Godavari District (EAAA),Andhra Pradesh,Godavari Gas Private Limited,14-08-2015,60934,60934,49800,0,0,16,1800.0,1800.0,777,31.05.2025
+28,5.04,West Godavari District,Andhra Pradesh,Godavari Gas Private Limited,14-08-2015,54576,54576,51107,0,0,16,1800.0,1800.0,972,31.05.2025
+29,5.05,Tumkur District,Karnataka,Megha City Gas Distribution Private Limited,14-08-2015,32004,32004,31996,0,0,10,1800.0,1800.0,1684,31.05.2025
+30,5.06,Krishna District (EAAA),Andhra Pradesh,Megha City Gas Distribution Private Limited,14-09-2015,50837,50837,28925,0,0,33,1800.0,1800.0,2889,31.05.2025
+31,5.07,Dharwad  District,Karnataka,Indian-Oil Adani Gas Private Limited,14-09-2015,19135,19135,20524,0,0,10,1520.0,1520.0,1699,31.05.2025
+32,5.08,Belgaum District,Karnataka,Megha City Gas Distribution Private Limited,14-09-2015,49193,49193,33449,0,0,15,1800.0,1800.0,1618,31.05.2025
+33,6.01,Bhatinda  District,Punjab,Gujarat Gas Limited,10-05-2016,13695,13695,6027,0,0,19,1209.0,1209.0,1459,31.05.2025
+34,6.02,Saharanpur District,Uttar Pradesh,Bharat Petroleum Corporation Limited,11-05-2016,29883,29883,29884,0,0,16,1342.0,1342.0,1373,31.05.2025
+35,6.03,Amreli District,Gujarat,Gujarat Gas Limited,27-05-2016,14742,14742,17884,0,0,15,1800.0,1800.0,1830,31.05.2025
+36,6.04,Patan District,Gujarat,Sabarmati Gas Limited,27-05-2016,13382,13382,23852,0,0,25,1800.0,1800.0,1961,31.05.2025
+37,6.05,Dahej Vagra Taluka,Gujarat,Gujarat Gas Limited,06-06-2016,1080,1080,1588,0,0,5,591.0,591.0,810,31.05.2025
+38,6.06,Rupnagar District,Punjab,Bharat Petroleum Corporation Limited,10-06-2016,6782,6782,9552,0,0,19,650.0,650.0,750,31.05.2025
+39,6.07,North Goa District,Goa,Goa Natural Gas Private Limited,24-06-2016,9588,9588,11273,0,0,7,650.0,650.0,820,31.05.2025
+40,6.08,Dahod District,Gujarat,Gujarat Gas Limited,27-06-2016,16714,16714,13095,0,0,19,1309.0,1309.0,1316,31.05.2025
+41,6.09,Banaskantha District,Gujarat,IRM Energy  Limited,01-07-2016,28021,28021,59146,0,0,49,1800.0,1800.0,2854,31.05.2025
+42,6.1,Anand District (EAAA),Gujarat,Gujarat Gas Limited,04-07-2016,12650,12650,45470,0,0,29,680.0,680.0,3244,31.05.2025
+43,6.11,Panchmahal District,Gujarat,Gujarat Gas Limited,04-07-2016,15191,15191,28014,0,0,31,1189.0,1189.0,2294,31.05.2025
+44,6.12,Fatehgarh Sahib District,Punjab,IRM Energy  Limited,05-07-2016,5905,5905,6747,0,0,13,650.0,650.0,1356,31.05.2025
+45,6.13,Yamunanagar District,Haryana,Bharat Petroleum Corporation Limited,22-07-2016,11771,11771,11772,0,0,15,650.0,650.0,982,31.05.2025
+46,6.14,Ratnagiri District,Maharashtra,Unison Enviro Private Limited,09-08-2016,19856,19856,19859,0,0,26,1800.0,1800.0,481,31.05.2025
+47,6.15,Rewari District,Haryana,Indraprastha Gas Limited,19-08-2016,8902,8902,33280,0,0,46,650.0,650.0,2489,31.05.2025
+48,6.16,Dhar District,Madhya Pradesh,Naveriya Gas Private Limited,07-11-2016,1061,1061,1508,0,0,4,1800.0,1800.0,672,31.05.2025
+49,6.17,Rohtak District,Haryana,Bharat Petroleum Corporation Limited,09-04-2018,10300,9785,13064,0,0,25,650.0,639.0,1255,31.05.2025
+50,6.18,Ahmedabad District (EAAA),Gujarat,Gujarat Gas Limited,22-06-2016,13050,6743,20802,0,0,29,1800.0,1455.0,2005,31.05.2025
+51,7.01,Solapur District,Maharashtra,IMC Limited,06-03-2017,43658,43658,37361,0,0,26,1800.0,1800.0,1093,31.05.2025
+52,8.01,South Goa District,Goa,Indian-Oil Adani Gas Private Limited,07-02-2018,7592,7592,7806,0,0,7,698.0,698.0,836,31.05.2025
+53,8.02,Karnal District,Haryana,Indraprastha Gas Limited,08-02-2018,14604,14604,36210,0,0,30,896.0,896.0,1733,31.05.2025
+54,8.03,Ambala & Kurukshetra Districts,Haryana,HPOIL Gas Private Limited,22-02-2018,20624,20624,21005,0,0,31,1142.0,1142.0,1850,31.05.2025
+55,8.04,Kolhapur District,Maharashtra,HPOIL Gas Private Limited,06-03-2018,38760,37791,39045,0,0,29,1800.0,1785.0,1933,31.05.2025
+56,8.05,Bulandshahr (part) District,Uttar Pradesh,Indian-Oil Adani Gas Private Limited,06-03-2018,16026,16026,16050,0,0,21,759.0,759.0,1012,31.05.2025
+57,8.06,Bagpat District,Uttar Pradesh,Bagpat Green Energy Private Limited,28-03-2018,10496,10496,5418,0,0,13,650.0,650.0,638,31.05.2025
+58,9.01,"Srikakulam, Visakhapatnam & Vizianagaram Districts",Andhra Pradesh,Indian Oil Corporation Limited,01-03-2019,929842,193717,6282,211,66,23,2300.0,958.0,712,31.05.2025
+59,9.02,"Cachar, Hailakandi & Karimganj Districts",Assam,Purba Bharti Gas Private Limited,27-09-2018,95001,19792,3284,21,7,1,751.0,313.0,302,31.05.2025
+60,9.03,Kamrup & Kamrup Metropolitan Districts,Assam,Purba Bharti Gas Private Limited,26-09-2018,321001,115025,6447,51,27,4,961.0,633.0,369,31.05.2025
+61,9.04,"Aurangabad, Kaimur & Rohtas Districts",Bihar,Indian Oil Corporation Limited,06-09-2018,14271,4638,4652,12,6,16,800.0,500.0,577,31.05.2025
+62,9.05,Begusarai District,Bihar,Think Gas Begusarai Private Limited,20-09-2018,169787,60840,7372,25,13,10,762.0,502.0,323,31.05.2025
+63,9.06,Gaya & Nalanda Districts,Bihar,Indian-Oil Adani Gas Private Limited,20-09-2018,37591,13470,3993,46,25,25,1304.0,858.0,666,31.05.2025
+64,9.07,Diu and Gir Somnath Districts,Daman and Diu (UT) & Gujarat,IRM Energy  Limited,25-09-2018,91000,32608,9357,35,19,17,188.0,124.0,100,31.05.2025
+65,9.08,Surendranagar District (EAAA),Gujarat,Adani Total Gas Limited,17-10-2018,87005,29002,4720,20,10,16,839.0,531.0,1132,31.05.2025
+66,9.09,Barwala & Ranpur Talukas,Gujarat,Adani Total Gas Limited,26-09-2018,12098,4335,2711,4,2,5,209.0,138.0,120,31.05.2025
+67,9.1,"Navsari District (EAAA), Surat District (EAAA), Tapi District (EAAA) & the Dangs District",Gujarat,Adani Total Gas Limited,26-09-2018,90191,32318,4870,25,13,12,1010.0,665.0,555,31.05.2025
+68,9.11,Junagadh District,Gujarat,Torrent Gas Limited,13-09-2018,77400,27735,13639,45,24,18,3186.0,2097.0,1629,31.05.2025
+69,9.12,Kheda District (EAAA) & Mahisagar District,Gujarat,Adani Total Gas Limited,28-09-2018,175007,62711,4871,30,16,27,1010.0,665.0,708,31.05.2025
+70,9.13,Narmada (Rajpipla) District,Gujarat,Gujarat Gas Limited,06-09-2018,1750,627,4678,4,2,9,55.0,36.0,72,31.05.2025
+71,9.14,Porbandar District,Gujarat,Adani Total Gas Limited,26-09-2018,60464,21666,991,12,6,10,704.0,463.0,169,31.05.2025
+72,9.15,"Panchkula District (EAAA), Sirmaur, Shimla & Solan (EAAA) Districts",Haryana & Himachal Pradesh,Indian-Oil Adani Gas Private Limited,13-09-2018,32360,11596,63,45,16,14,0.0,0.0,0,31.05.2025
+73,9.16,"Bhiwani, Charkhi Dadri & Mahendragarh Districts",Haryana,Adani Total Gas Limited,13-09-2018,150464,53916,4720,60,32,51,1010.0,665.0,868,31.05.2025
+74,9.17,Hisar District,Haryana,HCG (KCE) Private Limited,28-09-2018,251370,52369,287,46,14,32,1991.0,830.0,286,31.05.2025
+75,9.18,Jhajjar District,Haryana,Haryana City Gas (KCE) Private Limited,07-03-2019,138815,28920,373,46,14,33,1175.0,490.0,616,31.05.2025
+76,9.19,Sonipat District (EAAA) & Jind District,Haryana,Hindustan Petroleum Corporation Limited,26-09-2018,98000,35117,13799,38,20,44,1183.0,779.0,1229,31.05.2025
+77,9.2,Nuh & Palwal Districts,Haryana,Adani Total Gas Limited,13-09-2018,181019,64865,29464,60,32,43,803.0,529.0,733,31.05.2025
+78,9.21,"Bilaspur, Hamirpur & Una Districts",Himachal Pradesh,Bharat Petroleum Corporation Limited,06-09-2018,28170,10094,10155,10,4,11,0.0,0.0,40,31.05.2025
+79,9.22,"Bokaro, Hazaribagh & Ramgarh Districts",Jharkhand,Indian Oil Corporation Limited,06-09-2018,79052,16469,12343,99,31,25,1300.0,542.0,1094,31.05.2025
+80,9.23,Giridih & Dhanbad Districts,Jharkhand,GAIL Gas Limited,06-09-2018,50000,10417,12333,30,9,13,650.0,271.0,460,31.05.2025
+81,9.24,Chitradurga & Davanagere Districts,Karnataka,Unison Enviro Private Limited,25-09-2018,101000,36192,11210,42,23,23,75.0,49.0,45,31.05.2025
+82,9.25,Udupi District,Karnataka,Adani Total Gas Limited,13-09-2018,110099,22937,0,11,3,11,569.0,237.0,481,31.05.2025
+83,9.26,Ballari & Gadag Districts,Karnataka,Bharat Petroleum Corporation Limited,24-09-2018,53850,19296,24551,24,13,36,1365.0,899.0,1160,31.05.2025
+84,9.27,Bidar District,Karnataka,Bharat Petroleum Corporation Limited,10-08-2018,6200,2222,6221,4,2,19,143.0,94.0,286,31.05.2025
+85,9.28,Dakshina Kannada District,Karnataka,GAIL Gas Limited,28-08-2018,350000,72917,45433,100,31,39,1250.0,521.0,354,31.05.2025
+86,9.29,Ramanagara District,Karnataka,Maharashtra Natural Gas Limited,28-09-2018,113115,40533,40718,37,20,17,354.0,233.0,247,31.05.2025
+87,9.3,Kozhikode & Wayanad Districts,Kerala,Indian-Oil Adani Gas Private Limited,14-09-2018,421277,87766,10484,142,44,34,927.0,386.0,522,31.05.2025
+88,9.31,Malappuram District,Kerala,Indian-Oil Adani Gas Private Limited,27-09-2018,338518,70525,11323,130,41,33,1671.0,696.0,477,31.05.2025
+89,9.32,"Kannur, Kasaragod & Mahe Districts",Kerala & Puducherry (UT),Indian-Oil Adani Gas Private Limited,14-09-2018,367176,76495,11403,125,39,29,1103.0,460.0,539,31.05.2025
+90,9.33,Palakkad & Thrissur Districts,Kerala,Indian-Oil Adani Gas Private Limited,26-09-2018,600000,125000,21428,200,63,56,2126.0,886.0,1058,31.05.2025
+91,9.34,Bhopal & Rajgarh Districts,Madhya Pradesh,Think Gas Bhopal Private Limited,24-09-2018,550222,197163,39373,104,56,40,2508.0,1651.0,2045,31.05.2025
+92,9.35,Guna District,Madhya Pradesh,Indian Oil Corporation Limited,06-09-2018,4900,1756,1764,7,4,6,400.0,263.0,271,31.05.2025
+93,9.36,Rewa District,Madhya Pradesh,Indian Oil Corporation Limited,06-09-2018,7861,2817,2828,18,10,8,950.0,625.0,599,31.05.2025
+94,9.37,Satna & Shandol Districts,Madhya Pradesh,Bharat Petroleum Corporation Limited,06-09-2018,15600,5590,8729,8,4,26,196.0,129.0,105,31.05.2025
+95,9.38,Ahmednagar & Aurangabad Districts,Maharashtra,Bharat Petroleum Corporation Limited,28-09-2018,708100,253736,155141,106,57,108,2109.0,1388.0,5406,31.05.2025
+96,9.39,"Valsad (EAAA), Dhule & Nashik Districts",Maharashtra & Gujarat,Maharashtra Natural Gas Limited,28-09-2018,937965,336104,221254,156,84,83,2181.0,1436.0,1558,31.05.2025
+97,9.4,Latur & Osmanabad Districts,Maharashtra,Unison Enviro Private Limited,24-09-2018,9999,3583,3553,30,16,35,10.0,7.0,157,31.05.2025
+98,9.41,Sangli & Satara Districts,Maharashtra,Bharat Petroleum Corporation Limited,28-09-2018,376700,128706,82463,64,33,73,2112.0,1355.0,3017,31.05.2025
+99,9.42,Sindhudurg District,Maharashtra,Maharashtra Natural Gas Limited,06-09-2018,25779,9237,9329,25,13,14,759.0,500.0,575,31.05.2025
+100,9.43,Angul & Dhekanal Districts,Odisha,Bharat Petroleum Corporation Limited,10-08-2018,22600,4708,5071,21,7,12,1464.0,610.0,1164,31.05.2025
+101,9.44,Sundargarh & Jharsuguda Districts,Odisha,GAIL Gas Limited,06-09-2018,100000,20833,13241,20,6,10,500.0,208.0,333,31.05.2025
+102,9.45,"Balasore, Bhadrak & Mayurbhanj Districts",Odisha,Adani Total Gas Limited,14-09-2018,150464,31347,0,20,6,12,506.0,211.0,596,31.05.2025
+103,9.46,"Bargarh, Debagarh & Sambalpur Districts",Odisha,Bharat Petroleum Corporation Limited,28-09-2018,13910,2898,7295,11,3,25,650.0,271.0,856,31.05.2025
+104,9.47,"Ganjam, Nayagarh & Puri Districts",Odisha,GAIL Gas Limited,06-09-2018,51000,10625,7161,15,5,9,650.0,271.0,733,31.05.2025
+105,9.48,Jagatsinghpur & Kendrapara Districts,Odisha,Bharat Petroleum Corporation Limited,26-09-2018,12550,2615,9179,10,3,6,791.0,330.0,710,31.05.2025
+106,9.49,Jajpur & Kendujhar Districts,Odisha,Bharat Petroleum Corporation Limited,26-09-2018,18200,3792,10051,19,6,21,2442.0,1018.0,1653,31.05.2025
+107,9.5,Karaikal & Nagapattinam Districts,Puducherry (UT) & Tamil Nadu,Torrent Gas Limited,28-09-2018,166644,59714,496,27,15,8,495.0,326.0,187,31.05.2025
+108,9.51,Puducherry District,Puducherry (UT),East Coast Natural Gas Private Limited,28-09-2018,275000,57292,0,130,41,2,2100.0,875.0,135,31.05.2025
+109,9.52,"SAS Nagar District (EAAA), Patiala & Sangrur Districts",Punjab,Torrent Gas Limited,26-09-2018,520200,186405,11577,54,29,32,2610.0,1718.0,1002,31.05.2025
+110,9.53,"Ludhiana District (Except area already authorized), Barnala & Moga Districts",Punjab,Think Gas Ludhiana Private Limited,26-10-2018,451317,150439,16483,47,24,26,1486.0,941.0,1460,31.05.2025
+111,9.54,"Jalandhar District (EAAA), Kapurthala & SBS Nagar Districts",Punjab,Think Gas Ludhiana Private Limited,26-10-2018,386147,128716,15586,51,26,20,1029.0,652.0,830,31.05.2025
+112,9.55,"Barmer, Jaisalmer & Jodhpur Districts",Rajasthan,AGP CGD India Private Limited,28-09-2018,551111,197481,51002,80,29,41,0.0,0.0,300,31.05.2025
+113,9.56,Alwar (Other than Bhiwadi) & Jaipur Districts,Rajasthan,Torrent Gas Jaipur Private Limited,27-08-2018,1320000,275000,10437,132,41,61,12030.0,5013.0,2488,31.05.2025
+114,9.57,"Kota District (EAAA), Baran & Chittorgarh (Only Rawatbhata Taluka) Districts",Rajasthan,Torrent Gas Limited,13-09-2018,60300,21608,4263,27,15,17,3393.0,2234.0,645,31.05.2025
+115,9.58,Bhilwara & Bundi Districts,Rajasthan,Adani Total Gas Limited,14-09-2018,270056,96770,1991,25,13,20,659.0,434.0,458,31.05.2025
+116,9.59,Chittorgarh (Other than Rawatbhata Taluka) & Udaipur Districts,Rajasthan,Adani Total Gas Limited,13-09-2018,400583,143542,18526,70,38,40,1568.0,1032.0,1721,31.05.2025
+117,9.6,Dholpur District,Rajasthan,Dholpur CGD Private Limited,28-09-2018,18000,6450,1855,14,8,8,412.0,271.0,130,31.05.2025
+118,9.61,Kanchipuram District,Tamil Nadu,AGP CGD India Private Limited,26-09-2018,1151111,239815,5152,111,35,47,668.0,278.0,875,31.05.2025
+119,9.62,Chennai & Tiruvallur Districts,Tamil Nadu,Torrent Gas Chennai Private Limited,07-09-2018,3300000,687500,2397,222,69,76,6666.0,2778.0,1976,31.05.2025
+120,9.63,Coimbatore District,Tamil Nadu,Indian Oil Corporation Limited,12-09-2018,912783,190163,38006,273,85,42,2500.0,1042.0,1252,31.05.2025
+121,9.64,"Cuddalore, Nagapattinam & Tiruvarur Districts",Tamil Nadu,Adani Total Gas Limited,13-09-2018,300089,62519,0,40,13,23,839.0,350.0,104,31.05.2025
+122,9.65,Ramanathapuram District,Tamil Nadu,AGP CGD India Private Limited,26-09-2018,41311,14803,4842,11,6,8,251.0,165.0,93,31.05.2025
+123,9.66,Salem District,Tamil Nadu,Indian Oil Corporation Limited,12-09-2018,337062,70221,4331,158,49,26,1368.0,570.0,311,31.05.2025
+124,9.67,Tiruppur District,Tamil Nadu,Adani Total Gas Limited,13-09-2018,375005,78126,605,75,23,34,829.0,345.0,380,31.05.2025
+125,9.68,Bhadradri Kothagudem & Khamman Districts,Telangana,Megha City Gas Distribution Private Limited,20-09-2018,99999,35833,1795,12,6,12,800.0,527.0,425,31.05.2025
+126,9.69,"Jagtial, Peddapalli, Karimnagar & Rajanna Sircilla Districts",Telangana,Indian Oil Corporation Limited,12-Sep-2018,5731,1337,818,5,2,9,520.0,243.0,301,31.05.2025
+127,9.7,"Jangaon, Jayashankar Bhupalpally, Mahabubabad, Warangal Urban & Warangal Rural Districts",Telangana,Megha City Gas Distribution Private Limited,24-09-2018,99999,35833,3838,12,6,8,800.0,527.0,232,31.05.2025
+128,9.71,"Medak, Siddipet & Sangareddy Districts",Telangana,Torrent Gas Limited,13-09-2018,310770,111359,2396,54,29,17,5076.0,3342.0,1464,31.05.2025
+129,9.72,"Medchal-Malkajgiri, Ranga Reddy & Vikarabad Districts",Telangana,Megha City Gas Distribution Private Limited,14-11-2018,415000,138333,5770,110,55,26,2020.0,1279.0,1740,31.05.2025
+130,9.73,Nalgonda Suryapet & Yadadri Bhuvanagiri Districts,Telangana,Megha City Gas Distribution Private Limited,13-09-2018,350000,125417,5641,75,40,20,1500.0,988.0,768,31.05.2025
+131,9.74,Gomati District,Tripura,Tripura Natural Gas Company Limited,28-09-2018,11514,4126,989,6,3,8,170.0,112.0,33,31.05.2025
+132,9.75,West Tripura (EAAA) District,Tripura,Tripura Natural Gas Company Limited,28-09-2018,15800,5662,16916,6,3,8,60.0,40.0,28,31.05.2025
+133,9.76,"Bulandshahr District (EAAA), Aligarh & Hathras Districts",Uttar Pradesh,Indian-Oil Adani Gas Private Limited,24-09-2018,143404,51386,6024,46,25,27,1662.0,1094.0,965,31.05.2025
+134,9.77,"Allahabad District (EAAA), Bhadohi & Kaushambi Districts",Uttar Pradesh,Indian-Oil Adani Gas Private Limited,13-09-2018,58658,21019,7782,24,13,19,680.0,448.0,399,31.05.2025
+135,9.78,"Amethi, Pratapgarh & Raebareli Districts",Uttar Pradesh,Bharat Petroleum Corporation Limited,10-08-2018,18169,6511,6466,20,11,33,385.0,253.0,267,31.05.2025
+136,9.79,"Auraiya, Kanpur Dehat & Etawah Districts",Uttar Pradesh,Torrent Gas Limited,13-09-2018,118800,42570,12272,27,15,37,1602.0,1055.0,982,31.05.2025
+137,9.8,Faizabad & Sultanpur Districts,Uttar Pradesh,Green Gas Limited,24-09-2018,4000,1433,2005,4,2,9,350.0,230.0,894,31.05.2025
+138,9.81,"Gorakhpur, Sant Kabir Nagar & Kushinagar Districts",Uttar Pradesh,Torrent Gas Limited,13-09-2018,178200,46035,11408,36,14,30,5814.0,3004.0,1255,31.05.2025
+139,9.82,"Meerut District (EAAA), Muzaffarnagar & Shamli Districts",Uttar Pradesh,Indraprastha Gas Limited,13-09-2018,105543,37820,61852,36,19,43,1755.0,1155.0,1991,31.05.2025
+140,9.83,Moradabad (EAAA) District,Uttar Pradesh,Torrent Gas Limited,13-09-2018,154800,55470,13184,27,15,21,792.0,521.0,472,31.05.2025
+141,9.84,Unnao (EAAA) District,Uttar Pradesh,Green Gas Limited,24-09-2018,3000,1075,663,2,1,3,150.0,99.0,136,31.05.2025
+142,9.85,Dehradun District,Uttarakhand,GAIL Gas Limited,12-09-2018,300001,62500,35540,50,16,15,900.0,375.0,568,31.05.2025
+143,9.86,Burdwan District,West Bengal,Indian-Oil Adani Gas Private Limited,28-09-2018,247852,51636,10954,80,25,23,2230.0,929.0,763,31.05.2025
+144,10.01,Anantapur and YSR (Kadapa) Districts,Andhra Pradesh,AGP City Gas Private Limited,24-04-2019,1001101,283645,11160,134,57,27,3289.0,1864.0,2180,31.05.2025
+145,10.02,Sri Potti Sriramulu Nellore District,Andhra Pradesh,AGP City Gas Private Limited,24-04-2019,852111,241431,6461,81,34,19,1468.0,832.0,347,31.05.2025
+146,10.03,"Chittoor, Kolar and Vellore Districts","Andhra Pradesh, Tamil Nadu and Karnataka",AGP City Gas Private Limited,24-04-2019,2295933,478319,15554,251,78,49,1731.0,721.0,2058,31.05.2025
+147,10.04,"Araria, Purnia, Katihar and Kishanganj Districts",Bihar,Indian Oil Corporation Limited,29-03-2019,305200,63583,14958,79,25,11,910.0,379.0,614,31.05.2025
+148,10.05,"Arwal, Jehanabad, Bhojpur and Buxar Districts",Bihar,Indian Oil Corporation Limited,29-03-2019,80636,22175,16654,50,21,13,1023.0,563.0,1514,31.05.2025
+149,10.06,"Khagaria, Saharsa and Madhepura Districts",Bihar,Indian Oil Corporation Limited,29-03-2019,24730,5152,4310,9,3,6,374.0,156.0,444,31.05.2025
+150,10.07,"Lakhisarai, Munger and Bhagalpur Districts",Bihar,Indian Oil Corporation Limited,29-03-2019,54471,14980,12712,16,7,10,1625.0,894.0,1022,31.05.2025
+151,10.08,"Muzaffarpur, Vaishali, Saran and Samastipur Districts",Bihar,Indian Oil Corporation Limited,29-03-2019,1006975,276918,52720,222,92,46,2838.0,1561.0,3072,31.05.2025
+152,10.09,Nawada and Koderma Districts,Bihar and Jharkhand,Indian Oil Corporation Limited,29-03-2019,13632,2840,2764,21,7,5,527.0,220.0,360,31.05.2025
+153,10.1,"Sheikhpura, Jamui and Deoghar Districts",Bihar and Jharkhand,Indian Oil Corporation Limited,29-03-2019,37441,10296,10002,16,7,6,1564.0,860.0,1633,31.05.2025
+154,10.11,Kaithal District,Haryana,Indraprastha Gas Limited,29-03-2019,99144,30569,41193,27,12,16,810.0,493.0,971,31.05.2025
+155,10.12,"Sirsa, Fatehabad and Mansa (Punjab) Districts",Haryana and Punjab,Gujarat Gas Limited,29-03-2019,500001,104167,2507,54,17,27,1500.0,625.0,383,31.05.2025
+156,10.13,Chatra and Palamu Districts,Jharkhand,Bharat Petroleum Corporation Limited,29-03-2019,10821,3336,3408,4,2,10,100.0,61.0,105,31.05.2025
+157,10.14,Seraikela-Kharsawan District,Jharkhand,GAIL Gas Limited,29-03-2019,220001,45834,13252,41,13,15,601.0,250.0,366,31.05.2025
+158,10.15,West Singhbhum District,Jharkhand,GAIL Gas Limited,29-03-2019,6028,1256,125,5,2,2,100.0,42.0,0,31.05.2025
+159,10.16,"Bagalkot, Koppal and Raichur Districts",Karnataka,AGP City Gas Private Limited,24-04-2019,586121,166068,4063,114,48,26,1979.0,1121.0,1145,31.05.2025
+160,10.17,"Chikkamagaluru, Hassan and Kodagu Districts",Karnataka,AGP City Gas Private Limited,24-04-2019,928651,263118,337,121,51,22,1187.0,673.0,850,31.05.2025
+161,10.18,Kalaburagi and Vijayapura Districts,Karnataka,AGP City Gas Private Limited,24-04-2019,526551,149189,438,62,26,22,1395.0,791.0,836,31.05.2025
+162,10.19,"Mysuru, Mandya and Chamarajanagar Districts",Karnataka,AGP City Gas Private Limited,24-04-2019,1354714,383836,3174,171,73,29,1293.0,733.0,1721,31.05.2025
+163,10.2,"Uttara Kannada, Haveri and Shivamogga Districts",Karnataka,AGP City Gas Private Limited,24-04-2019,899311,254805,787,126,54,26,1993.0,1129.0,806,31.05.2025
+164,10.21,"Alapuzzha, Kollam and Thiruvananthapuram Districts",Kerala,AGP City Gas Private Limited,29-03-2019,1851111,570759,42894,291,135,45,1851.0,1126.0,763,31.05.2025
+165,10.22,Ashoknagar District,Madhya Pradesh,Indian Oil Corporation Limited,29-03-2019,3885,1198,1804,9,4,3,158.0,96.0,194,31.05.2025
+166,10.23,Gwalior (EAAA) District and Sheopur District,Madhya Pradesh,Rajasthan State Gas Limited,29-03-2019,167756,51725,700,26,12,6,2278.0,1386.0,0,31.05.2025
+167,10.24,Morena District,Madhya Pradesh,Indian Oil Corporation Limited,29-03-2019,8160,2516,3977,8,4,7,138.0,84.0,233,31.05.2025
+168,10.25,"Raisen, Shajapur and Sehore Districts",Madhya Pradesh,GAIL Gas Limited,29-03-2019,400001,123334,7706,65,30,30,551.0,335.0,155,31.05.2025
+169,10.26,Shivpuri District,Madhya Pradesh,Think Gas Bhopal Private Limited,29-03-2019,27229,8396,3126,11,5,6,60.0,37.0,69,31.05.2025
+170,10.27,Sidhi and Singrauli Districts,Madhya Pradesh,Bharat Petroleum Corporation Limited,29-03-2019,20800,6413,7713,11,5,10,600.0,365.0,239,31.05.2025
+171,10.28,"Ujjain (EAAA) District, Dewas (EAAA) District and Indore (EAAA) District",Madhya Pradesh,Gujarat Gas Limited,29-03-2019,484500,149388,2114,42,19,24,1800.0,1095.0,1154,31.05.2025
+172,10.29,"Anuppur, Bilaspur and Korba Districts",Madhya Pradesh and Chattisgarh,Adani Total Gas Limited,29-03-2019,77033,23752,0,20,9,9,1289.0,784.0,494,31.05.2025
+173,10.3,"Jhabua, Banswara, Ratlam and Dungarpur Districts",Madhya Pradesh and Rajasthan,Gujarat Gas Limited,29-03-2019,450000,138750,1185,54,25,33,2100.0,1278.0,680,31.05.2025
+174,10.31,"Jhansi (EAAA) District, Bhind, Jalaun, Lalitpur and Datia Districts",Madhya Pradesh and Uttar Pradesh,Adani Total Gas Limited,29-03-2019,110099,33947,105,29,13,20,1568.0,954.0,279,31.05.2025
+175,10.32,"Ferozepur, Faridkot and Sri Muktsar Sahib Districts",Punjab,Gujarat Gas Limited,29-03-2019,350004,72918,2979,45,14,28,1200.0,500.0,1032,31.05.2025
+176,10.33,Hoshiarpur and Gurdaspur Districts,Punjab,Gujarat Gas Limited,29-03-2019,600123,185038,6282,81,37,40,1800.0,1095.0,1106,31.05.2025
+177,10.34,"Ajmer, Pali and Rajsamand Districts",Rajasthan,Indraprastha Gas Limited,29-03-2019,1000944,308624,262212,198,92,83,1944.0,1183.0,2868,31.05.2025
+178,10.35,Jalore and Sirohi Districts,Rajasthan,Gujarat Gas Limited,29-03-2019,400008,123336,8562,30,14,32,1800.0,1095.0,868,31.05.2025
+179,10.36,"Azamgarh, Mau and Ballia Districts",Uttar Pradesh,Torrent Gas Limited,"29-03-2019
+New Start Date 01.10.2019",100800,26040,10868,40,16,26,1008.0,521.0,636,31.05.2025
+180,10.37,"Bareilly (EAAA) District, Pilibhit and Rampur Districts",Uttar Pradesh,Hindustan Petroleum Corporation Limited,29-03-2019,145000,44708,14768,140,65,64,1200.0,730.0,1141,31.05.2025
+181,10.38,Basti and Ambedkarnagar Districts,Uttar Pradesh,Torrent Gas Limited,"29-03-2019
+New Start Date 01.10.2019",35100,9068,6532,18,7,15,207.0,107.0,245,31.05.2025
+182,10.39,"Farrukhabad, Etah and Hardoi Districts",Uttar Pradesh,Hindustan Petroleum Corporation Limited,29-03-2019,98000,30217,15602,75,35,57,1200.0,730.0,1229,31.05.2025
+183,10.4,Gonda and Barabanki Districts,Uttar Pradesh,Torrent Gas Limited,29-03-2019,111600,34410,7189,36,17,27,756.0,460.0,1233,31.05.2025
+184,10.41,Jaunpur and Ghazipur Districts,Uttar Pradesh,Indian-Oil Adani Gas Private Limited,24-04-2019,77033,21826,5983,38,16,17,875.0,496.0,343,31.05.2025
+185,10.42,"Kanpur (EAAA) District, Fatehpur and Hamirpur Districts",Uttar Pradesh,Indraprastha Gas Limited,29-03-2019,144000,44400,50145,45,21,29,1170.0,712.0,1613,31.05.2025
+186,10.43,Mainpuri and Kannauj Districts,Uttar Pradesh,Hindustan Petroleum Corporation Limited,29-03-2019,60000,18500,14808,45,21,36,972.0,591.0,1013,31.05.2025
+187,10.44,"Mirzapur, Chandauli and Sonbhadra Districts",Uttar Pradesh,GAIL Gas Limited,29-03-2019,151001,46559,9589,51,24,24,400.0,243.0,505,31.05.2025
+188,10.45,Shahjahanpur and Budaun Districts,Uttar Pradesh,Hindustan Petroleum Corporation Limited,29-03-2019,125000,38542,17542,75,35,45,950.0,578.0,564,31.05.2025
+189,10.46,Bijnor and Nainital Districts,Uttar Pradesh and Uttarakhand,Hindustan Petroleum Corporation Limited,29-03-2019,300000,92500,17615,91,28,37,0.0,0.0,1291,31.05.2025
+190,10.47,"Darjeeling, Jalpaiguri and Uttar Dinajpur Districts",West Bengal,Hindustan Petroleum Corporation Limited,29-03-2019,690000,212750,5285,125,39,21,0.0,0.0,1135,31.05.2025
+191,10.48,Howrah (EAAA) District and Hoogly (EAAA) District,West Bengal,Hindustan Petroleum Corporation Limited,29-03-2019,575000,119792,4398,100,31,29,900.0,375.0,532,31.05.2025
+192,10.49,Nadia (EAAA) District and North 24 Parganas (EAAA) District,West Bengal,Hindustan Petroleum Corporation Limited,29-03-2019,625000,130208,9059,110,34,29,1543.0,643.0,526,31.05.2025
+193,10.5,South 24 Parganas (EAAA) District,West Bengal,Hindustan Petroleum Corporation Limited,29-03-2019,300000,92500,142,65,30,12,1552.0,944.0,326,31.05.2025
+54,11.01,"Kurnool, Guntur, and Prakasam districts",Andhra Pradesh,Indian Oil Corporation Limited,15-03-2022,4499311,937356,300,301,94,35,1412.0,588.0,365,31.05.2025
+195,11.02,"Nagaon, Morigaon, Hojai, Karbi Anglong, West Karbi Anglong and Dima Hasao districts",Assam,Adani Total Gas Limited,23-03-2022,481962,64262,0,78,16,8,1962.0,523.0,0,31.05.2025
+196,11.03,"Lakhimpur, Dhemaji , Darrang, Udalgiri, Sonitpur and Biswanath Chariali districts",Assam,North East Gas Distribution Private Limited,23-03-2022,346000,54783,0,166,39,0,2288.0,725.0,82,31.05.2025
+197,11.04,"Kokrajhar, Dhubri, South Salmara- Mankachar and Goalpara districts",Assam,Adani Total Gas Limited,23-03-2022,311962,25997,0,62,8,5,962.0,168.0,94,31.05.2025
+198,11.05,"Baksa, Barpeta, Bongaigaon, Chirang, Nalbari and Bajali districts",Assam,Adani Total Gas Limited,23-03-2022,481962,40164,0,78,10,7,878.0,154.0,21,31.05.2025
+199,11.06,"Darbhanga, Madhubani, Supaul, Sitamarhi and Sheohar districts",Bihar,Bharat Petroleum Corporation Limited,15-03-2022,1010999,210625,35527,50,16,21,2895.0,1206.0,808,31.05.2025
+200,11.07,"Gopalganj, Siwan, West Champaran, East Champaran and Deoria districts",Bihar & Uttar Pradesh,Bharat Petroleum Corporation Limited,04-05-2022,1010999,185350,19824,67,18,26,4141.0,1518.0,453,31.05.2025
+201,11.08,"Baloda Bazar, Gariyaband and Raipur districts",Chhattisgarh,HCG Raipur Private Limited,18-02-2022,1506000,87850,0,606,53,3,5060.0,696.0,255,31.05.2025
+202,11.09,"Kabirdham, Raj Nandgaon and Kanker districts",Chhattisgarh,Adani Total Gas Limited,15-03-2022,311962,18198,0,78,7,9,1962.0,270.0,33,31.05.2025
+203,11.1,"Mungeli, Bemetara, Durg, Balod and Dhamtari districts",Chhattisgarh,Adani Total Gas Limited,15-03-2022,1111962,64864,0,178,16,18,1962.0,270.0,122,31.05.2025
+204,11.11,"Jashpur, Raigarh, Janjgir-Champa and Mahasamund districts",Chhattisgarh,Adani Total Gas Limited,15-03-2022,881162,29372,0,162,8,5,1962.0,196.0,10,31.05.2025
+205,11.16,"Mandi, Kullu, Kinnaur and Lahaul & Spiti districts",Himachal Pradesh,Gasonet Services (HP) Limited,29-03-2022,252000,52500,0,45,9,3,0.0,0.0,0,31.05.2025
+206,11.17,Kangra and Chamba districts,Himachal Pradesh,Think Gas Himachal Private Limited,15-03-2022,300109,62523,0,41,9,2,0.0,0.0,0,31.05.2025
+207,11.18,"Jammu, Udhampur, Reasi, Samba and Kathua districts",UT of Jammu and Kashmir,Indian Oil Corporation Limited,15-03-2022,1452352,0,0,121,0,3,0.0,0.0,0,31.05.2025
+208,11.19,"Gumla, Latehar, Lohardaga, Simdega, Garhwa and Khunti districts",Jharkhand,Adani Total Gas Limited,15-03-2022,161978,9449,0,62,5,13,978.0,134.0,37,31.05.2025
+209,11.2,Chikkaballapur district,Karnataka,Megha City Gas Distribution Private Limited,15-03-2022,382500,79688,0,81,25,5,999.0,416.0,334,31.05.2025
+210,11.21,"Idukki, Kottayam and Pattanamtitta districts",Kerala,Sholagasco Private Limited,15-03-2022,1080928,225193,0,325,102,7,1342.0,559.0,0,31.05.2025
+211,11.22,"Agar Malwa, Neemuch, Mandsaur and Jhalawar districts",Madhya Pradesh and Rajasthan,Megha City Gas Distribution Private Limited,15-03-2022,540000,112500,0,126,39,5,3060.0,1275.0,215,31.05.2025
+212,11.23,"Burhanpur, Khandwa, Khargone and Harda districts",Madhya Pradesh,Adani Total Gas Limited,09-03-2022,511978,106662,0,119,37,28,1578.0,658.0,23,31.05.2025
+213,11.24,"Tikamgarh, Niwari, Chattarpur and Panna districts",Madhya Pradesh,Adani Total Gas Limited,09-03-2022,191978,39995,0,47,15,11,1478.0,616.0,38,31.05.2025
+214,11.25,"Betul, Chhindwara, Seoni and Balaghat districts",Madhya Pradesh,Megha City Gas Distribution Private Limited,09-03-2022,400500,23363,139,171,15,7,2088.0,287.0,0,31.05.2025
+215,11.26,"Damoh, Jabalpur, Katni, Mandla, Umaria and Dindori districts",Madhya Pradesh,Megha City Gas Distribution Private Limited,23-03-2022,1530000,127500,0,171,21,7,6507.0,1139.0,0,31.05.2025
+216,11.27,"Hoshangabad, Narsinghpur, Sagar and Vidisha districts",Madhya Pradesh,Megha City Gas Distribution Private Limited,09-03-2022,663300,38693,0,207,18,6,3600.0,495.0,0,31.05.2025
+217,11.28,"Buldana, Nanded and Parbhani districts",Maharashtra,Maharashtra Natural Gas Limited,15-03-2022,2007730,16731,0,325,4,31,2600.0,163.0,229,31.05.2025
+218,11.29,"Beed, Jalgaon and Jalna districts",Maharashtra,Indian Oil Corporation Limited,15-03-2022,2309973,134748,0,151,13,8,1188.0,163.0,144,31.05.2025
+219,11.3,"Akola, Hingoli and Washim districts",Maharashtra,Adani Total Gas Limited,09-03-2022,511962,17065,0,101,5,15,1962.0,196.0,219,31.05.2025
+220,11.31,Amravati and Yavatmal districts,Maharashtra,Adani Total Gas Limited,15-03-2022,901962,7516,0,162,2,19,2562.0,160.0,394,31.05.2025
+221,11.32,Chandrapur and Wardha districts,Maharashtra,Megha City Gas Distribution Private Limited,15-03-2022,909000,53025,0,117,10,7,3060.0,421.0,0,31.05.2025
+222,11.33,Nagpur district,Maharashtra,HCG Nagpur Private Limited,18-02-2022,1965000,163750,0,756,95,23,7221.0,1264.0,420,31.05.2025
+223,11.34,"Bhandara, Gondiya and Garchiroli districts",Maharashtra,Adani Total Gas Limited,09-03-2022,361962,3016,0,78,1,12,1562.0,98.0,50,31.05.2025
+224,11.35,"Alirajpur, Nandurbar and Barwani districts",Maharashtra and Madhya Pradesh,Adani Total Gas Limited,09-03-2022,221962,46242,0,62,19,17,662.0,276.0,0,31.05.2025
+225,11.36,"Koraput, Malkangiri, and Nabarangpur districts",Odisha,Adani Total Gas Limited,09-03-2022,151968,5066,0,38,2,3,968.0,97.0,0,31.05.2025
+226,11.37,"Gajapati, Kandhamal, Boudh and Sonepur districts",Odisha,GAIL Gas Limited,28-02-2022,30001,6250,333,30,9,3,900.0,375.0,0,31.05.2025
+227,11.38,"Rayagada, Kalahandi, Bolangir and Nuapada districts",Odisha,Megha City Gas Distribution Private Limited,15-03-2022,303030,10101,10,63,3,3,2520.0,252.0,31,31.05.2025
+228,11.39,Pathankot district,Punjab,Indian Oil Corporation Limited,29-03-2022,262740,0,0,51,0,4,151.0,0.0,0,31.05.2025
+229,11.4,Tarn Taran district,Punjab,Megha City Gas Distribution Private Limited,10-05-2022,243000,44550,0,72,20,6,999.0,366.0,136,31.05.2025
+230,11.41,"Fazilka (except area already authorized), Ganganagar and Hanumangarh districts",Punjab & Rajasthan,Bharat Petroleum Corporation Limited,04-05-2022,752999,138050,7184,49,13,26,3308.0,1213.0,875,31.05.2025
+231,11.42,Bikaner and Churu districts,Rajasthan,Gasonet Services (RJ) Limited,15-03-2022,900000,187500,0,81,25,10,1800.0,750.0,0,31.05.2025
+232,11.43,"Jhunjhunu, Sikar and Nagaur districts",Rajasthan,Indian Oil Corporation Limited,23-03-2022,2087645,226162,5619,171,28,43,1200.0,260.0,515,31.05.2025
+233,11.44,"Dausa, Karauli, Sawai Madhopur and Tonk districts",Rajasthan,Hindustan Petroleum Corporation Limited,15-03-2022,707000,147292,3336,124,39,43,3988.0,1662.0,1059,31.05.2025
+234,11.45,Dharmapuri and Krishnagiri districts,Tamil Nadu,Indian Oil Corporation Limited,23-03-2022,1619227,215897,1753,201,40,17,1201.0,320.0,297,31.05.2025
+235,11.46,"Tiruvannamalai, Villupuram and Kallakkurichi districts",Tamil Nadu,Megha City Gas Distribution Private Limited,09-03-2022,1323000,143325,0,99,16,7,2520.0,546.0,11,31.05.2025
+236,11.47,Ariyalur and Perambalur districts,Tamil Nadu,Megha City Gas Distribution Private Limited,15-03-2022,419400,45435,0,63,10,4,1530.0,332.0,115,31.05.2025
+237,11.48,Namakkal and Tiruchirapalli districts,Tamil Nadu,IRM Energy  Limited,15-03-2022,1774000,14783,584,290,4,33,1450.0,91.0,142,31.05.2025
+238,11.49,"Pudukottai, Sivaganga and Thanjavur districts",Tamil Nadu,Megha City Gas Distribution Private Limited,23-03-2022,1400004,116667,0,216,27,4,6498.0,1137.0,187,31.05.2025
+239,11.5,"Madurai, Theni and Virudhnagar districts",Tamil Nadu,Indian Oil Corporation Limited,23-03-2022,2846696,379559,2178,201,40,22,2001.0,534.0,418,31.05.2025
+240,11.51,"Kanyakumari, Thoothukudi, Tiruneveli Kattabo and Tenkasi districts",Tamil Nadu,Indian Oil Corporation Limited,23-03-2022,2939842,391979,2138,251,50,15,2001.0,534.0,596,31.05.2025
+241,11.52,Dindigul and Karur districts,Tamil Nadu,Megha City Gas Distribution Private Limited,15-03-2022,1008000,134400,0,135,27,3,3510.0,936.0,67,31.05.2025
+242,11.53,The Nilgiris and Erode districts,Tamil Nadu,Bharat Petroleum Corporation Limited,15-03-2022,884777,184329,14368,201,63,51,1316.0,548.0,200,31.05.2025
+243,11.54,"Nizamabad, Adilabad, Nirmal, Mancherial Kumuram Bheem Asifabad and Kamareddy districts",Telangana,Maharashtra Natural Gas Limited,15-03-2022,1286333,0,0,351,0,29,2500.0,104.0,807,31.05.2025
+244,11.55,"Jogulamba Gadwal, Nagarkurnool, Mahabubnagar, Narayanpet, Wanaparthy and Yadgir districts",Telangana and Karnataka,Megha City Gas Distribution Private Limited,15-03-2022,1299996,270833,126,270,84,13,4545.0,1894.0,283,31.05.2025
+245,11.56,South Tripura and Sepahijala district,Tripura,North East Gas Distribution Private Limited,15-03-2022,96000,20000,0,46,14,3,844.0,352.0,0,31.05.2025
+246,11.57,"Dhalai, North Tripura, Unakoti and Khowai",Tripura,North East Gas Distribution Private Limited,15-03-2022,116000,24167,0,66,21,2,552.0,230.0,0,31.05.2025
+247,11.58,Amroha (except area already authorized) & Sambhal (except area already authorized) districts,Uttar Pradesh,Megha City Gas Distribution Private Limited,04-05-2022,657000,120450,0,99,27,7,1440.0,528.0,26,31.05.2025
+248,11.59,Kasganj district,Uttar Pradesh,Megha City Gas Distribution Private Limited,04-05-2022,252000,46200,0,45,12,4,1530.0,561.0,0,31.05.2025
+249,11.6,Purulia and Bankura districts,West Bengal,Bharat Petroleum Corporation Limited,15-03-2022,555999,115833,21739,27,8,28,1211.0,505.0,403,31.05.2025
+250,11.61,"East Mednipore, West Mednipore and Jhargram districts",West Bengal,Indian Oil Corporation Limited,23-03-2022,3734901,311242,0,131,16,6,1500.0,263.0,114,31.05.2025
+251,11.62,Alipurduar and Koch Bihar,West Bengal,Bharat Petroleum Corporation Limited,15-03-2022,251999,39900,20998,19,5,11,706.0,224.0,278,31.05.2025
+252,11.63,"Banda, Chitrakoot and Mahoba",Uttar Pradesh,Indraprastha Gas Limited,13-04-2022,150006,27501,31253,102,28,31,2325.0,853.0,975,31.05.2025
+253,11.64,"Pauri Garhwal, Uttarkashi, Rudraprayag and Tehri Garhwal districts",Uttarakhand,Gasonet Services (UK) Limited,27-05-2022,351000,64350,1,63,12,2,0.0,0.0,0,31.05.2025
+254,11.65,"Pithoragarh, Champawat, Almora, Chamoli and Bageshwar districts",Uttarakhand,Gasonet Services (UK) Limited,11-05-2022,405000,74250,0,72,13,1,0.0,0.0,0,31.05.2025
+255,95.01,Faridabad-2,Haryana,Adani Total Gas Limited,25-04-2023,403853,298823,145883,0,0,34,673.0,0.0,5366,31.05.2025
+256,97.01,Patna District,Bihar,GAIL (India) Limited,07-03-2018,50154,50154,89618,0,0,33,2445.0,2445.0,2079,31.05.2025
+257,97.02,East Singhbhum District,Jharkhand,GAIL (India) Limited,07-03-2018,24278,24278,56380,0,0,14,1282.0,1282.0,794,31.05.2025
+258,97.03,Ranchi District,Jharkhand,GAIL (India) Limited,07-03-2018,29962,29962,73075,0,0,21,1800.0,1800.0,1795,31.05.2025
+259,97.04,Khordha District,Odisha,GAIL (India) Limited,07-03-2018,26900,26900,74667,0,0,20,1513.0,1513.0,1299,31.05.2025
+260,97.05,Cuttack District,Odisha,GAIL (India) Limited,07-03-2018,28959,28959,35668,0,0,13,1416.0,1416.0,739,31.05.2025
+261,97.06,Varanasi District,Uttar Pradesh,GAIL (India) Limited,07-03-2018,40211,40211,109547,0,0,31,1899.0,1899.0,2669,31.05.2025
+262,98.01,Khurja,Uttar Pradesh,Adani Total Gas Limited,04-12-2012,25100,25100,14676,0,0,10,260.0,260.0,646,31.05.2025
+263,98.02,"Surat, Bharuch, Ankleshwar",Gujarat,Gujarat Gas Limited,08-11-2012,576000,576000,875220,0,0,119,4750.0,4750.0,7149,31.05.2025
+264,98.03,Moradabad,Uttar Pradesh,Torrent Gas Limited,30-11-2012,127000,127000,35984,0,0,8,654.0,654.0,393,31.05.2025
+265,98.04,Nadiad,Gujarat,Gujarat Gas Limited,01-10-2013,129737,129737,78399,0,0,32,668.0,668.0,687,31.05.2025
+266,98.05,Navsari,Gujarat,Gujarat Gas Limited,01-10-2013,115093,115093,126244,0,0,27,593.0,593.0,625,31.05.2025
+267,98.06,Rajkot,Gujarat,Gujarat Gas Limited,01-10-2013,409105,409105,391761,0,0,90,2105.0,2105.0,4424,31.05.2025
+268,98.07,Surendranagar,Gujarat,Gujarat Gas Limited,01-10-2013,112728,112728,33525,0,0,28,580.0,580.0,662,31.05.2025
+269,98.08,Ahmedabad City and Daskroi Area,Gujarat,Adani Total Gas Limited,28-11-2013,599698,599698,701206,0,0,86,3086.0,3086.0,2271,31.05.2025
+270,98.09,Hazira,Gujarat,Gujarat Gas Limited,17-07-2014,5481,5481,42373,0,0,1,44.0,44.0,25,31.05.2025
+271,98.1,Valsad,Gujarat,Gujarat Gas Limited,20-01-2015,115095,115095,145535,0,0,27,802.0,802.0,1058,31.05.2025
+272,98.11,Anand area including Kanjari & Vadtal Villages (in Kheda District),Gujarat,Charotar Gas Sahakari Mandali Limited,12-05-2015,0,0,52221,0,0,14,0.0,0.0,1717,31.05.2025
+273,98.12,Bhiwadi (in Alwar District),Rajasthan,Haryana City Gas Distribution (Bhiwadi) Limited,01-08-2018,27207,24871,5960,0,0,5,218.0,200.0,429,31.05.2025
+274,98.13,Gurugram-2,Haryana,Haryana City Gas Distribution Limited,25-04-2023,317637,235029,57449,0,0,50,482.0,0.0,3675,31.05.2025
+275,99.01,National Capital Territory of Delhi,Delhi,Indraprastha Gas Limited,09-01-2009,237000,237000,1729665,0,0,508,1100.0,1100.0,4695,31.05.2025
+276,99.02,Mumbai & Greater Mumbai,Maharashtra,Mahanagar Gas Limited,21-01-2009,406000,406000,1396517,0,0,152,0.0,0.0,2079,31.05.2025
+277,99.03,Bareilly,Uttar Pradesh,Central UP Gas Limited,22-04-2009,27500,27500,57252,0,0,23,356.0,356.0,358,31.05.2025
+278,99.04,Kanpur,Uttar Pradesh,Central UP Gas Limited,22-04-2009,70035,70035,129119,0,0,58,569.0,569.0,786,31.05.2025
+279,99.05,"Pune City including Pimpri - Chichwad & adjoining contigeneous areas Hinjewadi, Chakan, Talegaon",Maharashtra,Maharashtra Natural Gas Limited,01-06-2009,72000,72000,784016,0,0,124,1313.0,1313.0,2808,31.05.2025
+280,99.06,Vijaywada,Andhra Pradesh,Bhagyanagar Gas Limited,28-07-2009,97267,97267,61050,0,0,33,635.0,635.0,461,31.05.2025
+281,99.07,Thane urban and adjoining Municipalities,Maharashtra,Mahanagar Gas Limited,04-08-2009,225000,225000,1341388,0,0,168,1675.0,1675.0,2459,31.05.2025
+282,99.08,Indore (including Ujjain City),Madhya Pradesh,Aavantika Gas Limited,31-08-2009,50000,50000,123202,0,0,87,530.0,530.0,645,31.05.2025
+283,99.09,Hyderabad,Telangana,Bhagyanagar Gas Limited,09-10-2009,266000,266000,224905,0,0,93,4042.0,4042.0,1135,31.05.2025
+284,99.1,Agra,Uttar Pradesh,Green Gas Limited,12-11-2009,22000,22000,118003,0,0,31,388.0,388.0,651,31.05.2025
+285,99.11,Gandhinagar Mehsana Sabarkantha,Gujarat,Sabarmati Gas Limited,16-12-2009,99000,99000,304753,0,0,136,1913.0,1913.0,3139,31.05.2025
+286,99.12,Gwalior,Madhya Pradesh,Aavantika Gas Limited,04-01-2010,44000,44000,62826,0,0,33,180.0,180.0,212,31.05.2025
+287,99.13,Firozabad  (Taj Trapezium Zone),Uttar Pradesh and Rajasthan,GAIL Gas Limited,26-09-2011,24000,24000,24924,0,0,49,1010.0,1010.0,1579,31.05.2025
+288,99.14,Kolkata Muncipal Corporation and Parts of Adjoining Districts,West Bengal,Bengal Gas Company Limited,02-02-2016,1417959,733333,5297,0,0,26,7296.0,3667.0,1697,31.05.2025
+289,99.15,Upper Assam,Assam,Assam Gas Company Limited,06-02-2015,0,0,58687,0,0,10,0.0,0.0,7709,31.05.2025
+290,99.16,Agartala,Tripura,Tripura Natural Gas Company Limited,24-02-2015,0,0,48412,0,0,6,0.0,0.0,38,31.05.2025
+291,99.17,Lucknow,Uttar Pradesh,Green Gas Limited,15-03-2016,494186,494186,132564,0,0,47,2543.0,2543.0,796,31.05.2025
+292,99.18,Vadodara,Gujarat,Vadodara Gas  Limited,27-10-2016,448495,448495,273041,0,0,46,643.0,643.0,524,31.05.2025
+293,99.19,Ghaziabad & Hapur Districts,Uttar Pradesh,Indraprastha Gas Limited,11-10-2019,324792,274861,387847,0,0,79,1920.0,1920.0,3310,31.05.2025
+294,99.2,Noida (including Greater Noida),Uttar Pradesh,Indraprastha Gas Limited,25-04-2023,499144,369332,408481,0,0,75,664.0,0.0,9904,31.05.2025
+295,11A.01,"Lakhimpur Kheri, Sitapur, Bahraich, Shrawasti, Balrampur, Siddharth Nagar & Maharajganj districts",Uttar Pradesh,Bharat Petroleum Corporation Limited,08-06-2022,5069648,929435,31962,421,116,60,5060.0,1855.0,896,31.05.2025
+296,11A.02,"Banka (Bihar), Dumka, Godda, Jamtara, Pakur & Sahibganj districts",Bihar & Jharkhand,Hindustan Petroleum Corporation Limited,14-06-2022,1476189,270635,663,99,27,19,2007.0,736.0,1060,31.05.2025
+297,11A.03,"Birbhum, Murshidabad, Maldah & Dakshin Dinajpur districts",West Bengal,Hindustan Petroleum Corporation Limited,17-06-2022,6210189,1138535,2335,162,45,16,1845.0,677.0,1111,31.05.2025
+298,11A.04,"Koriya,  Surajpur, Balrampur and Surguja districts",Chhattisgarh,Bharat Petroleum Corporation Limited,14-06-2022,259496,47574,11675,54,15,14,1335.0,490.0,575,31.05.2025
+299,11A.05,"Kondagaon, Bastar, Sukma, Narayanpur, Bijapur and Dantewada districts",Chhattisgarh,GAIL Gas Limited,13-06-2022,70031,12839,0,32,9,1,511.0,187.0,0,31.05.2025
+300,11A.06,Yanam,Puducherry,HCG Yanam Private Limited,08-08-2022,51000,8075,0,51,12,8,133.0,42.0,64,31.05.2025
+301,12A,Mizoram State,Mizoram,Tripura Natural Gas Company Limited,19-04-2024,291562,0,0,75,0,0,1002.0,42.0,0,31.05.2025
+302,12.01,Arunachal Pradesh State,Arunachal Pradesh,Consortium of BPCL & OIL India Ltd,19-04-2024,19000,0,0,26,0,0,150.0,6.0,0,31.05.2025
+303,12.02,Meghalaya State,Meghalaya,Consortium of HCG (KCE) Private Limited & Others,19-04-2024,356000,0,0,314,0,0,2105.0,88.0,0,31.05.2025
+304,12.03,Manipur State,Manipur,Tripura Natural Gas Company Limited,22-04-2024,100439,0,0,39,0,0,180.0,8.0,0,31.05.2025
+305,12.04,Nagaland State,Nagaland,HPOIL Gas Private Limited,19-04-2024,356589,0,0,63,0,0,189.0,8.0,0,31.05.2025
+306,12.05,Sikkim State,Sikkim,Hindustan Petroleum Corporation Limited,19-04-2024,177399,0,0,45,0,0,657.0,27.0,0,31.05.2025
+307,12.06,"Anantnag, Bandipora, Baramulla, Budgam, Doda, Ganderbal, Kargil, Kishtwar, Kulgam, Kupwara, Leh, Poonch, Pulwama, Rajouri, Ramban,
+Shopian, Shrinagar","Jammu & Kashmir, Ladakh",Bharat Petroleum Corporation Limited,19-04-2024,30804,0,0,23,0,0,360.0,15.0,0,31.05.2025

@@ -1,0 +1,7 @@
+id,password,last_login,is_superuser,first_name,last_name,is_staff,is_active,date_joined,email,isBanned,username,full_name,company,designation,phone
+2,pbkdf2_sha256$720000$r5dSl1e0kvpFtlwjFPeoW1$M8MVwg9gg3oblDOKCTLfzWk5DmB/s8wuML0/LlDdVOQ=,,False,,,False,True,2024-10-27 21:21:05+00:00,info@gna.energy,False,gna-energy,,,,
+7,pbkdf2_sha256$720000$U1Z9CfRhdrKm6C9KSIKNaT$6rzHoEHR6wiwT1hvuyEd/tlteisfkac0rJ59+682E34=,,False,,,False,True,2024-10-29 11:18:23.774043+00:00,akshiittyagi@gmail.com,False,akshiittyagi@gmail.com,Akshit Tyagi,GNA Energy,Software Developer,9810576763
+9,pbkdf2_sha256$720000$BLHi7OQIXKi5pzVgvbsXfG$N2Ae6H8SiI7dmeFK7yMw7gGNXv+F18OFtNS+JVRVBfg=,,False,,,False,True,2024-10-29 11:24:46.844686+00:00,akshit@gna.energy,False,akshit@gna.energy,Akshit Tyagi,GNA Energy,SD,9810576763
+10,pbkdf2_sha256$720000$hAbaXdHb46czcdrSaj3rTu$T0FlD/rons0a6k6CruhXcInNsoRwoJbe3Ox8CTWysiI=,,False,,,False,True,2024-10-30 10:17:26.610486+00:00,sanjeev@gna.energy,False,sanjeev@gna.energy,Sanjeev Kumar,GNA Energy,MD,9780056010
+11,pbkdf2_sha256$720000$92hE7Ypk0LZ9RUBrAmttKO$y7kxBzBqUk2RUBM/5HUn2SptIkrcD/1TNlfCntsSjdY=,,False,Ravi,Singh,False,True,2024-10-30 12:43:30+00:00,ravikumar.singh@igxindia.com,False,ravikumar.singh@igxindia.com,,,,
+12,pbkdf2_sha256$720000$BaA4e7veQJLk55ks0QleLb$O5oAz11Fd3SI6XJSZFaXeilvwxweDdsSlSaaL2o7MOw=,,False,,,False,True,2024-10-30 12:45:29+00:00,rajesh.mediratta@igxindia.com,False,rajesh.mediratta@igxindia.com,,IGX,,

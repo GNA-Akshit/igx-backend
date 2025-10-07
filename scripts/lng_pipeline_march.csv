@@ -1,0 +1,73 @@
+nature,length_km,capacity_mmscmd,company,year,file_date
+Operational,11005,233.2,GAIL,2025,31.03.2025
+Operational,2815,43,GSPL,2026,31.03.2025
+Operational,1483,85,PL,2027,31.03.2025
+Operational,143,20,IOCL,2028,31.03.2025
+Operational,107,2.4,AGCL,2029,31.03.2025
+Operational,304,3.5,RGPL,2030,31.03.2025
+Operational,73,5.1,GGL,2031,31.03.2025
+Operational,42,0.7,DFPCL,2032,31.03.2025
+Operational,24,6,ONGC,2033,31.03.2025
+Operational,1302,0,GIGL,2034,31.03.2025
+Operational,0,0,GTIL,2035,31.03.2025
+Operational,560,0,Others,2036,31.03.2025
+Operational,233.2,5064,GAIL,2037,31.03.2025
+Operational,43,0,GSPL,2038,31.03.2025
+Operational,85,0,PL,2039,31.03.2025
+Operational,20,1087,IOCL,2040,31.03.2025
+Operational,2.4,0,AGCL,2041,31.03.2025
+Operational,3.5,0,RGPL,2042,31.03.2025
+Operational,5.1,0,GGL,2043,31.03.2025
+Operational,0.7,0,DFPCL,2044,31.03.2025
+Operational,6,0,ONGC,2045,31.03.2025
+Operational,0,1302,GIGL,2046,31.03.2025
+Operational,0,0,GTIL,2047,31.03.2025
+Operational,0,560,Others,2048,31.03.2025
+Partially commissioned,5064,0,GAIL,2049,31.03.2025
+Partially commissioned,0,0,GSPL,2050,31.03.2025
+Partially commissioned,0,0,PL,2051,31.03.2025
+Partially commissioned,1087,0,IOCL,2052,31.03.2025
+Partially commissioned,0,0,AGCL,2053,31.03.2025
+Partially commissioned,0,0,RGPL,2054,31.03.2025
+Partially commissioned,0,0,GGL,2055,31.03.2025
+Partially commissioned,0,0,DFPCL,2056,31.03.2025
+Partially commissioned,0,0,ONGC,2057,31.03.2025
+Partially commissioned,1302,0,GIGL,2058,31.03.2025
+Partially commissioned,0,0,GTIL,2059,31.03.2025
+Partially commissioned,560,0,Others,2060,31.03.2025
+Partially commissioned,0,16069,GAIL,2061,31.03.2025
+Partially commissioned,0,2815,GSPL,2062,31.03.2025
+Partially commissioned,0,1483,PL,2063,31.03.2025
+Partially commissioned,0,1230,IOCL,2064,31.03.2025
+Partially commissioned,0,107,AGCL,2065,31.03.2025
+Partially commissioned,0,304,RGPL,2066,31.03.2025
+Partially commissioned,0,73,GGL,2067,31.03.2025
+Partially commissioned,0,42,DFPCL,2068,31.03.2025
+Partially commissioned,0,24,ONGC,2069,31.03.2025
+Partially commissioned,0,1302,GIGL,2070,31.03.2025
+Partially commissioned,0,0,GTIL,2071,31.03.2025
+Partially commissioned,0,560,Others,2072,31.03.2025
+Under construction ,3605,26.3,GAIL,2073,31.03.2025
+Under construction ,100,3,GSPL,2074,31.03.2025
+Under construction ,0,0,PL,2075,31.03.2025
+Under construction ,409,1,IOCL,2076,31.03.2025
+Under construction ,0,0,AGCL,2077,31.03.2025
+Under construction ,0,0,RGPL,2078,31.03.2025
+Under construction ,0,0,GGL,2079,31.03.2025
+Under construction ,0,0,DFPCL,2080,31.03.2025
+Under construction ,0,0,ONGC,2081,31.03.2025
+Under construction ,899,36,GIGL,2082,31.03.2025
+Under construction ,220,42,GTIL,2083,31.03.2025
+Under construction ,3961,0,Others,2084,31.03.2025
+Under construction ,26.3,19674,GAIL,2085,31.03.2025
+Under construction ,3,2915,GSPL,2086,31.03.2025
+Under construction ,0,1483,PL,2087,31.03.2025
+Under construction ,1,1639,IOCL,2088,31.03.2025
+Under construction ,0,107,AGCL,2089,31.03.2025
+Under construction ,0,304,RGPL,2090,31.03.2025
+Under construction ,0,73,GGL,2091,31.03.2025
+Under construction ,0,42,DFPCL,2092,31.03.2025
+Under construction ,0,24,ONGC,2093,31.03.2025
+Under construction ,36,2201,GIGL,2094,31.03.2025
+Under construction ,42,220,GTIL,2095,31.03.2025
+Under construction ,0,4521,Others,2096,31.03.2025

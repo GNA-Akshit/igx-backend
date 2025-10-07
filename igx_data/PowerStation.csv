@@ -1,0 +1,230 @@
+id,power_station_name,installed_capacity_mw,state,tentative_generation_during_the_month_mus,actual_generation_mus,domestic_gas_alloted_mmscmd_apm_non_apm_pmt,domestic_gas_alloted_mmscmd_kgd_six_firm,domestic_gas_alloted_mmscmd_total,rlng_imported_long_term_contratcs,gas_consumed_supplied_mmscmd_domestic_apm_non_apm_pmt,gas_consumed_supplied_mmscmd_domestic_kgd_six_auctioned,gas_consumed_supplied_mmscmd_domestic_total,gas_consumed_supplied_mmscmd_rlng_imported_long_term,gas_consumed_supplied_mmscmd_rlng_imported_spot,gas_consumed_supplied_mmscmd_rlng_imported_total,gas_consumed_supplied_mmscmd_total,alternate_fuel_used_kl_naptha,alternate_fuel_used_kl_hsd,sector,plant_connected,month,year
+499,FARIDABAD CCPP,431.59,HARYANA,1.06,1.06,1.46,0.35,1.81,0.2,0.0,0.0,0.0,0.0,0.02,0.02,0.02,0.0,0.0,PowerStationSector object (1),Plants connected with gas grid ,April,2024
+500,ANTA CCPP,419.33,Rajasthan,68.23,68.23,1.31,0.24,1.55,0.5,0.0,0.0,0.0,0.34,0.33,0.67,0.67,0.0,0.0,PowerStationSector object (1),Plants connected with gas grid ,April,2024
+501,AURAIYA CCPP,663.36,UTTAR PRADESH,98.52,98.52,2.17,0.3,2.47,1.0,0.0,0.0,0.0,0.53,0.42,0.95,0.95,0.0,0.0,PowerStationSector object (1),Plants connected with gas grid ,April,2024
+502,DADRI CCPP,829.78,UTTAR PRADESH,102.21,102.21,2.39,0.86,3.25,0.3,0.0,0.0,0.0,0.46,0.49,0.95,0.95,0.0,0.0,PowerStationSector object (1),Plants connected with gas grid ,April,2024
+503,GANDHAR CCPP,657.39,Gujarat,110.33,110.33,2.56,0.63,3.19,0.0,0.0,0.0,0.0,0.7,0.23,0.93,0.93,0.0,0.0,PowerStationSector object (1),Plants connected with gas grid ,April,2024
+504,KAWAS CCPP,656.2,Gujarat,105.56,105.56,3.64,2.08,5.72,0.0,0.0,0.0,0.0,0.6,0.28,0.88,0.88,0.0,0.0,PowerStationSector object (1),Plants connected with gas grid ,April,2024
+505,RATNAGIRI CCPP,1967.08,MAHARASHTRA,183.55,183.08,0.9,7.6,8.5,1.75,0.0,0.0,0.0,0.0,1.25,1.25,1.25,0.0,0.0,PowerStationSector object (1),Plants connected with gas grid ,April,2024
+506,I.P.CCPP,270.0,DELHI,6.98,6.98,0.95,0.0,0.95,0.6,0.0,0.0,0.0,0.07,0.0,0.07,0.07,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,April,2024
+507,PRAGATI CCGT-III,1500.0,DELHI,258.42,258.42,1.56,0.93,2.49,0.0,1.38,0.0,1.38,0.0,0.25,0.25,1.63,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,April,2024
+508,PRAGATI CCPP,330.4,DELHI,30.81,30.81,2.05,0.0,2.05,0.2,0.0,0.0,0.0,0.17,0.0,0.17,0.17,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,April,2024
+509,DHOLPUR CCPP,330.0,Rajasthan,0.0,0.0,1.5,0.1,1.6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,April,2024
+510,DHUVARAN CCPP,594.72,Gujarat,14.73,14.73,0.25,0.44,0.69,0.25,0.0,0.0,0.0,0.0,0.17,0.17,0.17,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,April,2024
+511,HAZIRA CCPP,156.1,Gujarat,0.0,0.0,0.8,0.01,0.81,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,April,2024
+512,HAZIRA CCPP EXT,351.0,Gujarat,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.1,0.1,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,April,2024
+513,PIPAVAV CCPP,702.0,Gujarat,21.95,21.95,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.2,0.2,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,April,2024
+514,UTRAN CCPP,374.0,Gujarat,14.64,14.64,0.0,1.45,1.45,0.24,0.0,0.0,0.0,0.0,0.2,0.2,0.2,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,April,2024
+515,URAN CCPP,672.0,MAHARASHTRA,225.51,225.51,3.5,1.4,4.9,0.0,1.78,0.0,1.78,0.0,0.0,0.0,1.78,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,April,2024
+516,JEGURUPADU CCPP PH,235.4,Andhra Pradesh,11.12,11.12,1.1,0.21,1.31,0.0,0.0,0.09,0.09,0.0,0.0,0.0,0.09,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,April,2024
+517,RITHALA CCPP,108.0,DELHI,0.0,0.0,0.0,0.4,0.4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,April,2024
+518,GAMA CCPP,225.0,UTTARAKHAND,72.32,72.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.5,0.5,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,April,2024
+519,SRAVANTHI CCPP,439.0,UTTARAKHAND,185.38,185.38,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.27,1.27,1.27,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,April,2024
+520,BARODA CCPP,160.0,Gujarat,0.0,0.0,0.36,0.09,0.45,0.3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,April,2024
+521,ESSAR CCPP,300.0,Gujarat,0.0,0.0,0.0,1.17,1.17,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,April,2024
+522,PEGUTHAN CCPP,655.0,Gujarat,0.0,0.0,0.13,1.3,1.43,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,April,2024
+523,SUGEN CCPP,1147.5,Gujarat,487.4,487.4,0.9,3.31,4.21,1.14,0.0,0.0,0.0,1.42,1.64,3.06,3.06,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,April,2024
+524,UNOSUGEN CCPP,382.5,Gujarat,156.9,156.9,0.0,0.0,0.0,0.0,0.0,0.43,0.43,0.0,0.53,0.53,0.97,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,April,2024
+525,DGEN MEGA CCPP,1200.0,Gujarat,489.8,489.8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,3.0,3.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,April,2024
+526,TROMBAY CCPP,180.0,MAHARASHTRA,120.44,120.44,1.5,0.0,1.5,1.0,0.85,0.0,0.85,0.0,0.0,0.0,0.85,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,April,2024
+527,MANGAON CCPP,388.0,MAHARASHTRA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,April,2024
+528,GAUTAMI CCPP,464.0,Andhra Pradesh,0.0,0.0,1.96,1.86,3.82,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,April,2024
+529,GMR Energy Ltd - Kakinada,220.0,Andhra Pradesh,0.0,0.0,0.0,0.88,0.88,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,April,2024
+530,GREL CCPP (Rajahmundry),768.0,Andhra Pradesh,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,April,2024
+531,GODAVARI CCPP,208.0,Andhra Pradesh,0.0,0.0,1.04,0.0,1.04,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,April,2024
+532,JEGURUPADU CCPP PH II,220.0,Andhra Pradesh,0.0,0.0,1.34,0.88,2.22,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,April,2024
+533,KONASEEMA CCPP,445.0,Andhra Pradesh,0.0,0.0,0.0,1.78,1.78,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,April,2024
+534,KONDAPALLI EXTN CCPP,366.0,Andhra Pradesh,0.0,0.0,0.0,1.46,1.46,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,April,2024
+535,KONDAPALLI ST-3 CCPP,742.0,Andhra Pradesh,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,April,2024
+536,KONDAPALLI CCPP,368.14,Andhra Pradesh,0.0,0.0,1.46,0.36,1.82,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,April,2024
+537,PEDDAPURAM CCPP,220.0,Andhra Pradesh,0.0,0.0,0.84,0.25,1.09,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,April,2024
+538,VEMAGIRI CCPP,370.0,Andhra Pradesh,0.0,0.0,1.64,1.48,3.12,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,April,2024
+539,VIJJESWARAM CCPP,272.0,Andhra Pradesh,0.0,0.0,1.32,0.0,1.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,April,2024
+540,KATHALGURI CCPP,291.0,ASSAM,142.57,142.57,1.4,0.0,1.4,0.0,1.35,0.0,1.35,0.0,0.0,0.0,1.35,0.0,0.0,PowerStationSector object (1),Plants connected with Isolated fields,April,2024
+541,AGARTALA GT,135.0,Tripura,44.28,44.28,0.75,0.0,0.75,0.0,0.42,0.0,0.42,0.0,0.0,0.0,0.42,0.0,0.0,PowerStationSector object (1),Plants connected with Isolated fields,April,2024
+542,MONARCHAK CCPP,101.0,Tripura,44.54,44.54,0.5,0.0,0.5,0.0,0.36,0.0,0.36,0.0,0.0,0.0,0.36,0.0,0.0,PowerStationSector object (1),Plants connected with Isolated fields,April,2024
+543,TRIPURA CCPP,726.6,Tripura,316.48,316.48,2.65,0.0,2.65,0.0,2.18,0.0,2.18,0.0,0.0,0.0,2.18,0.0,0.0,PowerStationSector object (1),Plants connected with Isolated fields,April,2024
+544,RAMGARH CCPP,273.8,Rajasthan,20.62,20.62,1.65,0.0,1.65,0.0,0.32,0.0,0.32,0.0,0.0,0.0,0.32,0.0,0.21,PowerStationSector object (3),Plants connected with Isolated fields,April,2024
+545,KARAIKAL CCPP,32.5,PUDUCHERRY,16.5,16.5,0.2,0.0,0.2,0.0,0.15,0.0,0.15,0.0,0.0,0.0,0.15,0.0,0.0,PowerStationSector object (3),Plants connected with Isolated fields,April,2024
+546,KOVIKALPAL CCPP,107.0,Tamil Nadu,0.0,0.0,0.45,0.0,0.45,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with Isolated fields,April,2024
+547,KUTTALAM CCPP,100.0,Tamil Nadu,58.7,58.7,0.45,0.0,0.45,0.0,0.38,0.0,0.38,0.0,0.0,0.0,0.38,0.0,0.0,PowerStationSector object (3),Plants connected with Isolated fields,April,2024
+548,VALUTHUR CCPP,186.2,Tamil Nadu,89.08,89.08,0.89,0.0,0.89,0.0,0.7,0.0,0.7,0.0,0.0,0.0,0.7,0.0,0.0,PowerStationSector object (3),Plants connected with Isolated fields,April,2024
+549,LAKWA GT,97.2,ASSAM,39.24,39.24,0.5,0.0,0.5,0.0,0.39,0.0,0.39,0.0,0.0,0.0,0.39,0.0,0.0,PowerStationSector object (3),Plants connected with Isolated fields,April,2024
+550,LAKWA REPLACEMENT,69.8,ASSAM,35.17,35.17,0.4,0.0,0.4,0.0,0.27,0.0,0.27,0.0,0.0,0.0,0.27,0.0,0.0,PowerStationSector object (3),Plants connected with Isolated fields,April,2024
+551,NAMRUP CCPP,139.4,ASSAM,82.71,82.71,0.66,0.0,0.66,0.0,0.67,0.0,0.67,0.0,0.0,0.0,0.67,0.0,0.0,PowerStationSector object (3),Plants connected with Isolated fields,April,2024
+552,BARAMURA GT,42.0,Tripura,0.0,0.0,0.4,0.0,0.4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with Isolated fields,April,2024
+553,ROKHIA GT,63.0,Tripura,25.33,25.33,0.5,0.0,0.5,0.0,0.38,0.0,0.38,0.0,0.0,0.0,0.38,0.0,0.0,PowerStationSector object (3),Plants connected with Isolated fields,April,2024
+554,KARUPPUR CCPP,119.8,Tamil Nadu,0.0,0.0,0.5,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with Isolated fields,April,2024
+555,P.NALLUR CCPP,330.5,Tamil Nadu,0.0,0.0,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with Isolated fields,April,2024
+556,VALANTARVY CCPP,52.8,Tamil Nadu,0.0,0.0,0.38,0.0,0.38,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with Isolated fields,April,2024
+557,FARIDABAD CCPP,431.59,HARYANA,100.61,100.61,1.46,0.35,1.81,0.2,0.0,0.0,0.0,0.57,0.2,0.77,0.77,0.0,0.0,PowerStationSector object (1),Plants connected with gas grid ,May,2024
+558,ANTA CCPP,419.33,Rajasthan,104.32,104.32,1.31,0.24,1.55,0.5,0.0,0.0,0.0,0.51,0.39,0.9,0.9,0.0,0.0,PowerStationSector object (1),Plants connected with gas grid ,May,2024
+559,AURAIYA CCPP,663.36,UTTAR PRADESH,135.28,135.28,2.17,0.3,2.47,1.0,0.0,0.0,0.0,0.74,0.49,1.23,1.23,0.0,0.0,PowerStationSector object (1),Plants connected with gas grid ,May,2024
+560,DADRI CCPP,829.78,UTTAR PRADESH,179.43,179.43,2.39,0.86,3.25,0.3,0.0,0.0,0.0,1.0,0.38,1.38,1.38,0.0,0.0,PowerStationSector object (1),Plants connected with gas grid ,May,2024
+561,GANDHAR CCPP,657.39,Gujarat,174.1,174.1,2.56,0.63,3.19,0.0,0.0,0.0,0.0,0.99,0.34,1.33,1.33,0.0,0.0,PowerStationSector object (1),Plants connected with gas grid ,May,2024
+562,KAWAS CCPP,656.2,Gujarat,148.74,148.74,3.64,2.08,5.72,0.0,0.0,0.0,0.0,0.83,0.34,1.17,1.17,0.0,0.0,PowerStationSector object (1),Plants connected with gas grid ,May,2024
+563,RATNAGIRI CCPP,1967.08,MAHARASHTRA,338.56,338.56,0.9,7.6,8.5,1.75,0.0,0.0,0.0,2.21,0.0,2.21,2.21,0.0,0.0,PowerStationSector object (1),Plants connected with gas grid ,May,2024
+564,I.P.CCPP,270.0,DELHI,38.04,38.04,0.95,0.0,0.95,0.6,0.0,0.0,0.0,0.41,0.0,0.41,0.41,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,May,2024
+565,PRAGATI CCGT-III,1500.0,DELHI,549.3,549.3,1.56,0.93,2.49,0.0,1.54,0.0,1.54,0.14,1.79,1.92,3.46,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,May,2024
+566,PRAGATI CCPP,330.4,DELHI,169.97,169.97,2.05,0.0,2.05,0.2,0.0,0.0,0.0,1.16,0.0,1.16,1.16,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,May,2024
+567,DHOLPUR CCPP,330.0,Rajasthan,4.95,4.95,1.5,0.1,1.6,0.0,0.0,0.0,0.0,0.0,0.08,0.08,0.08,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,May,2024
+568,DHUVARAN CCPP,594.72,Gujarat,121.03,121.03,0.25,0.44,0.69,0.25,0.0,0.0,0.0,0.0,0.88,0.88,0.88,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,May,2024
+569,HAZIRA CCPP,156.1,Gujarat,0.0,0.0,0.8,0.01,0.81,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,May,2024
+570,HAZIRA CCPP EXT,351.0,Gujarat,112.9,112.9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.3,0.43,0.73,0.73,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,May,2024
+571,PIPAVAV CCPP,702.0,Gujarat,141.71,141.71,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.25,1.25,1.25,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,May,2024
+572,UTRAN CCPP,374.0,Gujarat,88.46,88.46,0.0,1.45,1.45,0.24,0.0,0.0,0.0,0.0,0.61,0.61,0.61,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,May,2024
+573,URAN CCPP,672.0,MAHARASHTRA,210.77,210.77,3.5,1.4,4.9,0.0,1.73,0.0,1.73,0.0,0.0,0.0,1.73,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,May,2024
+574,JEGURUPADU CCPP PH,235.4,Andhra Pradesh,23.4,23.4,1.1,0.21,1.31,0.0,0.15,0.0,0.15,0.0,0.0,0.0,0.15,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,May,2024
+575,RITHALA CCPP,108.0,DELHI,0.0,0.0,0.0,0.4,0.4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,May,2024
+576,GAMA CCPP,225.0,UTTARAKHAND,94.5,94.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.94,0.94,0.94,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,May,2024
+577,SRAVANTHI CCPP,439.0,UTTARAKHAND,115.81,115.81,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.79,0.79,0.79,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,May,2024
+578,BARODA CCPP,160.0,Gujarat,0.0,0.0,0.36,0.09,0.45,0.3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,May,2024
+579,ESSAR CCPP,300.0,Gujarat,0.0,0.0,0.0,1.17,1.17,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,May,2024
+580,PEGUTHAN CCPP,655.0,Gujarat,0.0,0.0,0.13,1.3,1.43,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,May,2024
+581,SUGEN CCPP,1147.5,Gujarat,532.09,532.09,0.9,3.31,4.21,1.14,0.0,0.0,0.0,0.36,2.77,3.13,3.13,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,May,2024
+582,UNOSUGEN CCPP,382.5,Gujarat,186.04,186.04,0.0,0.0,0.0,0.0,0.0,0.24,0.24,0.0,0.83,0.83,1.07,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,May,2024
+583,DGEN MEGA CCPP,1200.0,Gujarat,432.61,432.61,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.65,2.65,2.65,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,May,2024
+584,TROMBAY CCPP,180.0,MAHARASHTRA,120.36,120.36,1.5,0.0,1.5,1.0,0.83,0.0,0.83,0.0,0.0,0.0,0.83,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,May,2024
+585,MANGAON CCPP,388.0,MAHARASHTRA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,May,2024
+586,GAUTAMI CCPP,464.0,Andhra Pradesh,0.0,0.0,1.96,1.86,3.82,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,May,2024
+587,GREL CCPP (Rajahmundry),768.0,Andhra Pradesh,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,May,2024
+588,GODAVARI CCPP,208.0,Andhra Pradesh,0.0,0.0,1.04,0.0,1.04,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,May,2024
+589,JEGURUPADU CCPP PH II,220.0,Andhra Pradesh,0.0,0.0,1.34,0.88,2.22,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,May,2024
+590,KONASEEMA CCPP,445.0,Andhra Pradesh,0.0,0.0,0.0,1.78,1.78,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,May,2024
+591,KONDAPALLI EXTN CCPP,366.0,Andhra Pradesh,0.0,0.0,0.0,1.46,1.46,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,May,2024
+592,KONDAPALLI ST-3 CCPP,742.0,Andhra Pradesh,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,May,2024
+593,KONDAPALLI CCPP,368.14,Andhra Pradesh,0.0,0.0,1.46,0.36,1.82,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,May,2024
+594,PEDDAPURAM CCPP,220.0,Andhra Pradesh,0.0,0.0,0.84,0.25,1.09,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,May,2024
+595,VEMAGIRI CCPP,370.0,Andhra Pradesh,0.0,0.0,1.64,1.48,3.12,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,May,2024
+596,VIJJESWARAM CCPP,272.0,Andhra Pradesh,0.0,0.0,1.32,0.0,1.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,May,2024
+597,KATHALGURI CCPP,291.0,ASSAM,140.88,140.88,1.4,0.0,1.4,0.0,1.33,0.0,1.33,0.0,0.0,0.0,1.33,0.0,0.0,PowerStationSector object (1),Plants connected with Isolated fields,May,2024
+598,AGARTALA GT,135.0,Tripura,43.45,43.45,0.75,0.0,0.75,0.0,0.39,0.0,0.39,0.0,0.0,0.0,0.39,0.0,0.0,PowerStationSector object (1),Plants connected with Isolated fields,May,2024
+599,MONARCHAK CCPP,101.0,Tripura,46.84,46.84,0.5,0.0,0.5,0.0,0.36,0.0,0.36,0.0,0.0,0.0,0.36,0.0,0.0,PowerStationSector object (1),Plants connected with Isolated fields,May,2024
+600,TRIPURA CCPP,726.6,Tripura,319.66,319.66,2.65,0.0,2.65,0.0,2.16,0.0,2.16,0.0,0.0,0.0,2.16,0.0,0.0,PowerStationSector object (1),Plants connected with Isolated fields,May,2024
+601,RAMGARH CCPP,273.8,Rajasthan,23.58,23.58,1.65,0.0,1.65,0.0,0.37,0.0,0.37,0.0,0.0,0.0,0.37,0.0,0.21,PowerStationSector object (2),Plants connected with Isolated fields,May,2024
+602,KARAIKAL CCPP,32.5,PUDUCHERRY,17.97,17.97,0.2,0.0,0.2,0.0,0.15,0.0,0.15,0.0,0.0,0.0,0.15,0.0,0.0,PowerStationSector object (2),Plants connected with Isolated fields,May,2024
+603,KOVIKALPAL CCPP,107.0,Tamil Nadu,0.0,0.0,0.45,0.0,0.45,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (2),Plants connected with Isolated fields,May,2024
+604,KUTTALAM CCPP,100.0,Tamil Nadu,62.47,62.47,0.45,0.0,0.45,0.0,0.4,0.0,0.4,0.0,0.0,0.0,0.4,0.0,0.0,PowerStationSector object (2),Plants connected with Isolated fields,May,2024
+605,VALUTHUR CCPP,186.2,Tamil Nadu,87.2,87.2,0.89,0.0,0.89,0.0,0.62,0.0,0.62,0.0,0.0,0.0,0.62,0.0,0.0,PowerStationSector object (2),Plants connected with Isolated fields,May,2024
+606,LAKWA GT,97.2,ASSAM,40.6,40.6,0.5,0.0,0.5,0.0,0.39,0.0,0.39,0.0,0.0,0.0,0.39,0.0,0.0,PowerStationSector object (2),Plants connected with Isolated fields,May,2024
+607,LAKWA REPLACEMENT,69.8,ASSAM,36.31,36.31,0.4,0.0,0.4,0.0,0.27,0.0,0.27,0.0,0.0,0.0,0.27,0.0,0.0,PowerStationSector object (2),Plants connected with Isolated fields,May,2024
+608,NAMRUP CCPP,139.4,ASSAM,83.9,83.9,0.66,0.0,0.66,0.0,0.66,0.0,0.66,0.0,0.0,0.0,0.66,0.0,0.0,PowerStationSector object (2),Plants connected with Isolated fields,May,2024
+609,BARAMURA GT,42.0,Tripura,2.52,2.52,0.4,0.0,0.4,0.0,0.04,0.0,0.04,0.0,0.0,0.0,0.04,0.0,0.0,PowerStationSector object (2),Plants connected with Isolated fields,May,2024
+610,ROKHIA GT,63.0,Tripura,25.05,25.05,0.5,0.0,0.5,0.0,0.36,0.0,0.36,0.0,0.0,0.0,0.36,0.0,0.0,PowerStationSector object (2),Plants connected with Isolated fields,May,2024
+611,KARUPPUR CCPP,119.8,Tamil Nadu,0.0,0.0,0.5,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with Isolated fields,May,2024
+612,P.NALLUR CCPP,330.5,Tamil Nadu,0.0,0.0,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with Isolated fields,May,2024
+613,VALANTARVY CCPP,52.8,Tamil Nadu,0.0,0.0,0.38,0.0,0.38,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with Isolated fields,May,2024
+614,FARIDABAD CCPP,431.59,HARYANA,111.32,111.32,1.46,0.35,1.81,0.2,0.0,0.0,0.0,0.59,0.24,0.83,0.83,0.0,0.0,PowerStationSector object (1),Plants connected with gas grid ,June,2024
+615,ANTA CCPP,419.33,Rajasthan,106.8,106.8,1.31,0.24,1.55,0.5,0.0,0.0,0.0,0.26,0.64,0.9,0.9,0.0,0.0,PowerStationSector object (1),Plants connected with gas grid ,June,2024
+616,AURAIYA CCPP,663.36,UTTAR PRADESH,127.22,127.22,2.17,0.3,2.47,1.0,0.0,0.0,0.0,0.77,0.35,1.12,1.12,0.0,0.0,PowerStationSector object (1),Plants connected with gas grid ,June,2024
+617,DADRI CCPP,829.78,UTTAR PRADESH,153.27,153.27,2.39,0.86,3.25,0.3,0.0,0.0,0.0,0.9,0.3,1.2,1.2,0.0,0.0,PowerStationSector object (1),Plants connected with gas grid ,June,2024
+618,GANDHAR CCPP,657.39,Gujarat,124.98,124.98,2.56,0.63,3.19,0.0,0.0,0.0,0.0,0.79,0.22,1.01,1.01,0.0,0.0,PowerStationSector object (1),Plants connected with gas grid ,June,2024
+619,KAWAS CCPP,656.2,Gujarat,108.65,108.65,3.64,2.08,5.72,0.0,0.0,0.0,0.0,0.71,0.21,0.92,0.92,0.0,0.0,PowerStationSector object (1),Plants connected with gas grid ,June,2024
+620,RATNAGIRI CCPP,1967.08,MAHARASHTRA,201.73,201.73,0.9,7.6,8.5,1.75,0.0,0.0,0.0,1.38,0.0,1.38,1.38,0.0,0.0,PowerStationSector object (1),Plants connected with gas grid ,June,2024
+621,I.P.CCPP,270.0,DELHI,33.85,33.85,0.95,0.0,0.95,0.6,0.0,0.0,0.0,0.31,0.0,0.31,0.31,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,June,2024
+622,PRAGATI CCGT-III,1500.0,DELHI,517.46,517.46,1.56,0.93,2.49,0.0,1.54,0.0,1.54,0.0,1.8,1.8,3.34,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,June,2024
+623,PRAGATI CCPP,330.4,DELHI,206.28,206.28,2.05,0.0,2.05,0.2,0.0,0.0,0.0,1.42,0.0,1.42,1.42,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,June,2024
+624,DHOLPUR CCPP,330.0,Rajasthan,4.22,4.22,1.5,0.1,1.6,0.0,0.0,0.0,0.0,0.0,0.1,0.1,0.1,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,June,2024
+625,DHUVARAN CCPP,594.72,Gujarat,114.88,114.88,0.25,0.44,0.69,0.25,0.0,0.0,0.0,0.0,0.82,0.82,0.82,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,June,2024
+626,HAZIRA CCPP,156.1,Gujarat,0.0,0.0,0.8,0.01,0.81,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,June,2024
+627,HAZIRA CCPP EXT,351.0,Gujarat,57.14,57.14,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.02,0.36,0.38,0.38,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,June,2024
+628,PIPAVAV CCPP,702.0,Gujarat,163.42,163.42,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.12,1.12,1.12,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,June,2024
+629,UTRAN CCPP,374.0,Gujarat,85.85,85.85,0.0,1.45,1.45,0.24,0.0,0.0,0.0,0.0,0.56,0.56,0.56,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,June,2024
+630,URAN CCPP,672.0,MAHARASHTRA,200.69,200.69,3.5,1.4,4.9,0.0,1.63,0.0,1.63,0.0,0.0,0.0,1.63,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,June,2024
+631,JEGURUPADU CCPP PH,235.4,Andhra Pradesh,0.3,0.3,1.1,0.21,1.31,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,June,2024
+632,RITHALA CCPP,108.0,DELHI,0.0,0.0,0.0,0.4,0.4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,June,2024
+633,GAMA CCPP,225.0,UTTARAKHAND,61.13,61.13,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.43,0.43,0.43,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,June,2024
+634,SRAVANTHI CCPP,439.0,UTTARAKHAND,154.85,154.85,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.06,1.06,1.06,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,June,2024
+635,BARODA CCPP,160.0,Gujarat,0.0,0.0,0.36,0.09,0.45,0.3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,June,2024
+636,ESSAR CCPP,300.0,Gujarat,0.0,0.0,0.0,1.17,1.17,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,June,2024
+637,PEGUTHAN CCPP,655.0,Gujarat,0.0,0.0,0.13,1.3,1.43,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,June,2024
+638,SUGEN CCPP,1147.5,Gujarat,473.35,473.35,0.9,3.31,4.21,1.14,0.0,0.0,0.0,0.91,2.03,2.94,2.94,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,June,2024
+639,UNOSUGEN CCPP,382.5,Gujarat,147.63,147.63,0.0,0.0,0.0,0.0,0.0,0.2,0.2,0.0,0.71,0.71,0.91,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,June,2024
+640,DGEN MEGA CCPP,1200.0,Gujarat,402.13,402.13,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.43,2.43,2.43,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,June,2024
+641,TROMBAY CCPP,180.0,MAHARASHTRA,128.92,128.92,1.5,0.0,1.5,1.0,0.86,0.0,0.86,0.0,0.0,0.0,0.86,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,June,2024
+642,MANGAON CCPP,388.0,MAHARASHTRA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,June,2024
+643,GAUTAMI CCPP,464.0,Andhra Pradesh,0.0,0.0,1.96,1.86,3.82,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,June,2024
+644,GREL CCPP (Rajahmundry),768.0,Andhra Pradesh,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,June,2024
+645,GODAVARI CCPP,208.0,Andhra Pradesh,0.0,0.0,1.04,0.0,1.04,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,June,2024
+646,JEGURUPADU CCPP PH II,220.0,Andhra Pradesh,0.0,0.0,1.34,0.88,2.22,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,June,2024
+647,KONASEEMA CCPP,445.0,Andhra Pradesh,0.0,0.0,0.0,1.78,1.78,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,June,2024
+648,KONDAPALLI EXTN CCPP,366.0,Andhra Pradesh,31.47,31.47,0.0,1.46,1.46,0.0,0.0,0.0,0.0,0.0,0.23,0.23,0.23,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,June,2024
+649,KONDAPALLI ST-3 CCPP,742.0,Andhra Pradesh,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,June,2024
+650,KONDAPALLI CCPP,368.14,Andhra Pradesh,0.0,0.0,1.46,0.36,1.82,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,June,2024
+651,PEDDAPURAM CCPP,220.0,Andhra Pradesh,0.0,0.0,0.84,0.25,1.09,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,June,2024
+652,VEMAGIRI CCPP,370.0,Andhra Pradesh,0.0,0.0,1.64,1.48,3.12,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,June,2024
+653,VIJJESWARAM CCPP,272.0,Andhra Pradesh,0.0,0.0,1.32,0.0,1.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,June,2024
+654,KATHALGURI CCPP,291.0,ASSAM,132.15,132.15,1.4,0.0,1.4,0.0,1.32,0.0,1.32,0.0,0.0,0.0,1.32,0.0,0.0,PowerStationSector object (1),Plants connected with Isolated fields,June,2024
+655,AGARTALA GT,135.0,Tripura,49.01,49.01,0.75,0.0,0.75,0.0,0.47,0.0,0.47,0.0,0.0,0.0,0.47,0.0,0.0,PowerStationSector object (1),Plants connected with Isolated fields,June,2024
+656,MONARCHAK CCPP,101.0,Tripura,42.88,42.88,0.5,0.0,0.5,0.0,0.34,0.0,0.34,0.0,0.0,0.0,0.34,0.0,0.0,PowerStationSector object (1),Plants connected with Isolated fields,June,2024
+657,TRIPURA CCPP,726.6,Tripura,293.58,293.58,2.65,0.0,2.65,0.0,2.1,0.0,2.1,0.0,0.0,0.0,2.1,0.0,0.0,PowerStationSector object (1),Plants connected with Isolated fields,June,2024
+658,RAMGARH CCPP,273.8,Rajasthan,25.23,25.23,1.65,0.0,1.65,0.0,0.42,0.0,0.42,0.0,0.0,0.0,0.42,0.0,0.21,PowerStationSector object (2),Plants connected with Isolated fields,June,2024
+659,KARAIKAL CCPP,32.5,PUDUCHERRY,17.7,17.7,0.2,0.0,0.2,0.0,0.15,0.0,0.15,0.0,0.0,0.0,0.15,0.0,0.0,PowerStationSector object (2),Plants connected with Isolated fields,June,2024
+660,KOVIKALPAL CCPP,107.0,Tamil Nadu,0.0,0.0,0.45,0.0,0.45,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (2),Plants connected with Isolated fields,June,2024
+661,KUTTALAM CCPP,100.0,Tamil Nadu,56.09,56.09,0.45,0.0,0.45,0.0,0.38,0.0,0.38,0.0,0.0,0.0,0.38,0.0,0.0,PowerStationSector object (2),Plants connected with Isolated fields,June,2024
+662,VALUTHUR CCPP,186.2,Tamil Nadu,92.79,92.79,0.89,0.0,0.89,0.0,0.68,0.0,0.68,0.0,0.0,0.0,0.68,0.0,0.0,PowerStationSector object (2),Plants connected with Isolated fields,June,2024
+663,LAKWA GT,97.2,ASSAM,38.13,38.13,0.5,0.0,0.5,0.0,0.37,0.0,0.37,0.0,0.0,0.0,0.37,0.0,0.0,PowerStationSector object (2),Plants connected with Isolated fields,June,2024
+664,LAKWA REPLACEMENT,69.8,ASSAM,39.17,39.17,0.4,0.0,0.4,0.0,0.3,0.0,0.3,0.0,0.0,0.0,0.3,0.0,0.0,PowerStationSector object (2),Plants connected with Isolated fields,June,2024
+665,NAMRUP CCPP,139.4,ASSAM,80.55,80.55,0.66,0.0,0.66,0.0,0.66,0.0,0.66,0.0,0.0,0.0,0.66,0.0,0.0,PowerStationSector object (2),Plants connected with Isolated fields,June,2024
+666,BARAMURA GT,42.0,Tripura,0.53,0.53,0.4,0.0,0.4,0.0,0.02,0.0,0.02,0.0,0.0,0.0,0.02,0.0,0.0,PowerStationSector object (2),Plants connected with Isolated fields,June,2024
+667,ROKHIA GT,63.0,Tripura,18.39,18.39,0.5,0.0,0.5,0.0,0.27,0.0,0.27,0.0,0.0,0.0,0.27,0.0,0.0,PowerStationSector object (2),Plants connected with Isolated fields,June,2024
+668,KARUPPUR CCPP,119.8,Tamil Nadu,0.0,0.0,0.5,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with Isolated fields,June,2024
+669,P.NALLUR CCPP,330.5,Tamil Nadu,0.0,0.0,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with Isolated fields,June,2024
+670,VALANTARVY CCPP,52.8,Tamil Nadu,0.0,0.0,0.38,0.0,0.38,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with Isolated fields,June,2024
+671,FARIDABAD CCPP,431.59,HARYANA,0.0,0.0,1.46,0.35,1.81,0.2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (1),Plants connected with gas grid ,July,2024
+672,ANTA CCPP,419.33,Rajasthan,19.25,19.25,1.31,0.24,1.55,0.5,0.0,0.0,0.0,0.08,0.15,0.23,0.23,0.0,0.0,PowerStationSector object (1),Plants connected with gas grid ,July,2024
+673,AURAIYA CCPP,663.36,UTTAR PRADESH,25.76,25.76,2.17,0.3,2.47,1.0,0.0,0.0,0.0,0.19,0.11,0.3,0.3,0.0,0.0,PowerStationSector object (1),Plants connected with gas grid ,July,2024
+674,DADRI CCPP,829.78,UTTAR PRADESH,28.33,28.33,2.39,0.86,3.25,0.3,0.0,0.0,0.0,0.2,0.11,0.31,0.31,0.0,0.0,PowerStationSector object (1),Plants connected with gas grid ,July,2024
+675,GANDHAR CCPP,657.39,Gujarat,25.7,25.7,2.56,0.63,3.19,0.0,0.0,0.0,0.0,0.18,0.09,0.27,0.27,0.0,0.0,PowerStationSector object (1),Plants connected with gas grid ,July,2024
+676,KAWAS CCPP,656.2,Gujarat,24.19,24.19,3.64,2.08,5.72,0.0,0.0,0.0,0.0,0.16,0.1,0.26,0.26,0.0,0.0,PowerStationSector object (1),Plants connected with gas grid ,July,2024
+677,RATNAGIRI CCPP,1967.08,MAHARASHTRA,249.65,249.65,0.9,7.6,8.5,1.75,0.0,0.0,0.0,1.56,0.0,1.56,1.56,0.0,0.0,PowerStationSector object (1),Plants connected with gas grid ,July,2024
+678,I.P.CCPP,270.0,DELHI,12.14,12.14,0.95,0.0,0.95,0.6,0.11,0.0,0.11,0.0,0.0,0.0,0.11,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,July,2024
+679,PRAGATI CCGT-III,1500.0,DELHI,349.15,349.15,1.56,0.93,2.49,0.0,1.45,0.0,1.45,0.0,0.76,0.76,2.21,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,July,2024
+680,PRAGATI CCPP,330.4,DELHI,116.86,116.86,2.05,0.0,2.05,0.2,0.0,0.0,0.0,0.8,0.0,0.8,0.8,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,July,2024
+681,DHOLPUR CCPP,330.0,Rajasthan,36.62,36.62,1.5,0.1,1.6,0.0,0.0,0.0,0.0,0.0,0.25,0.25,0.25,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,July,2024
+682,DHUVARAN CCPP,594.72,Gujarat,18.33,18.33,0.25,0.44,0.69,0.25,0.0,0.0,0.0,0.0,0.15,0.15,0.15,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,July,2024
+683,HAZIRA CCPP,156.1,Gujarat,0.0,0.0,0.8,0.01,0.81,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,July,2024
+684,HAZIRA CCPP EXT,351.0,Gujarat,2.07,2.07,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.03,0.03,0.03,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,July,2024
+685,PIPAVAV CCPP,702.0,Gujarat,2.27,2.27,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.01,0.01,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,July,2024
+686,UTRAN CCPP,374.0,Gujarat,24.15,24.15,0.0,1.45,1.45,0.24,0.0,0.0,0.0,0.0,0.17,0.17,0.17,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,July,2024
+687,URAN CCPP,672.0,MAHARASHTRA,194.24,194.24,3.5,1.4,4.9,0.0,1.58,0.0,1.58,0.0,0.0,0.0,1.58,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,July,2024
+688,JEGURUPADU CCPP PH,235.4,Andhra Pradesh,0.0,0.0,1.1,0.21,1.31,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (2),Plants connected with gas grid ,July,2024
+689,RITHALA CCPP,108.0,DELHI,0.0,0.0,0.0,0.4,0.4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,July,2024
+690,GAMA CCPP,225.0,UTTARAKHAND,42.0,42.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.28,0.28,0.28,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,July,2024
+691,SRAVANTHI CCPP,439.0,UTTARAKHAND,68.06,68.06,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.46,0.46,0.46,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,July,2024
+692,BARODA CCPP,160.0,Gujarat,0.0,0.0,0.36,0.09,0.45,0.3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,July,2024
+693,ESSAR CCPP,300.0,Gujarat,0.0,0.0,0.0,1.17,1.17,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,July,2024
+694,PEGUTHAN CCPP,655.0,Gujarat,0.0,0.0,0.13,1.3,1.43,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,July,2024
+695,SUGEN CCPP,1147.5,Gujarat,431.81,431.81,0.9,3.31,4.21,1.14,0.0,0.43,0.43,0.24,1.96,2.2,2.63,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,July,2024
+696,UNOSUGEN CCPP,382.5,Gujarat,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,July,2024
+697,DGEN MEGA CCPP,1200.0,Gujarat,12.82,12.82,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.02,0.07,0.09,0.09,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,July,2024
+698,TROMBAY CCPP,180.0,MAHARASHTRA,120.02,120.02,1.5,0.0,1.5,1.0,0.83,0.0,0.83,0.0,0.0,0.0,0.83,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,July,2024
+699,MANGAON CCPP,388.0,MAHARASHTRA,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,July,2024
+700,GAUTAMI CCPP,464.0,Andhra Pradesh,0.0,0.0,1.96,1.86,3.82,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,July,2024
+701,GREL CCPP (Rajahmundry),768.0,Andhra Pradesh,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,July,2024
+702,GODAVARI CCPP,208.0,Andhra Pradesh,0.0,0.0,1.04,0.0,1.04,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,July,2024
+703,JEGURUPADU CCPP PH II,220.0,Andhra Pradesh,0.0,0.0,1.34,0.88,2.22,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,July,2024
+704,KONASEEMA CCPP,445.0,Andhra Pradesh,0.0,0.0,0.0,1.78,1.78,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,July,2024
+705,KONDAPALLI EXTN CCPP,366.0,Andhra Pradesh,0.0,0.0,0.0,1.46,1.46,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,July,2024
+706,KONDAPALLI ST-3 CCPP,742.0,Andhra Pradesh,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,July,2024
+707,KONDAPALLI CCPP,368.14,Andhra Pradesh,0.0,0.0,1.46,0.36,1.82,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,July,2024
+708,PEDDAPURAM CCPP,220.0,Andhra Pradesh,0.0,0.0,0.84,0.25,1.09,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,July,2024
+709,VEMAGIRI CCPP,370.0,Andhra Pradesh,0.0,0.0,1.64,1.48,3.12,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,July,2024
+710,VIJJESWARAM CCPP,272.0,Andhra Pradesh,0.0,0.0,1.32,0.0,1.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with gas grid ,July,2024
+711,KATHALGURI CCPP,291.0,ASSAM,129.05,129.05,1.4,0.0,1.4,0.0,1.24,0.0,1.24,0.0,0.0,0.0,1.24,0.0,0.0,PowerStationSector object (1),Plants connected with Isolated fields,July,2024
+712,AGARTALA GT,135.0,Tripura,62.33,62.33,0.75,0.0,0.75,0.0,0.59,0.0,0.59,0.0,0.0,0.0,0.59,0.0,0.0,PowerStationSector object (1),Plants connected with Isolated fields,July,2024
+713,MONARCHAK CCPP,101.0,Tripura,59.52,59.52,0.5,0.0,0.5,0.0,0.44,0.0,0.44,0.0,0.0,0.0,0.44,0.0,0.0,PowerStationSector object (1),Plants connected with Isolated fields,July,2024
+714,TRIPURA CCPP,726.6,Tripura,273.6,273.6,2.65,0.0,2.65,0.0,1.78,0.0,1.78,0.0,0.0,0.0,1.78,0.0,0.0,PowerStationSector object (1),Plants connected with Isolated fields,July,2024
+715,RAMGARH CCPP,273.8,Rajasthan,29.1,29.1,1.65,0.0,1.65,0.0,0.46,0.0,0.46,0.0,0.0,0.0,0.46,0.0,0.21,PowerStationSector object (2),Plants connected with Isolated fields,July,2024
+716,KARAIKAL CCPP,32.5,PUDUCHERRY,18.29,18.29,0.2,0.0,0.2,0.0,0.14,0.0,0.14,0.0,0.0,0.0,0.14,0.0,0.0,PowerStationSector object (2),Plants connected with Isolated fields,July,2024
+717,KOVIKALPAL CCPP,107.0,Tamil Nadu,0.0,0.0,0.45,0.0,0.45,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (2),Plants connected with Isolated fields,July,2024
+718,KUTTALAM CCPP,100.0,Tamil Nadu,59.25,59.25,0.45,0.0,0.45,0.0,0.38,0.0,0.38,0.0,0.0,0.0,0.38,0.0,0.0,PowerStationSector object (2),Plants connected with Isolated fields,July,2024
+719,VALUTHUR CCPP,186.2,Tamil Nadu,78.18,78.18,0.89,0.0,0.89,0.0,0.58,0.0,0.58,0.0,0.0,0.0,0.58,0.0,0.0,PowerStationSector object (2),Plants connected with Isolated fields,July,2024
+720,LAKWA GT,97.2,ASSAM,38.42,38.42,0.5,0.0,0.5,0.0,0.37,0.0,0.37,0.0,0.0,0.0,0.37,0.0,0.0,PowerStationSector object (2),Plants connected with Isolated fields,July,2024
+721,LAKWA REPLACEMENT,69.8,ASSAM,39.36,39.36,0.4,0.0,0.4,0.0,0.29,0.0,0.29,0.0,0.0,0.0,0.29,0.0,0.0,PowerStationSector object (2),Plants connected with Isolated fields,July,2024
+722,NAMRUP CCPP,139.4,ASSAM,71.37,71.37,0.66,0.0,0.66,0.0,0.64,0.0,0.64,0.0,0.0,0.0,0.64,0.0,0.0,PowerStationSector object (2),Plants connected with Isolated fields,July,2024
+723,BARAMURA GT,42.0,Tripura,0.0,0.0,0.4,0.0,0.4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (2),Plants connected with Isolated fields,July,2024
+724,ROKHIA GT,63.0,Tripura,12.35,12.35,0.5,0.0,0.5,0.0,0.2,0.0,0.2,0.0,0.0,0.0,0.2,0.0,0.0,PowerStationSector object (2),Plants connected with Isolated fields,July,2024
+725,KARUPPUR CCPP,119.8,Tamil Nadu,0.0,0.0,0.5,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with Isolated fields,July,2024
+726,P.NALLUR CCPP,330.5,Tamil Nadu,0.0,0.0,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with Isolated fields,July,2024
+727,VALANTARVY CCPP,52.8,Tamil Nadu,0.0,0.0,0.38,0.0,0.38,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,PowerStationSector object (3),Plants connected with Isolated fields,July,2024

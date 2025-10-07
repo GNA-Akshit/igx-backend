@@ -1,0 +1,814 @@
+id,month,production_type,state,type,value,year
+81e16290-d6ea-5e42-b5ee-4aa4e293237a,March,Net Production,MADHYA PRADESH  (CBM),Onshore,20,2024
+c5d40829-02ff-5fef-bdad-1c6b79fa2401,November,Gross Production,ASSAM,Onshore,284,2024
+ec19bcab-f7f9-5727-8e9d-091b23b9a0e6,March,Gross Production,TRIPURA,Onshore,105,2025
+00846bd9-25a0-571a-b19e-42e4f2a5078a,September,Net Production,TRIPURA,Onshore,131,2023
+d0639f22-a2dc-5084-82de-e74620156b1f,September,Gross Production,ANDHRA PRADESH,Onshore,59,2023
+3d0637e0-79e3-5af9-a21e-78de26a2f5c1,May,Gross Production,TAMIL NADU,Onshore,95,2023
+09c4b494-2736-5cb1-bf1e-a79508cc1efe,February,Gross Production,MADHYA PRADESH (CBM),Onshore,24,2025
+8261844a-7545-5bec-b207-b98314eaf01a,August,Gross Production,MADHYA PRADESH (CBM),Onshore,26,2025
+2a3374e2-1816-57fe-b716-8380066c64af,May,Gross Production,WESTERN OFF SHORE,Offshore,15,2023
+82b4d744-c60c-5556-b0f0-dbfb256e64cd,September,Gross Production,TRIPURA,Onshore,101,2024
+8067b6f5-c0b6-547b-a391-b6018277dce6,March,Net Production,GUJARAT,Onshore,88,2025
+431df2d7-d8bd-58f0-8dd1-72786671c0c0,August,Net Production,GUJARAT OFF SHORE,Offshore,20,2023
+08a9ea2e-fe62-5137-b377-153e60d5c575,July,Net Production,GUJARAT OFF SHORE,Offshore,16,2025
+5db91fe7-4a6c-59a3-8ade-3f682549e7fd,January,Gross Production,RAJASTHAN,Onshore,150,2025
+68eb5e43-199b-548c-bd57-3930662097c9,July,Gross Production,WEST BENGAL (CBM),Onshore,35,2024
+7c0f7257-ac77-5fe7-92c3-a9fea4eb3393,July,Gross Production,EASTERN OFF SHORE,Offshore,931,2023
+8c2906b4-3362-5409-b9d7-6e798bfc6076,March,Net Production,ANDHRA PRADESH,Onshore,61,2024
+b944cedc-3b12-5726-9e65-c0686ee3227e,July,Gross Production,GUJARAT OFF SHORE,Offshore,20,2023
+2bfd6fbe-2ee2-57ee-80bb-58146496ff05,June,Gross Production,ANDHRA PRADESH,Onshore,61,2025
+70c4cc38-3a57-5175-8b16-5915e6bce8c9,May,Net Production,MUMBAI OFF SHORE,Offshore,1163,2025
+0003b078-0b3a-5e6b-a14e-c3df61d09164,January,Gross Production,GUJARAT OFF SHORE,Offshore,16,2024
+58b9d5ba-44fe-55f4-bc0c-4c9e5c6301ee,July,Gross Production,ARUNACHAL PRADESH,Onshore,4,2025
+cde7b1c2-fc30-59af-9842-5d1f275da5fd,November,Net Production,WESTERN OFF SHORE,Offshore,6,2024
+073c1a4c-3f48-5625-8361-17e1c305455b,June,Net Production,MADHYA PRADESH (CBM),Onshore,26,2025
+5039b1b4-d0d6-532d-9320-5fd6da4ce5c1,September,Net Production,MUMBAI OFF SHORE,Offshore,1175,2023
+2fcc2ac5-0f27-5b8c-84b9-f936fd89e1ce,March,Gross Production,JHARKHAND (CBM),Onshore,6,2025
+9f890440-c78e-5af6-9920-19ff276f0593,April,Gross Production,WESTERN OFF SHORE,Offshore,14,2023
+e8ee0c55-7dba-5296-b24c-3e416cc80737,April,Gross Production,TRIPURA,Onshore,106,2024
+89a79354-16a1-5df2-93fe-a5c0665e8b7a,August,Gross Production,WESTERN OFF SHORE,Offshore,0,2024
+2bc76a20-9b29-5f42-b685-a3e2bac5d78c,December,Gross Production,TRIPURA,Onshore,126,2023
+a14d57db-7b9d-5992-b990-0f3894549a43,September,Net Production,GUJARAT OFF SHORE,Offshore,18,2023
+613fee0b-aa3f-5193-9c53-2c5ba657ed95,August,Net Production,WESTERN OFF SHORE,Offshore,1,2025
+6385d1b3-8aa9-53b9-9f6c-6bf7baec7b3f,April,Net Production,EASTERN OFF SHORE,Offshore,890,2025
+609a4175-3a17-50c9-a38d-046e824c8a4e,May,Gross Production,ANDHRA PRADESH,Onshore,66,2025
+0013fcf9-4694-5ff6-98df-46270a83a1b8,July,Gross Production,TRIPURA,Onshore,94,2025
+e4e8008f-dc3c-5311-b4fc-ca3e10f13511,September,Net Production,WEST BENGAL (CBM),Onshore,33,2024
+5238fe5b-d49d-5b16-afaa-b6808880897e,April,Net Production,ARUNACHAL PRADESH,Onshore,1,2023
+52d986a9-de67-5a6f-ad60-26ffe3f5928d,April,Net Production,ASSAM,Onshore,283,2025
+6a9c0ba2-a3bd-5178-82a1-4c65556f72e0,September,Gross Production,WEST BENGAL (CBM),Onshore,34,2024
+a9c40108-9c81-57ba-a203-9c0bb7ab2708,April,Gross Production,EASTERN OFF SHORE,Offshore,894,2025
+a411fd47-0ddb-5969-a883-0eb65530c9b4,June,Net Production,JHARKHAND (CBM),Onshore,0,2024
+7d2cd4b3-e38c-51f5-9616-4c5c391222ba,November,Net Production,TAMIL NADU,Onshore,70,2023
+78e5eea5-4257-524a-b311-92441482f321,March,Net Production,TAMIL NADU,Onshore,76,2024
+d1685155-2a72-51c9-9a74-9ce6ae22ca8e,July,Net Production,TRIPURA,Onshore,128,2023
+08f35bad-2184-5f3e-bee6-dab6db378bf3,September,Gross Production,ARUNACHAL PRADESH,Onshore,3,2023
+b93075d1-1369-51c7-a0c0-5a6aa157b0c3,June,Net Production,RAJASTHAN,Onshore,145,2024
+55a31cf6-5e05-5b59-a7a0-4e018b0f970f,September,Net Production,ASSAM,Onshore,276,2024
+a1f08be1-e4f3-5756-9685-03478e7650be,July,Gross Production,GUJARAT OFF SHORE,Offshore,16,2025
+56a97b42-ffe9-5d07-a88b-54de2a95897b,May,Gross Production,WEST BENGAL (CBM),Onshore,35,2025
+228054ec-7496-5b77-b6bb-492635e50a97,December,Gross Production,ASSAM,Onshore,295,2023
+b135a74a-e21d-586d-a98f-affeddaecf0b,July,Gross Production,ANDHRA PRADESH,Onshore,65,2024
+4ff29604-96e2-5b06-88cd-e8010d831015,September,Gross Production,TAMIL NADU,Onshore,78,2024
+bdcdab58-ebc5-5c6f-9b45-fc18f9ba6419,October,Net Production,EASTERN OFF SHORE,Offshore,977,2023
+ada7be8d-07a4-5b4e-a2ae-0ffd8835a4af,January,Gross Production,MUMBAI OFF SHORE,Offshore,1269,2024
+680120bd-7710-52db-adcd-affe355ed181,December,Net Production,ANDHRA PRADESH,Onshore,61,2023
+8d379718-b96f-59d3-8fd1-1c772055a56a,May,Net Production,RAJASTHAN,Onshore,130,2025
+eaaa8718-02a4-5382-9b2a-7894ef8619fd,April,Net Production,GUJARAT OFF SHORE,Offshore,18,2023
+4d6e462b-af6c-5d1d-b3c2-be6cc0a4fec2,December,Net Production,ASSAM,Onshore,277,2024
+baf48646-8138-5f38-a3bb-bb2e6b4bb575,May,Net Production,JHARKHAND (CBM),Onshore,1,2023
+aa941a83-efd4-54f6-abdd-8fcd45cb3c68,February,Net Production,GUJARAT OFF SHORE,Offshore,16,2024
+fc501ada-7d0f-53a8-a31d-a6025be28b9c,January,Net Production,WESTERN OFF SHORE,Offshore,5,2025
+9b986720-0a82-5ac3-83f1-718bb4d4fbdd,March,Net Production,TRIPURA,Onshore,105,2025
+b0229da1-a33d-5d1d-8717-37a8cf464a59,May,Net Production,GUJARAT,Onshore,84,2024
+9bafe0f1-bc9c-5641-bea6-a16fa42ac5c6,July,Net Production,RAJASTHAN,Onshore,151,2024
+a3b0484d-05ce-53c7-a25f-7a517fa2a923,April,Net Production,WESTERN OFF SHORE,Offshore,13,2023
+f3ed2c15-b707-52d0-9b82-8c343f15c874,August,Net Production,TRIPURA,Onshore,137,2023
+411639cf-4d89-5e01-85df-fbd71a6685da,September,Gross Production,TAMIL NADU,Onshore,91,2023
+b6a0eea2-9d26-5863-be34-e82dbe53386a,April,Gross Production,ARUNACHAL PRADESH,Onshore,4,2025
+ec5fc04f-029b-5bd0-9ad1-adc69d29b9d2,May,Net Production,ANDHRA PRADESH,Onshore,63,2024
+88cb52ec-1e18-5ab8-a56c-39625aea2b43,June,Net Production,RAJASTHAN,Onshore,129,2025
+c3f69d35-272b-5883-a250-7c7b0abe5d7e,January,Gross Production,ASSAM,Onshore,299,2025
+d7562adb-f0dd-5d9d-bd82-36a9e572b5a2,August,Gross Production,ARUNACHAL PRADESH,Onshore,4,2025
+f5e49359-942c-52e0-8730-cb43fbab5d3f,December,Gross Production,WEST BENGAL (CBM),Onshore,35,2023
+c16966e1-7884-5641-90bc-8afc74d581a1,October,Gross Production,RAJASTHAN,Onshore,156,2024
+de305b69-aaf9-53ea-bbd8-8a20da9a952f,December,Gross Production,JHARKHAND (CBM),Onshore,6,2024
+2ab0165f-b3b4-59fe-9787-7da0eb00c70a,August,Net Production,ANDHRA PRADESH,Onshore,55,2023
+5fefa19e-6d18-57d8-868b-d23fc225d280,August,Net Production,TRIPURA,Onshore,101,2024
+cd1e1165-8637-535b-a25d-5b137499872a,June,Gross Production,TAMIL NADU,Onshore,83,2025
+5540d33a-5ed9-5466-a455-99bef8b069aa,February,Gross Production,GUJARAT OFF SHORE,Offshore,12,2025
+64b0aad1-5d14-56de-9491-bec4d6672ab3,February,Gross Production,JHARKHAND (CBM),Onshore,6,2025
+76032c51-a947-5b73-bb38-92f02f81d5e0,December,Net Production,WEST BENGAL (CBM),Onshore,34,2024
+0c5936a5-37aa-54ed-a158-457d534b69e1,January,Net Production,GUJARAT OFF SHORE,Offshore,11,2025
+a9392011-3434-52ad-8c75-b508093bfd46,July,Net Production,MUMBAI OFF SHORE,Offshore,1240,2023
+dcc23931-1d2a-57c8-aa78-e74ce4e28f9a,May,Net Production,WESTERN OFF SHORE,Offshore,5,2024
+3b92199a-17dd-584d-be3f-18f49c4ed343,August,Net Production,GUJARAT,Onshore,84,2024
+6cd8f04f-87ad-5d5f-827e-21d4943135f4,December,Gross Production,EASTERN OFF SHORE,Offshore,961,2024
+f6b0c436-28a1-5a2a-b676-66e722d5dec5,July,Net Production,JHARKHAND (CBM),Onshore,8,2025
+9d78b91c-c8d3-5505-a766-25384f62c6ed,June,Net Production,WEST BENGAL (CBM),Onshore,33,2024
+ff7a4a95-ffb4-5d8b-bc40-cad53b778ef5,July,Gross Production,GUJARAT OFF SHORE,Offshore,14,2024
+8b5947b3-0679-56d6-91c3-377605e77922,December,Gross Production,GUJARAT OFF SHORE,Offshore,16,2023
+af366998-4ad4-5365-8332-dcc79c2c4bbd,December,Net Production,WESTERN OFF SHORE,Offshore,4,2023
+9428b495-073b-5bd7-bdb8-a3f295c7f8e4,May,Net Production,JHARKHAND (CBM),Onshore,0,2024
+bf7b0e7b-a1ee-5133-82af-9983a66c9fda,December,Gross Production,GUJARAT OFF SHORE,Offshore,11,2024
+764fb3f6-6257-5532-ae6b-078b308172b4,June,Gross Production,WEST BENGAL (CBM),Onshore,34,2024
+5f35ef2a-23fc-5cce-b148-fe80ff9d6cbf,August,Gross Production,GUJARAT,Onshore,86,2024
+5a33df60-31de-5086-b6ae-7ad638593e28,February,Gross Production,MADHYA PRADESH  (CBM),Onshore,19,2024
+98b7aa23-9dec-5ba1-9d16-3f5b46f06781,January,Net Production,TRIPURA,Onshore,122,2024
+388acfcf-f8e7-526f-8b31-1b367bb508d7,May,Net Production,MADHYA PRADESH (CBM),Onshore,28,2025
+962b28d5-2024-5f63-be2f-6091e1c7a3af,July,Gross Production,GUJARAT,Onshore,74,2023
+fb930fe8-ed14-59e5-8cc9-db4e9b7c8b94,April,Net Production,WEST BENGAL (CBM),Onshore,33,2024
+897e82c5-9839-54bd-b3fd-d69fa4175c6b,April,Net Production,JHARKHAND (CBM),Onshore,1,2023
+ab09c6fd-fd63-5bd1-917c-e0eedb9a7cc5,September,Net Production,RAJASTHAN,Onshore,179,2023
+4e9a25f6-411d-5a12-b7bb-85046b060f94,June,Net Production,EASTERN OFF SHORE,Offshore,894,2025
+92affa03-a2d6-5385-9ad3-6929d059e59a,February,Gross Production,TRIPURA,Onshore,94,2025
+d439d27b-249e-5759-9168-70d021e5d55a,May,Gross Production,WEST BENGAL (CBM),Onshore,33,2023
+46e0f92b-b83a-5213-8d8f-b172a91bcc3f,January,Gross Production,WEST BENGAL (CBM),Onshore,35,2025
+9caae8a5-157f-5370-a940-5da714e1b79f,December,Gross Production,GUJARAT,Onshore,80,2023
+0ea62c33-3f68-5652-aedf-7eedc0db285d,May,Net Production,TRIPURA,Onshore,104,2025
+843cd06b-22bd-5e49-960c-1be87821d008,March,Gross Production,RAJASTHAN,Onshore,139,2025
+1bc81d70-c297-5e43-b147-44fb6d07482f,November,Net Production,GUJARAT OFF SHORE,Offshore,16,2023
+91026dd5-d8d6-5e12-876c-1c54646abb09,July,Net Production,RAJASTHAN,Onshore,132,2025
+c4cdaef0-afef-51d0-9e02-3fca01eb39f3,May,Gross Production,TAMIL NADU,Onshore,88,2024
+258c3659-d8ce-5801-bfbb-bbe70a458d11,June,Gross Production,WEST BENGAL (CBM),Onshore,34,2025
+7fd1cef1-7226-5216-b59d-6ad96e0c877e,October,Net Production,ANDHRA PRADESH,Onshore,60,2023
+a729387f-d85a-5f3d-8f72-efc63fda93d8,September,Net Production,MADHYA PRADESH  (CBM),Onshore,19,2023
+2f29465a-b490-5632-91da-53998d816531,December,Net Production,MADHYA PRADESH  (CBM),Onshore,19,2023
+dc1c93db-65e6-51a8-866c-a9107c70eff2,June,Net Production,MUMBAI OFF SHORE,Offshore,1208,2023
+1f057074-cfca-5b9c-a9cc-85be6164f403,September,Gross Production,MUMBAI OFF SHORE,Offshore,1213,2024
+6fbeb0bf-118b-5297-a0e1-540e9a6ed42a,May,Net Production,GUJARAT,Onshore,74,2023
+aa700cca-0518-54c8-ab32-3f7f7b2f68ec,April,Gross Production,TRIPURA,Onshore,142,2023
+57e339d0-f63d-51fe-a821-5edad4e0e394,August,Gross Production,MADHYA PRADESH  (CBM),Onshore,25,2024
+0f630b66-0edb-5581-b503-bc9de20b89e7,August,Net Production,ARUNACHAL PRADESH,Onshore,3,2024
+214c7119-26e9-570b-b995-db17fdaa68e4,February,Net Production,JHARKHAND (CBM),Onshore,0,2024
+74376d8a-3fbd-53a7-90c8-af6fc848c292,April,Gross Production,GUJARAT,Onshore,75,2023
+7e6e3f8f-905b-547b-b826-d4a609e37c94,March,Net Production,ASSAM,Onshore,287,2025
+d1f27251-ec37-50ff-9bad-d5a5a888df04,October,Net Production,WEST BENGAL (CBM),Onshore,35,2024
+7249433c-9592-5712-9d23-fec29b0810a6,May,Net Production,ANDHRA PRADESH,Onshore,63,2025
+5f79a3aa-8bd1-5390-ba40-d7735860a535,August,Gross Production,GUJARAT,Onshore,88,2025
+b54696d8-df22-5783-b712-90105bca0889,November,Gross Production,ARUNACHAL PRADESH,Onshore,2,2023
+16e387b6-f49b-576b-a429-2e0fe2578bd0,July,Net Production,ARUNACHAL PRADESH,Onshore,4,2025
+87048d2a-f55f-58dd-ab8b-37ac7dc5d8eb,June,Gross Production,MADHYA PRADESH  (CBM),Onshore,20,2023
+c3100e32-8d06-5847-ad62-41c48cc23b09,January,Gross Production,WESTERN OFF SHORE,Offshore,4,2024
+b213e40c-3209-5984-b6ca-3fe97f33f2c5,July,Gross Production,JHARKHAND (CBM),Onshore,1,2023
+c2df7bfd-b9b4-5f19-898a-c75bf701c780,February,Net Production,JHARKHAND (CBM),Onshore,6,2025
+0c2f898b-044d-502b-821f-8053d387cdd7,July,Net Production,GUJARAT,Onshore,71,2023
+2a9d48ce-db87-550b-8d51-aaa76b7b9e95,January,Gross Production,MADHYA PRADESH (CBM),Onshore,26,2025
+9f77e39e-478c-5338-b763-a6bbd0221495,January,Net Production,MUMBAI OFF SHORE,Offshore,1257,2024
+d7cba821-fbd4-5965-80ab-2c52199cc07f,June,Gross Production,TAMIL NADU,Onshore,92,2023
+b9aa0962-3712-5fe2-9851-5bcdcc899ff4,August,Gross Production,ASSAM,Onshore,295,2025
+2aa38177-8282-5e2a-a014-337d0891ecc9,May,Net Production,TRIPURA,Onshore,142,2023
+311438f6-168a-53a0-aa28-08f88e7c71eb,December,Gross Production,TAMIL NADU,Onshore,76,2023
+4fa29b86-4ce5-5f97-8e1b-6b152cd09321,July,Net Production,ASSAM,Onshore,282,2024
+22ae80a6-cc19-5c1a-8b5d-451650d439a1,December,Net Production,ASSAM,Onshore,271,2023
+e8da771d-ba62-5b12-8c16-2d258fd7bf47,August,Gross Production,TRIPURA,Onshore,137,2023
+3ab1e4be-3c18-577d-b2e6-6d2e81207ba3,April,Gross Production,ASSAM,Onshore,265,2023
+988d7f0a-c959-5a44-a6ef-9c929a3b3536,June,Net Production,MUMBAI OFF SHORE,Offshore,1150,2025
+0fbba51d-a6c2-564a-ab6f-ace865f5998c,August,Net Production,TAMIL NADU,Onshore,87,2024
+ae43edc0-e08d-5ec2-9b98-aecbb21c29b3,April,Net Production,MUMBAI OFF SHORE,Offshore,1150,2025
+08bc3346-d82c-5da8-816d-298e0649f91c,August,Gross Production,GUJARAT OFF SHORE,Offshore,13,2024
+8eaa6e15-8ec5-527e-bd2d-e7c5742251b5,January,Net Production,TAMIL NADU,Onshore,85,2025
+6501d50a-5359-5078-9de7-8951572658e3,September,Net Production,ANDHRA PRADESH,Onshore,57,2024
+52e1784c-8f0a-55e5-a342-ce773dd6fcc7,August,Net Production,ARUNACHAL PRADESH,Onshore,1,2023
+19c626e6-a0f2-5e84-9403-13ba1e3a1398,December,Net Production,GUJARAT OFF SHORE,Offshore,11,2024
+8bc47912-c0cc-5777-8506-2d052fc822d7,June,Net Production,GUJARAT,Onshore,70,2023
+e771f5b6-4a5f-55ea-99cb-896242aa2feb,May,Net Production,MADHYA PRADESH  (CBM),Onshore,21,2023
+94f4ac24-3890-5c4e-8258-6b08009d6fe6,February,Net Production,GUJARAT OFF SHORE,Offshore,12,2025
+9200c292-25ea-5f89-ab7a-1f921482545d,July,Gross Production,JHARKHAND (CBM),Onshore,8,2025
+4b9e9ea3-2d98-5d46-8c0b-06e8c4696294,June,Gross Production,GUJARAT OFF SHORE,Offshore,13,2024
+916d253e-0dfa-5948-ac50-cf9d4661e360,February,Net Production,WEST BENGAL (CBM),Onshore,30,2025
+3225f325-028d-52d8-8937-d24a85eeaf0d,July,Net Production,JHARKHAND (CBM),Onshore,1,2023
+e5d64c2c-631f-5af1-80fd-0bece5a8565c,September,Gross Production,ASSAM,Onshore,300,2023
+602e2a2a-8111-5ff4-8eb1-fc34d2b6a28d,July,Gross Production,RAJASTHAN,Onshore,134,2025
+82a540e3-a82f-5144-9484-ac33bf3825de,November,Net Production,JHARKHAND (CBM),Onshore,3,2024
+3ef70c78-0b90-54e0-8c53-7d601108d5de,December,Net Production,WESTERN OFF SHORE,Offshore,5,2024
+6ac6c8bd-9ab1-5a8c-aec4-6cded0809c19,February,Gross Production,ARUNACHAL PRADESH,Onshore,3,2025
+c7dba622-bf71-56d4-a214-6ee33138f255,May,Gross Production,MUMBAI OFF SHORE,Offshore,1176,2025
+138aa58c-74d3-5e3e-9dcd-957a62071624,April,Gross Production,MUMBAI OFF SHORE,Offshore,1157,2024
+ee4e94bd-74d2-5ea1-9e6e-a9d108fc6abd,June,Net Production,ARUNACHAL PRADESH,Onshore,3,2024
+bacfdc55-78bb-5ebb-8be1-17bc6fb094cd,June,Gross Production,EASTERN OFF SHORE,Offshore,811,2023
+831cc1b4-289e-503b-92d4-b8d748622917,December,Gross Production,MUMBAI OFF SHORE,Offshore,1224,2024
+5787e4ec-f8a1-5153-b885-61f780b19aec,February,Gross Production,GUJARAT OFF SHORE,Offshore,16,2024
+c6f89dc6-420b-5986-8ff1-289a8dd1fa63,April,Net Production,EASTERN OFF SHORE,Offshore,622,2023
+71f45512-cb56-5be5-8bfc-5390a35cac22,March,Net Production,WESTERN OFF SHORE,Offshore,3,2025
+a855f7e6-bed0-5ccf-85bd-63e7dca6c7a1,October,Gross Production,TRIPURA,Onshore,133,2023
+0b30a5f2-5655-58f0-8238-b812885709a3,April,Gross Production,ASSAM,Onshore,303,2024
+23282306-c554-522b-a7d9-d20ba802a603,October,Gross Production,ASSAM,Onshore,315,2023
+c1a6ad25-ed1f-5677-a0bb-8a06adf3ec5e,October,Net Production,MUMBAI OFF SHORE,Offshore,1243,2024
+90634a67-e3ba-5c13-a68d-5c635a8fbb49,September,Gross Production,JHARKHAND (CBM),Onshore,0,2023
+86b54d10-eaf4-5fa7-87c2-2bfe578775cc,September,Net Production,ANDHRA PRADESH,Onshore,57,2023
+d25e01c6-2a57-5b85-886e-903cdc55dc8c,October,Net Production,GUJARAT,Onshore,87,2024
+5eafebbe-71d8-5f42-9e09-0453cc0591b6,July,Net Production,WEST BENGAL (CBM),Onshore,33,2023
+ef980482-eb83-51c0-9a01-6c98d27d12fc,June,Gross Production,GUJARAT,Onshore,84,2024
+9bd883a0-8b33-5b9b-b97a-180f8d1a748d,April,Net Production,WESTERN OFF SHORE,Offshore,4,2024
+bba679ae-2277-5073-a475-d98fbd84f3ea,October,Gross Production,ARUNACHAL PRADESH,Onshore,3,2023
+40c5303f-5f75-51d4-bd8b-12f3b7622666,July,Net Production,WESTERN OFF SHORE,Offshore,0,2023
+f2bc353c-3f78-5c98-af2f-f7ba2359b1a9,November,Gross Production,MADHYA PRADESH  (CBM),Onshore,24,2024
+342d5c7e-2c4c-5f02-bc64-5d466355b41a,December,Net Production,JHARKHAND (CBM),Onshore,6,2024
+fe5663fe-72cc-5da2-9173-fbd32c5026e2,March,Net Production,WEST BENGAL (CBM),Onshore,34,2025
+c5b92273-938f-5298-91e7-8254a65f77c7,May,Gross Production,GUJARAT,Onshore,88,2025
+440830fd-427d-5450-accc-d83563487fc2,March,Gross Production,TRIPURA,Onshore,116,2024
+2c53f9fc-8308-50d0-a69e-01fcd3019a48,November,Gross Production,MUMBAI OFF SHORE,Offshore,1201,2024
+762fbc39-c4be-59cd-84b3-ae7362d49902,December,Gross Production,ANDHRA PRADESH,Onshore,66,2024
+a8d801af-3d3a-57a7-892c-257154cc866f,November,Gross Production,TRIPURA,Onshore,126,2023
+19e33b88-5829-5ff0-899b-d58273f43bdf,December,Gross Production,EASTERN OFF SHORE,Offshore,1005,2023
+334e5d5b-644a-5ea8-b1d1-4b7d934dd706,January,Net Production,TRIPURA,Onshore,103,2025
+1a7ef7ef-faf8-5a6e-9bfe-cfd1d139ba0b,April,Gross Production,TAMIL NADU,Onshore,88,2024
+36731d1f-c76e-597d-bbff-d4034416d05f,July,Net Production,JHARKHAND (CBM),Onshore,1,2024
+2f3e77a6-a91e-5165-9bdb-f22d235d0133,July,Net Production,GUJARAT OFF SHORE,Offshore,20,2023
+547417fd-57f5-5ab1-8b67-34b9d5850905,August,Gross Production,ASSAM,Onshore,312,2023
+70cde5ad-6523-5d06-a588-0a5e022e5577,February,Gross Production,EASTERN OFF SHORE,Offshore,867,2025
+4ffd11ab-a4df-5bbb-9c6f-62f1877abe57,December,Net Production,RAJASTHAN,Onshore,173,2023
+b8ab7af2-f1f7-569e-89c8-d64b12db3ca1,September,Gross Production,GUJARAT OFF SHORE,Offshore,13,2024
+250f65e3-aecf-5244-a5b9-4ef2ae32d057,September,Net Production,WEST BENGAL (CBM),Onshore,33,2023
+3018abaa-7178-5cdc-94c4-953a7058979e,August,Gross Production,ARUNACHAL PRADESH,Onshore,3,2023
+cd2b5efc-0c4e-50ee-872d-72b753b7d4e5,February,Net Production,ARUNACHAL PRADESH,Onshore,1,2024
+a9a43ff0-74a0-5858-b9d6-e96a9eb68ec6,March,Gross Production,EASTERN OFF SHORE,Offshore,999,2024
+094ab1b2-1767-50c8-9540-91666f01c77c,August,Gross Production,TAMIL NADU,Onshore,87,2024
+cca797b7-a161-5854-83ff-aff4c2b9183c,March,Net Production,ARUNACHAL PRADESH,Onshore,4,2025
+e19babbf-91ad-5723-8641-dc9383e36358,September,Net Production,MUMBAI OFF SHORE,Offshore,1202,2024
+268821de-6e85-56e2-9f7d-76ed88a57ab2,July,Net Production,MUMBAI OFF SHORE,Offshore,1217,2024
+2b02abb3-6261-55fe-972b-ed12711471ac,March,Gross Production,EASTERN OFF SHORE,Offshore,862,2025
+2614d24f-5820-55d4-907b-79439a5a5a72,February,Net Production,ARUNACHAL PRADESH,Onshore,3,2025
+b994d024-90a9-5aff-ad47-ce82e8182c66,May,Gross Production,ANDHRA PRADESH,Onshore,66,2024
+cc019c05-484d-561a-9591-386dec6a0ddf,August,Gross Production,TRIPURA,Onshore,101,2024
+4ecb4c10-929c-5022-8e86-cb8e5de8ed94,May,Gross Production,MADHYA PRADESH (CBM),Onshore,28,2025
+a37e9ff3-8327-5308-a66a-b7685f563e5d,November,Gross Production,MUMBAI OFF SHORE,Offshore,1193,2023
+98509482-03e6-5567-8b8e-307aeefd0e10,November,Net Production,GUJARAT,Onshore,75,2023
+21c5aa25-1da0-5655-840f-51393f76e58e,October,Gross Production,JHARKHAND (CBM),Onshore,0,2023
+5c6a24d5-a071-5be4-8505-b2c052536018,March,Net Production,RAJASTHAN,Onshore,154,2024
+aa647c75-1fc2-511c-8bca-1a860d005289,August,Net Production,GUJARAT OFF SHORE,Offshore,16,2025
+4819f802-4d94-5574-9653-42da1bc0f706,June,Gross Production,TRIPURA,Onshore,99,2025
+23cd6187-e93a-5d16-88b4-cba045081d01,July,Net Production,RAJASTHAN,Onshore,202,2023
+840d8631-db3a-56e5-b9b9-05a983e147b6,March,Net Production,GUJARAT OFF SHORE,Offshore,32,2025
+35885b07-dbcc-5104-9c6f-ece4058748a7,July,Gross Production,RAJASTHAN,Onshore,154,2024
+28655062-11c6-5829-b263-88dd10d090f5,June,Net Production,JHARKHAND (CBM),Onshore,1,2023
+e05c9cfd-4bc9-5b81-b909-be4c96ac3627,November,Net Production,MADHYA PRADESH  (CBM),Onshore,18,2023
+d2a65b23-c99b-53c3-a0b6-977845fb623d,March,Gross Production,ASSAM,Onshore,312,2024
+b8f26a87-613b-5448-b398-15484470e15c,September,Net Production,WESTERN OFF SHORE,Offshore,4,2024
+3b388041-1fd5-599a-84b5-491a146012ed,January,Net Production,ARUNACHAL PRADESH,Onshore,1,2024
+3a6c095f-2f8e-59b8-b65e-5c4361c69f9a,November,Gross Production,WEST BENGAL (CBM),Onshore,34,2024
+cbaba088-e3b6-5fa9-adaf-d2d8fd9b05ee,March,Net Production,MADHYA PRADESH (CBM),Onshore,27,2025
+298e0585-3f87-539c-8804-5bc8fe0b9c63,November,Net Production,TAMIL NADU,Onshore,83,2024
+93a1419d-45f2-5a96-83ee-af5d5cd9b799,June,Gross Production,MADHYA PRADESH  (CBM),Onshore,23,2024
+d23cfeca-6bd3-5127-aa24-cd2d1cc3692d,August,Gross Production,WEST BENGAL (CBM),Onshore,35,2024
+ef1b16a6-60c4-52bf-a889-a073513f7f54,May,Gross Production,ARUNACHAL PRADESH,Onshore,4,2025
+10fb2e01-9df6-5e5d-8fa1-19f940cf432b,March,Gross Production,TAMIL NADU,Onshore,78,2024
+7b9084e2-b379-5f9c-bb36-90eb753314a8,July,Gross Production,ANDHRA PRADESH,Onshore,58,2023
+1563356f-74e4-533e-abcf-bc6820d4a1e3,February,Gross Production,GUJARAT,Onshore,84,2025
+dd0cf941-9f04-53b8-83a8-e89b8b1c2df3,May,Gross Production,MADHYA PRADESH  (CBM),Onshore,21,2023
+eba01c3b-eedf-53e2-8d9f-2e37e184214c,November,Gross Production,GUJARAT OFF SHORE,Offshore,10,2024
+012edf20-550c-5fe8-9a1c-cf1652968d86,October,Gross Production,MADHYA PRADESH  (CBM),Onshore,24,2024
+b9da666d-e5e5-52a1-9800-722d466b4825,May,Gross Production,RAJASTHAN,Onshore,133,2025
+140f2f07-7db8-5586-82ab-9e0708f28ac6,June,Net Production,TAMIL NADU,Onshore,89,2023
+cd2c6c96-1c2b-58a3-a559-9f8cf9ef7aba,January,Net Production,JHARKHAND (CBM),Onshore,7,2025
+fd52c146-4ee5-5486-97b5-b8015d15c4dc,January,Net Production,MUMBAI OFF SHORE,Offshore,1213,2025
+a4c74053-3596-510b-871e-2c16f7be6591,January,Net Production,ASSAM,Onshore,286,2025
+60d6c776-d9cb-5b36-9767-deba6940025a,May,Gross Production,GUJARAT,Onshore,87,2024
+e004dfad-7d07-529c-abba-750a90c62525,June,Net Production,GUJARAT OFF SHORE,Offshore,16,2025
+163fa5e5-bd52-571a-b453-3b23fa568848,November,Net Production,ARUNACHAL PRADESH,Onshore,2,2024
+e9537ce4-a512-5066-b08d-97f16ea1c82b,July,Net Production,EASTERN OFF SHORE,Offshore,964,2024
+7ccf7025-b151-5661-8d04-94568e64820a,September,Net Production,TAMIL NADU,Onshore,77,2024
+caca7149-d4a4-527d-9381-b17ef5ac70e0,June,Net Production,ASSAM,Onshore,276,2025
+764dc9f5-4c77-57a6-a174-3bbe060fc761,September,Gross Production,ARUNACHAL PRADESH,Onshore,4,2024
+8f2a94c8-5581-58c8-bcd6-b2346cc824d2,July,Gross Production,TAMIL NADU,Onshore,85,2025
+c5c399a8-a918-5c20-a996-482d475f0910,March,Net Production,TAMIL NADU,Onshore,76,2025
+e4e49773-6158-553e-8e89-7648d5bba056,January,Net Production,WEST BENGAL (CBM),Onshore,34,2025
+4afd9488-aa61-556d-81a2-702a947d9ee5,December,Gross Production,ARUNACHAL PRADESH,Onshore,3,2024
+afa75af1-a7a0-582a-9532-8a93480ba1c3,June,Gross Production,TAMIL NADU,Onshore,86,2024
+8c1d8ff2-2dbb-5c59-8e44-ce27afc51277,September,Net Production,ASSAM,Onshore,281,2023
+95f2b412-b5b4-5a34-92d2-04b2b9e27481,March,Net Production,RAJASTHAN,Onshore,137,2025
+217bbb8d-5f15-5b28-bd06-168f3122d378,September,Net Production,GUJARAT OFF SHORE,Offshore,13,2024
+ee3e9bbf-2a9c-5d1e-88fd-edf15974d253,August,Net Production,WEST BENGAL (CBM),Onshore,35,2025
+565628d9-c193-5f73-8366-080341af46a0,May,Gross Production,RAJASTHAN,Onshore,198,2023
+e20f8222-b67b-5885-9381-3bd84a33ae4c,November,Gross Production,EASTERN OFF SHORE,Offshore,922,2024
+0ff2ddee-b706-5399-b6aa-38d89063064c,August,Gross Production,MADHYA PRADESH  (CBM),Onshore,20,2023
+7f673330-8b04-5021-bfe4-f68a4d95f30a,August,Net Production,EASTERN OFF SHORE,Offshore,950,2023
+e52ad978-4f05-57bd-abf0-f6a61bf7b394,January,Gross Production,TAMIL NADU,Onshore,75,2024
+7dd237d0-e152-5be3-a435-121ccb6e4a66,February,Net Production,MADHYA PRADESH  (CBM),Onshore,19,2024
+244180c0-22eb-5594-9069-1cbc4356f454,December,Net Production,ARUNACHAL PRADESH,Onshore,3,2024
+0e230aaf-2202-5e40-86bb-d34849613044,December,Net Production,RAJASTHAN,Onshore,151,2024
+5fe60b61-e8bc-5501-9844-9d644c76bdd3,August,Net Production,ASSAM,Onshore,284,2025
+84cf255a-2d0a-50df-8ce8-c2a659721143,September,Net Production,EASTERN OFF SHORE,Offshore,917,2024
+a8526aa0-9b98-5235-bf0e-320d3b66af09,July,Net Production,MADHYA PRADESH  (CBM),Onshore,20,2023
+a2d39f97-9315-57e2-ae5e-c4c276f7c378,November,Gross Production,TAMIL NADU,Onshore,73,2023
+0180482a-2a98-5bfe-9f18-52aae665ad17,March,Gross Production,MADHYA PRADESH  (CBM),Onshore,21,2024
+c506fdf0-44e8-5ef2-8af5-3dcbaffa8618,February,Net Production,MUMBAI OFF SHORE,Offshore,1089,2025
+67520f5b-c93b-5b4b-88d7-c0c9bdbe6683,January,Gross Production,TAMIL NADU,Onshore,86,2025
+b647e6e1-b7d2-50b0-a8a0-35e905723614,January,Net Production,RAJASTHAN,Onshore,147,2025
+71cb511d-2828-5e77-a6c8-cd6267283a4a,June,Gross Production,WEST BENGAL (CBM),Onshore,33,2023
+2fc38982-c607-5a27-b42f-50a81448c3c2,May,Net Production,JHARKHAND (CBM),Onshore,7,2025
+2e642e69-8ecd-5e69-bbeb-23355e2232d2,September,Gross Production,GUJARAT,Onshore,75,2023
+42a25f12-87fd-5848-b2c5-a2265c0d9c5b,December,Gross Production,JHARKHAND (CBM),Onshore,0,2023
+02166e25-23d3-508c-80a9-3f831e7310e3,February,Net Production,GUJARAT,Onshore,82,2025
+1b10dad0-d66a-59d3-a233-c3237ded42e4,February,Net Production,TRIPURA,Onshore,94,2025
+67150b8d-20bf-50c4-831e-493867bf6c83,November,Net Production,GUJARAT,Onshore,85,2024
+cf7c828a-b723-5fee-8625-af0a7978ee3d,July,Gross Production,MADHYA PRADESH  (CBM),Onshore,20,2023
+1db63e94-c5db-5e5f-8c52-7bdce087da8f,July,Gross Production,MUMBAI OFF SHORE,Offshore,1257,2023
+68ab6fca-b235-59dd-a178-706c77ebcd5d,September,Net Production,MADHYA PRADESH  (CBM),Onshore,23,2024
+ce5dac61-7d5b-5732-a8e4-be633b304ec0,September,Gross Production,EASTERN OFF SHORE,Offshore,921,2024
+2c221202-2302-56c0-bfa3-1fcdc343dca3,October,Net Production,EASTERN OFF SHORE,Offshore,946,2024
+27347859-a38d-54ba-9d74-e1b32e3cd3c4,December,Net Production,GUJARAT OFF SHORE,Offshore,16,2023
+2f57dbac-7260-5782-827c-05901cc2e9be,May,Gross Production,TRIPURA,Onshore,104,2025
+cd4439f2-54a1-501a-9c0d-913dddffc44a,March,Gross Production,WEST BENGAL (CBM),Onshore,35,2025
+b03a16d3-61f8-5cf3-b6a8-16f2a30efa5b,January,Gross Production,ASSAM,Onshore,282,2024
+0b40c66f-89d2-5f08-bda8-7044211d821a,February,Gross Production,TRIPURA,Onshore,111,2024
+d535a9b4-b11e-5e72-8ee6-43d2295e0a6a,April,Net Production,TAMIL NADU,Onshore,79,2025
+2479743b-5718-54d0-9779-365a85de573a,October,Gross Production,GUJARAT,Onshore,79,2023
+204b425f-9122-5de6-ab63-d6649a3db07d,January,Net Production,JHARKHAND (CBM),Onshore,0,2024
+d6b6611e-9319-56ed-b018-f88dc2cf04ee,February,Gross Production,JHARKHAND (CBM),Onshore,0,2024
+3bc714f5-3a60-5041-a455-4b23779c1b5b,February,Net Production,RAJASTHAN,Onshore,130,2025
+a473bf67-05fe-54db-aa6a-262d8a2ef062,July,Gross Production,TRIPURA,Onshore,128,2023
+e2eff803-dba7-5724-94e9-94c4a5a0251d,June,Gross Production,MUMBAI OFF SHORE,Offshore,1162,2025
+c67eabaa-63de-5eb2-ac14-0a0094929fa3,June,Gross Production,RAJASTHAN,Onshore,132,2025
+dfa2e1f9-be23-58ca-84d5-98aeb6ec5cb5,January,Gross Production,WEST BENGAL (CBM),Onshore,35,2024
+4a5c3bec-a4fe-5d62-92e6-b2f73222f44b,November,Gross Production,ARUNACHAL PRADESH,Onshore,2,2024
+c901b059-8069-58f5-9637-ed36c58c89bb,May,Net Production,ANDHRA PRADESH,Onshore,55,2023
+9850fa76-7975-5c7d-b7ff-8ef2f9413a4c,June,Net Production,ANDHRA PRADESH,Onshore,60,2024
+45a405ba-0d12-5739-b93d-17ff4ead5f70,July,Gross Production,TAMIL NADU,Onshore,89,2024
+c2f7c2f2-0b25-5e25-ad78-8be0e0b3ea44,January,Gross Production,JHARKHAND (CBM),Onshore,0,2024
+c596e2b5-8649-5f1e-9746-11fd4f772366,February,Gross Production,ASSAM,Onshore,279,2024
+7631373f-7928-5e4f-bce2-ee914c5481d5,April,Net Production,ANDHRA PRADESH,Onshore,59,2024
+d033f488-16da-5e57-9258-2a877864ba50,August,Net Production,JHARKHAND (CBM),Onshore,0,2024
+4a248659-bc00-541b-acb6-9f3c77b39150,October,Gross Production,MADHYA PRADESH  (CBM),Onshore,19,2023
+8331e836-4b44-5bed-9efc-957f16727ad1,November,Net Production,GUJARAT OFF SHORE,Offshore,10,2024
+363bc05e-569a-5e44-bb7a-7a28ecd02438,May,Gross Production,ANDHRA PRADESH,Onshore,57,2023
+362a3e12-76df-5ee5-ae3b-022874c02c9c,July,Net Production,EASTERN OFF SHORE,Offshore,915,2025
+88c7e047-2a12-5e24-a2cb-5035ef46994d,June,Net Production,MADHYA PRADESH  (CBM),Onshore,20,2023
+20113def-4b19-5262-9bc2-c522e57ae04c,July,Gross Production,ASSAM,Onshore,287,2025
+0618b014-1ee5-50ad-ae36-163e7d9c8780,August,Net Production,ASSAM,Onshore,290,2024
+72c27037-dfc2-5022-b19b-95d9729f82df,October,Net Production,ARUNACHAL PRADESH,Onshore,3,2024
+9a9b6789-77c3-59b7-af77-3e7709fbaef7,November,Net Production,TRIPURA,Onshore,94,2024
+83eb909d-73c8-5183-92b2-a063793c765d,September,Net Production,JHARKHAND (CBM),Onshore,0,2023
+fce3fdad-ac31-5a37-b264-3ca5252b2e51,June,Gross Production,RAJASTHAN,Onshore,148,2024
+d4150ca0-041c-5394-a719-d6933d3cfb98,May,Gross Production,WESTERN OFF SHORE,Offshore,4,2025
+918f675f-1530-561f-b2bb-0be46eb61803,February,Net Production,ASSAM,Onshore,255,2024
+448a1c84-06a9-583e-ba81-4d72abe8cdf1,April,Net Production,WESTERN OFF SHORE,Offshore,5,2025
+54d75a14-8b8c-56a4-ab34-61974491d3ae,August,Gross Production,JHARKHAND (CBM),Onshore,1,2023
+53b86646-a6ee-5b96-b19c-e432b8091c3b,August,Gross Production,ANDHRA PRADESH,Onshore,65,2024
+11efd9a2-7d97-53b2-9265-eb72fc59e625,June,Net Production,WESTERN OFF SHORE,Offshore,8,2023
+60f76766-ca99-527a-b357-b2544e70414c,June,Net Production,GUJARAT,Onshore,84,2025
+71173082-1883-5fbb-b09e-7aa73a3bc38d,April,Net Production,WEST BENGAL (CBM),Onshore,32,2023
+0689122e-508b-5ad0-91f9-f88bc453d786,March,Gross Production,GUJARAT,Onshore,86,2024
+a14cca5f-5199-5de3-a2c4-53eaf80dc982,October,Net Production,TAMIL NADU,Onshore,90,2023
+f0ba2e27-5219-5f11-95a4-607178f880d3,November,Gross Production,WESTERN OFF SHORE,Offshore,6,2024
+bf862a0d-359c-5239-b11f-b14749e4e60c,January,Net Production,EASTERN OFF SHORE,Offshore,982,2024
+260103cc-1b19-5c8a-aceb-e547e981ba70,October,Net Production,GUJARAT OFF SHORE,Offshore,17,2023
+a0964b72-63f6-5c6b-9763-cf5b394a30c8,January,Net Production,MADHYA PRADESH (CBM),Onshore,26,2025
+773e17ab-2a78-532d-b62f-b83b4fae6e36,June,Net Production,TAMIL NADU,Onshore,82,2025
+9e5deb37-db38-51db-a23e-656a20959840,July,Gross Production,TAMIL NADU,Onshore,95,2023
+91cebab5-a354-5523-b06c-4e6d55ded4f9,October,Net Production,ANDHRA PRADESH,Onshore,60,2024
+e0cbd784-02b8-54cc-941b-dc07ce7f7936,October,Gross Production,MUMBAI OFF SHORE,Offshore,1233,2023
+ebd30c01-c90f-501d-96b0-e981f37a39c5,April,Net Production,TAMIL NADU,Onshore,86,2024
+db458483-eda6-52c2-8849-a267d895d459,July,Net Production,ARUNACHAL PRADESH,Onshore,1,2023
+4b9d4b7d-1bda-5277-a4d1-eea0790fc8b2,May,Net Production,ASSAM,Onshore,242,2023
+0e3566a6-0f70-519e-9c09-0c2fccf8c6c8,October,Gross Production,GUJARAT OFF SHORE,Offshore,17,2023
+0459c6ef-de77-5971-944d-ff6bc909b52d,January,Gross Production,GUJARAT,Onshore,78,2024
+1697ffce-268e-5968-a163-c94eb0291a91,May,Gross Production,WESTERN OFF SHORE,Offshore,5,2024
+7bc83a25-31df-598e-8969-a4f81749ad43,July,Gross Production,ARUNACHAL PRADESH,Onshore,3,2024
+24bb3d1f-769f-5b34-9b3a-a9707539936c,March,Net Production,EASTERN OFF SHORE,Offshore,858,2025
+98f381c0-a910-5764-8f33-efb610048f94,August,Gross Production,TRIPURA,Onshore,102,2025
+5f251a7c-318e-5571-bf20-808f0f9f7f00,October,Net Production,TRIPURA,Onshore,103,2024
+7ba7534c-5edf-53fe-b4ab-876f1029b364,December,Gross Production,MUMBAI OFF SHORE,Offshore,1232,2023
+49da6029-f145-5960-8e05-a682451acb16,February,Gross Production,MUMBAI OFF SHORE,Offshore,1173,2024
+0b3805bc-802c-52f7-82dc-0a7f092baaeb,December,Net Production,WEST BENGAL (CBM),Onshore,34,2023
+d3de307b-e6e3-59e6-9d14-f1e0e90879be,May,Net Production,TAMIL NADU,Onshore,80,2025
+f54c97c5-f5ab-58ff-81df-7333e201321b,August,Net Production,RAJASTHAN,Onshore,193,2023
+b3f2ac97-c4b8-5bf2-bf65-5623734548f3,January,Gross Production,WESTERN OFF SHORE,Offshore,5,2025
+50d6f2cd-f644-54a5-8f40-2942d287ce95,May,Net Production,WEST BENGAL (CBM),Onshore,32,2023
+e69a7210-12f7-5580-8b2b-682498880f23,July,Gross Production,WESTERN OFF SHORE,Offshore,5,2024
+c02d705b-2009-53d7-b8d2-e2d3271120cb,August,Gross Production,WEST BENGAL (CBM),Onshore,35,2023
+a30073c5-ca8a-5801-8437-3a5fae77fb9e,February,Gross Production,ANDHRA PRADESH,Onshore,56,2025
+2ba16bb9-4254-5ff5-a884-2221cd9322bb,March,Net Production,WESTERN OFF SHORE,Offshore,4,2024
+f6150f81-8a5b-5f3c-8b9b-17c7e4ccdd4d,June,Net Production,ARUNACHAL PRADESH,Onshore,4,2025
+e96da9bd-072f-54fd-80a2-bb86a67afc7a,June,Net Production,TRIPURA,Onshore,102,2024
+ca999d00-776b-538d-a2bd-f3f84236f228,April,Gross Production,GUJARAT OFF SHORE,Offshore,13,2025
+9bcc3753-5b9a-58a3-923e-69b609bab4a1,September,Gross Production,JHARKHAND (CBM),Onshore,3,2024
+e69dc1ee-55e5-5519-af2f-638d396fcf30,February,Net Production,WESTERN OFF SHORE,Offshore,3,2024
+749a86a7-53d0-59d4-9034-af6717556bb8,July,Net Production,TRIPURA,Onshore,94,2025
+fc56c3fb-4221-5bfb-bdc8-24cc0bb84886,January,Net Production,GUJARAT,Onshore,76,2024
+12d99921-16f0-5e31-b8c2-ae651f196627,October,Net Production,RAJASTHAN,Onshore,181,2023
+9c0f95b9-3475-5fa5-8baf-070932371126,May,Net Production,TRIPURA,Onshore,109,2024
+4b9cbb39-c552-5be2-a985-c8e4988ea5db,August,Net Production,EASTERN OFF SHORE,Offshore,951,2024
+3cb5e67c-5777-555a-9cdb-1e702300443b,April,Net Production,MADHYA PRADESH  (CBM),Onshore,20,2023
+a8c1cdad-eba0-548f-afc3-caff4197043d,October,Gross Production,ANDHRA PRADESH,Onshore,64,2024
+fdea2337-0096-59dd-8c82-902773aa5603,January,Net Production,ANDHRA PRADESH,Onshore,64,2024
+cfccd2c3-d020-5eaf-817e-7e1b76388599,August,Gross Production,WESTERN OFF SHORE,Offshore,3,2023
+14fe2421-4dbb-55a3-a4ff-8a347b66c146,April,Net Production,MUMBAI OFF SHORE,Offshore,1190,2023
+0056ca3a-77d6-58c3-8a94-9c242d5c7478,June,Net Production,RAJASTHAN,Onshore,189,2023
+20b6695b-5f43-5fdb-8a2a-6904c8e9a702,December,Net Production,TAMIL NADU,Onshore,73,2023
+2e110b49-c8e9-5698-89ec-759374ecb526,February,Gross Production,ANDHRA PRADESH,Onshore,60,2024
+57f49b50-5204-5e42-8c1b-91ece8cbce25,February,Net Production,TRIPURA,Onshore,111,2024
+cb3e595a-30ea-5321-87f6-3bb50c777ea4,April,Net Production,GUJARAT,Onshore,72,2023
+15526fa4-88df-518d-8e50-8e216c96ad91,August,Gross Production,RAJASTHAN,Onshore,152,2024
+b02b635f-1e92-59ba-87e1-e15fd34d6f15,September,Net Production,GUJARAT,Onshore,83,2024
+1445bee1-baea-5ba1-8034-c2eb8b50c958,July,Net Production,ANDHRA PRADESH,Onshore,56,2023
+fce19b9a-2bd2-5273-bedc-3790b41411ed,July,Gross Production,WESTERN OFF SHORE,Offshore,0,2025
+67f41f52-0380-5c2b-9ad9-74427104382a,March,Net Production,GUJARAT OFF SHORE,Offshore,16,2024
+0635345b-5a20-5888-86c4-983b3446c553,January,Net Production,MADHYA PRADESH  (CBM),Onshore,19,2024
+605d8097-5475-5fa9-8fcc-1f9937208711,August,Net Production,RAJASTHAN,Onshore,127,2025
+b35c93e1-7272-5b37-ac8b-8b9e9970f064,March,Gross Production,MUMBAI OFF SHORE,Offshore,1245,2024
+bb076048-5ac1-5935-92a3-65e76e5fd78e,February,Gross Production,WEST BENGAL (CBM),Onshore,31,2025
+9198b04c-e210-573b-9860-6b7c9eaa1d01,July,Net Production,WEST BENGAL (CBM),Onshore,34,2024
+2b82e412-f61f-54ac-9fd0-e58d1ba78758,April,Net Production,GUJARAT OFF SHORE,Offshore,14,2024
+fffb9796-6fcc-51d6-aaa6-5ff12b09c92b,July,Gross Production,EASTERN OFF SHORE,Offshore,973,2024
+219e7911-f0a3-5ecf-82b6-f28a28607a7d,June,Gross Production,ANDHRA PRADESH,Onshore,55,2023
+add1d1e5-3c91-5502-bc6c-9e95b894e13b,May,Gross Production,ARUNACHAL PRADESH,Onshore,4,2023
+69603e61-559d-5c14-8d1e-1145bbab5f6c,October,Gross Production,EASTERN OFF SHORE,Offshore,979,2023
+8a26fd53-f924-5d03-9bac-a62ae93aa189,September,Net Production,ARUNACHAL PRADESH,Onshore,3,2024
+917e98eb-8fb1-5441-a867-805c84757a11,August,Gross Production,GUJARAT OFF SHORE,Offshore,16,2025
+577ae31a-daf1-5132-a411-3a59e94183be,February,Net Production,MUMBAI OFF SHORE,Offshore,1162,2024
+d55a0a35-2031-5ddc-8ee3-ad1a9705bfdf,June,Gross Production,ARUNACHAL PRADESH,Onshore,4,2025
+bdb79c91-ced4-5fd6-a9ff-23663037dcdf,December,Gross Production,MADHYA PRADESH (CBM),Onshore,26,2024
+653ac7c0-f193-5833-8652-715fdf144767,February,Gross Production,WESTERN OFF SHORE,Offshore,4,2024
+001b8800-28dc-5586-b4af-c81871b81d6d,March,Net Production,TRIPURA,Onshore,116,2024
+71875c72-f1d6-59f8-a9b7-b059d13f8b28,July,Net Production,WEST BENGAL (CBM),Onshore,35,2025
+14ac6d0c-7bf2-548b-afdb-b35e9ab7bf79,December,Net Production,ANDHRA PRADESH,Onshore,63,2024
+91dd52bb-346c-5bf9-a6c2-7e3be0fe9a89,April,Gross Production,TRIPURA,Onshore,101,2025
+2e964c27-c484-5247-8c82-bf6f7d2a8bef,January,Net Production,WEST BENGAL (CBM),Onshore,34,2024
+185f61e6-5f45-5896-a037-4e905ece834c,November,Gross Production,GUJARAT,Onshore,88,2024
+f84c6779-25e6-545b-a075-d4458437dc0c,August,Gross Production,TAMIL NADU,Onshore,94,2023
+b73554cd-20e3-5a4e-b5c1-828751923903,June,Gross Production,MUMBAI OFF SHORE,Offshore,1224,2023
+37d5d90c-2e87-5ca1-9dcc-171960ab1804,August,Net Production,MUMBAI OFF SHORE,Offshore,1243,2023
+357ee229-a4c6-5af7-8ff6-a5605bcfe956,June,Gross Production,JHARKHAND (CBM),Onshore,3,2024
+57be6951-66c7-529d-9abd-68cb4eebad22,May,Net Production,EASTERN OFF SHORE,Offshore,690,2023
+3268ba80-c93a-53ad-afdd-3aba44cb0120,April,Net Production,ANDHRA PRADESH,Onshore,52,2023
+ce1f76a9-e92e-5700-9a0e-2e3cd59f5b67,August,Net Production,WEST BENGAL (CBM),Onshore,34,2023
+e126e501-82aa-56da-9afb-b3a32a315eda,January,Net Production,MADHYA PRADESH (CBM),Onshore,26,2024
+bf9f21b4-4421-5da2-9223-31bfd0bbfc62,December,Gross Production,GUJARAT,Onshore,93,2024
+45961aea-e4e3-5b98-9999-6d4e702a8d94,March,Gross Production,GUJARAT,Onshore,90,2025
+a8ca2720-2b6d-567e-9563-8e3c520976fd,June,Net Production,WESTERN OFF SHORE,Offshore,2,2024
+e1f4c471-9072-5ae7-b323-e2741f69e1ff,June,Gross Production,TRIPURA,Onshore,102,2024
+a45d300f-6815-59cc-80ae-26f74fb96129,February,Net Production,TAMIL NADU,Onshore,77,2025
+2ebf444c-1743-53a6-ba68-8d3b14f98095,March,Net Production,MUMBAI OFF SHORE,Offshore,1232,2024
+584f7283-8b94-5fb5-925f-680e1a890be7,June,Gross Production,GUJARAT,Onshore,73,2023
+8e1ac417-f245-5bad-83ec-1d955a491cdc,April,Net Production,ASSAM,Onshore,233,2023
+e0549bba-c607-5a1b-bc3f-330042c6df6e,January,Net Production,ANDHRA PRADESH,Onshore,60,2025
+ccf0ef08-35bd-51b7-95c3-445bfd845930,October,Gross Production,TAMIL NADU,Onshore,93,2023
+3a663d77-5da0-5275-9ce5-3b0060824549,June,Gross Production,ARUNACHAL PRADESH,Onshore,3,2024
+e5218cdf-595f-5769-bfcc-54b34b3db6d8,June,Net Production,GUJARAT OFF SHORE,Offshore,13,2024
+29fda12c-d03a-5d29-a1b2-15128e7e92b7,December,Net Production,GUJARAT,Onshore,91,2024
+c315dd14-24e6-5d32-8090-bae9d89ca29d,February,Net Production,WEST BENGAL (CBM),Onshore,33,2024
+a7977db7-6658-5427-82bd-583b5c48bcbf,October,Net Production,ASSAM,Onshore,297,2023
+51e2ddde-b075-58b8-9c35-d04725d8ab66,December,Gross Production,ANDHRA PRADESH,Onshore,65,2023
+7728a9b2-e482-55bc-a3c2-a2f3819622ac,May,Gross Production,ARUNACHAL PRADESH,Onshore,3,2024
+14e8d76b-c150-5773-b6cf-e30b3e095bd1,January,Gross Production,EASTERN OFF SHORE,Offshore,959,2025
+1a2fe170-6da3-5f8a-bbb8-f479aadfcc1c,August,Gross Production,ANDHRA PRADESH,Onshore,58,2023
+65e0db4c-2b47-5e08-beda-2a78f8918c05,October,Net Production,MADHYA PRADESH  (CBM),Onshore,24,2024
+3609fffe-d40c-5eef-910a-255f0c94e37b,November,Net Production,ASSAM,Onshore,278,2023
+80663ed1-6f79-588b-9dba-3007a17f7f66,June,Net Production,EASTERN OFF SHORE,Offshore,804,2023
+37ea3b0e-aa26-5beb-a2de-7631915f0e23,July,Net Production,EASTERN OFF SHORE,Offshore,927,2023
+6cfde32e-35b3-5ddb-9844-6612d0bf11d2,May,Net Production,WESTERN OFF SHORE,Offshore,14,2023
+3a1ab22c-99df-5812-b381-2385e24e1a1b,July,Gross Production,GUJARAT,Onshore,86,2025
+b674fecd-d4ab-56b8-b82f-762cd9fb15b2,December,Gross Production,RAJASTHAN,Onshore,154,2024
+2ca2bd29-13d0-597f-91ae-4e4803aaeb5e,March,Gross Production,GUJARAT OFF SHORE,Offshore,32,2025
+6de04cb0-9f95-5be2-bc33-53fc6faafc26,September,Net Production,TAMIL NADU,Onshore,88,2023
+9869763b-701a-5e78-b966-6be7ceab89f3,October,Net Production,TRIPURA,Onshore,133,2023
+31851bfb-afba-5eed-96f8-9ae7e9e7ecee,October,Net Production,GUJARAT OFF SHORE,Offshore,13,2024
+c3b48f0c-7729-5ae1-a1dc-3877c4dab38a,March,Gross Production,WEST BENGAL (CBM),Onshore,36,2024
+370593a3-8225-52f4-96e3-2315ce06709b,June,Gross Production,JHARKHAND (CBM),Onshore,8,2025
+c7e39f5a-ebba-5ce7-a837-6bf0e9329bfb,May,Net Production,EASTERN OFF SHORE,Offshore,931,2025
+a0901726-4622-5f9e-85bb-c1bb421be0fd,November,Net Production,MADHYA PRADESH  (CBM),Onshore,24,2024
+e6f2df5e-b62e-5a95-84b3-8a8e1528110d,April,Net Production,ASSAM,Onshore,288,2024
+ed04dc24-21fd-5a0e-ab86-95718a77092e,June,Gross Production,ASSAM,Onshore,289,2025
+999f1a81-6eb4-5790-ba02-03250ab32319,October,Gross Production,MUMBAI OFF SHORE,Offshore,1254,2024
+fb05a91e-6215-59ee-ac33-b7f9afad04be,October,Net Production,JHARKHAND (CBM),Onshore,0,2023
+02ce6335-769d-5296-addb-23b202a53f16,December,Net Production,EASTERN OFF SHORE,Offshore,1004,2023
+4fa016b1-0de6-5fc8-8b37-343054edd1df,November,Net Production,ARUNACHAL PRADESH,Onshore,1,2023
+67abd5d0-4d56-53ec-9f29-9c21ceaecd1f,October,Net Production,RAJASTHAN,Onshore,152,2024
+a0a0e274-800f-5db8-a98a-f0357d83fb28,March,Gross Production,ANDHRA PRADESH,Onshore,65,2025
+36eda84f-10d4-5166-9d70-7ce85b408c73,August,Net Production,MUMBAI OFF SHORE,Offshore,1193,2024
+e5ac94d3-eca1-5005-bbc6-2d2e7a965c65,September,Net Production,GUJARAT,Onshore,74,2023
+d47ff407-633b-5f50-bf15-2fbf2e3d23ea,September,Net Production,EASTERN OFF SHORE,Offshore,916,2023
+003d7240-b109-50a6-8ef5-de9dc7ff036c,August,Net Production,JHARKHAND (CBM),Onshore,1,2023
+e33c2cad-3369-55a9-bf71-7b22455457bc,October,Gross Production,TAMIL NADU,Onshore,86,2024
+38c2faf6-6741-5dd1-977a-df981afa884b,May,Net Production,RAJASTHAN,Onshore,151,2024
+b22e2a90-369f-51bd-8b03-9e1af6192261,August,Gross Production,MUMBAI OFF SHORE,Offshore,1258,2023
+524478b8-2379-5eb5-9ef4-b66a7c9a62c7,April,Gross Production,JHARKHAND (CBM),Onshore,1,2023
+b23689aa-f53f-538a-a361-fcc6984412d0,May,Gross Production,RAJASTHAN,Onshore,154,2024
+49d9c25a-83c6-5155-a14c-99b0cf23ca83,May,Gross Production,MUMBAI OFF SHORE,Offshore,1230,2024
+21020dc8-0f35-54d9-999a-7c9b6bab2ef1,August,Gross Production,JHARKHAND (CBM),Onshore,8,2025
+79df83e8-a097-5bb9-b39c-15457e588dfa,August,Gross Production,ARUNACHAL PRADESH,Onshore,4,2024
+934b3add-afae-57f7-af6a-7be4200a3ca7,July,Gross Production,ASSAM,Onshore,294,2023
+63659f08-5630-576c-a861-cea626849767,November,Gross Production,GUJARAT OFF SHORE,Offshore,16,2023
+85ca815b-f6eb-5baf-b192-37f5afed0eda,May,Net Production,RAJASTHAN,Onshore,193,2023
+0ca9874e-e76f-57a5-901c-cbdbc03b0473,February,Gross Production,GUJARAT,Onshore,76,2024
+d08c483e-a048-55e7-bbd3-10b9123a8180,May,Gross Production,MUMBAI OFF SHORE,Offshore,1278,2023
+d44d585c-0b46-5765-b3de-702518aa8282,August,Gross Production,GUJARAT,Onshore,75,2023
+39de84e2-e997-5ffc-bd4a-ac1c09188388,December,Gross Production,WEST BENGAL (CBM),Onshore,35,2024
+ab45ee71-2e7a-5ce0-a6b5-77235f6de9d1,November,Net Production,TRIPURA,Onshore,126,2023
+ed8a4fe2-9e6b-5409-83b7-5dbed51fe109,July,Gross Production,WEST BENGAL (CBM),Onshore,36,2025
+d87af09c-bb5a-5e10-aea0-fd7afd610961,March,Net Production,EASTERN OFF SHORE,Offshore,989,2024
+eb30d7f3-6628-5679-9f2d-32030b5d7037,April,Gross Production,TAMIL NADU,Onshore,90,2023
+c9188136-8801-5326-8463-606ae67fed9c,February,Gross Production,RAJASTHAN,Onshore,132,2025
+0ff06f14-9587-58e2-919f-18e3086244f8,April,Net Production,GUJARAT,Onshore,85,2025
+e7027d3e-059c-5d86-91ba-22f434bac147,January,Net Production,GUJARAT,Onshore,91,2025
+d845d549-72c4-5322-af50-e4d4f9f5ec72,September,Net Production,WESTERN OFF SHORE,Offshore,4,2023
+1c236cd8-d012-5aa7-b311-3e511b83f77d,December,Net Production,MUMBAI OFF SHORE,Offshore,1212,2024
+016ea767-0f2e-5ee8-98fa-5f8fa51eac42,July,Gross Production,EASTERN OFF SHORE,Offshore,919,2025
+ec0e90cb-12fe-5152-8320-89454e5813be,August,Net Production,WESTERN OFF SHORE,Offshore,2,2023
+c2fecdf1-c0ac-51c5-b50a-2c27c746c1e0,January,Net Production,TAMIL NADU,Onshore,72,2024
+7715181c-6eb1-53d6-843d-76062d4c11df,December,Net Production,TRIPURA,Onshore,126,2023
+b5a02ebd-eeb9-512a-b137-54b18c4f9766,August,Net Production,ANDHRA PRADESH,Onshore,61,2025
+8b75342b-6fe1-5841-989a-a0a91dbf0afd,September,Net Production,RAJASTHAN,Onshore,137,2024
+8f2de438-e67b-5675-9a6f-8086399097b7,April,Gross Production,EASTERN OFF SHORE,Offshore,627,2023
+52db2119-a2df-5da0-bd79-22ab99d70d92,February,Net Production,ANDHRA PRADESH,Onshore,57,2024
+9e4b8847-1eaa-5410-8dfb-1168500d352b,May,Gross Production,GUJARAT,Onshore,77,2023
+85e2125b-f40f-5323-9c55-a0acf44b252a,February,Gross Production,MUMBAI OFF SHORE,Offshore,1100,2025
+e55bb1ce-8bf0-5c47-b677-abca85a6341f,December,Net Production,ARUNACHAL PRADESH,Onshore,1,2023
+f5d05804-16e8-5ec1-a598-3d0c0f924776,November,Gross Production,ANDHRA PRADESH,Onshore,61,2024
+8349da96-4f50-5f60-a8f6-99fd360e92cc,October,Gross Production,ASSAM,Onshore,317,2024
+b42cd5e3-d077-5495-a6eb-d780dc99dae5,August,Net Production,JHARKHAND (CBM),Onshore,8,2025
+56482114-99b2-5989-9994-feaf827be519,January,Gross Production,JHARKHAND (CBM),Onshore,7,2025
+63edbb5d-70fb-5dcf-b8c9-201be07008c3,August,Net Production,ANDHRA PRADESH,Onshore,61,2024
+6d992988-0eb2-597b-9665-f7949c7cf7d5,September,Net Production,JHARKHAND (CBM),Onshore,3,2024
+31a62050-740b-5323-b4ad-d1800bd5833a,July,Gross Production,ARUNACHAL PRADESH,Onshore,4,2023
+9cff057f-a6a5-5d8f-8c66-9f8f23ca3244,November,Gross Production,ASSAM,Onshore,296,2023
+c8d5b7e2-2359-5c4e-9178-dd56cceec98f,June,Net Production,ANDHRA PRADESH,Onshore,57,2025
+011b8daa-9612-5011-90a6-b2664ce86a08,April,Gross Production,MADHYA PRADESH  (CBM),Onshore,20,2023
+fafc886f-ac79-5a9d-bd81-cb71428289b9,July,Gross Production,RAJASTHAN,Onshore,207,2023
+7e3f4782-182d-5cd2-834c-296627f01537,May,Net Production,WESTERN OFF SHORE,Offshore,4,2025
+831a0422-f416-533b-87b5-fa3b0e8067bc,June,Net Production,TRIPURA,Onshore,110,2023
+889c17af-81d3-5fc3-8c3f-a5230e6c9093,September,Gross Production,MUMBAI OFF SHORE,Offshore,1189,2023
+283b2c8d-bb79-51f8-af7d-2e810edd2e69,June,Gross Production,WESTERN OFF SHORE,Offshore,9,2023
+2d750597-f395-5b61-a54e-e4fd1a47e345,January,Gross Production,GUJARAT OFF SHORE,Offshore,11,2025
+070261bb-47a9-5861-b568-47c7a5e48d00,May,Net Production,EASTERN OFF SHORE,Offshore,969,2024
+cfa760e0-5a7f-590d-92f6-e25181fe4453,June,Net Production,EASTERN OFF SHORE,Offshore,938,2024
+f1901ca7-3096-5abe-8ed8-15d9e0bea078,October,Gross Production,EASTERN OFF SHORE,Offshore,950,2024
+4506bdb1-b11b-5f33-ba8c-e2c7b237b672,March,Gross Production,MADHYA PRADESH (CBM),Onshore,27,2025
+7fbbbb17-2968-5a45-9ba1-c491558e7ca1,October,Gross Production,TRIPURA,Onshore,103,2024
+ace14253-2ea7-5178-81eb-570d43b91f46,October,Net Production,ARUNACHAL PRADESH,Onshore,1,2023
+af3e290b-f2da-51cc-b780-bd2e8bc17973,February,Gross Production,WESTERN OFF SHORE,Offshore,4,2025
+c3eecddb-21ef-5e93-8149-0924b80b72a8,January,Net Production,RAJASTHAN,Onshore,169,2024
+5a34ed40-3a80-54c9-83e3-a7db766bcbb6,October,Net Production,WESTERN OFF SHORE,Offshore,7,2024
+11c7ba42-2f9a-51d7-bd3b-22fa61403785,April,Gross Production,MUMBAI OFF SHORE,Offshore,1209,2023
+988e8f1c-5428-58c4-89b3-0ac946341a31,January,Net Production,ARUNACHAL PRADESH,Onshore,3,2025
+96a0716e-5b29-52b0-9f93-c2ff2f29cfa5,April,Net Production,JHARKHAND (CBM),Onshore,0,2024
+81e64cd0-93a5-576e-8f5d-b1c94025492e,April,Net Production,RAJASTHAN,Onshore,132,2025
+f87ae607-b188-5be7-be69-50da8e7ab972,October,Net Production,GUJARAT,Onshore,77,2023
+1543e566-fb9b-5067-b666-311838195d8b,May,Net Production,WEST BENGAL (CBM),Onshore,34,2025
+c0be4659-c47d-52d7-ab41-8fca65927d95,June,Gross Production,ARUNACHAL PRADESH,Onshore,4,2023
+cb9ba058-8b2e-5a6d-8b14-d185d7cfbae7,May,Net Production,ARUNACHAL PRADESH,Onshore,2,2024
+173cd21a-1cea-5524-8c13-d5932b736676,March,Net Production,WEST BENGAL (CBM),Onshore,35,2024
+dc04797d-3f43-56c4-9faa-93840e66046f,July,Net Production,ASSAM,Onshore,274,2025
+c5318016-e51c-520f-a9a3-66541bea8fba,August,Net Production,MADHYA PRADESH (CBM),Onshore,26,2025
+314f8504-6c2e-56a2-be38-80a7b182a1e2,November,Net Production,ASSAM,Onshore,271,2024
+f449bcc6-3ac5-5be8-972f-b5098052135c,October,Net Production,WEST BENGAL (CBM),Onshore,34,2023
+1dc97db5-6788-52f9-baf2-6ccfee8a2f19,September,Gross Production,WESTERN OFF SHORE,Offshore,4,2023
+d76679b6-c304-572f-b96e-493b3e14ef36,November,Gross Production,JHARKHAND (CBM),Onshore,0,2023
+e1e5b0ac-ca32-5a37-b858-d22a1ca94f11,July,Net Production,MADHYA PRADESH (CBM),Onshore,27,2025
+60b29493-176a-5cac-a43c-514ada6af676,June,Gross Production,GUJARAT OFF SHORE,Offshore,20,2023
+e3ce9d3b-3168-5cac-af8a-5d851e348896,March,Gross Production,RAJASTHAN,Onshore,157,2024
+2908f7ae-4d93-5d70-a8a0-abb4c601aa1d,February,Gross Production,WEST BENGAL (CBM),Onshore,34,2024
+2a39bea5-1928-5fe5-bcb1-9991335c57ad,August,Net Production,MADHYA PRADESH  (CBM),Onshore,25,2024
+aba89e0a-18af-59b1-b375-2cbd017f1a68,April,Gross Production,JHARKHAND (CBM),Onshore,0,2024
+d53eb99d-220f-5330-8cf3-3c4c1687929f,April,Gross Production,MUMBAI OFF SHORE,Offshore,1161,2025
+fb802094-672b-5f69-b26c-8a7b4df1f73a,March,Net Production,MUMBAI OFF SHORE,Offshore,1228,2025
+332cb09c-15c0-5aa0-bf69-013e6d074c7a,April,Gross Production,GUJARAT,Onshore,87,2025
+29cbf90a-9faa-51df-a912-df1ceb311591,July,Net Production,TAMIL NADU,Onshore,92,2023
+b728e234-9fcf-5b98-a0fe-aeb78d293bd1,May,Net Production,MUMBAI OFF SHORE,Offshore,1262,2023
+9ed41f25-18c7-5051-9be3-e6fc46437604,June,Net Production,TAMIL NADU,Onshore,85,2024
+7513868c-faec-5139-8479-c147a1133d5e,August,Gross Production,WEST BENGAL (CBM),Onshore,36,2025
+1bf4480e-8bbb-5fa6-9bdf-ff5f4f7189da,November,Net Production,MUMBAI OFF SHORE,Offshore,1179,2023
+be94ac10-5a88-54bc-984a-a28467590037,May,Gross Production,TAMIL NADU,Onshore,81,2025
+88b84793-18c1-519f-a034-22662de42b70,January,Gross Production,TRIPURA,Onshore,122,2024
+87b8b615-cc6d-5d9c-a2e3-5aebf144d6bb,December,Gross Production,MADHYA PRADESH  (CBM),Onshore,19,2023
+e43e01ae-7fee-5910-8b7f-036dd5af5560,April,Net Production,TRIPURA,Onshore,101,2025
+ea6d1e6b-30ac-56bf-b804-4201e759edcd,July,Net Production,TRIPURA,Onshore,99,2024
+18e6699d-6a45-5dde-bfee-e26c44841c8a,April,Gross Production,WEST BENGAL (CBM),Onshore,32,2023
+401854d8-e522-50b5-a1d4-245544889d26,July,Net Production,WESTERN OFF SHORE,Offshore,5,2024
+e0f9344a-0d5f-5c2d-b8a7-d03a22c0a1fb,September,Gross Production,WEST BENGAL (CBM),Onshore,34,2023
+8d419e98-7018-5329-a7f6-00eebf41f95c,April,Gross Production,ANDHRA PRADESH,Onshore,55,2023
+902d1bd4-1297-513a-963e-e409b7a6a6d6,March,Gross Production,MUMBAI OFF SHORE,Offshore,1240,2025
+980129f5-31ab-5440-8cd5-b3b0c226e6a5,July,Net Production,ANDHRA PRADESH,Onshore,59,2025
+7d9b37c6-d093-5231-aac2-1c942dffea4b,July,Gross Production,ANDHRA PRADESH,Onshore,63,2025
+a38f430a-2612-58c3-b3eb-8f66ea3cd75e,October,Net Production,JHARKHAND (CBM),Onshore,4,2024
+1fcf6e9a-66b5-5a73-a070-b8a489b348f8,August,Gross Production,MUMBAI OFF SHORE,Offshore,1215,2025
+3fdbe0d8-7ac9-52ab-a6af-d2109cd1aefc,December,Gross Production,WESTERN OFF SHORE,Offshore,4,2023
+b5f9b5b5-52da-5350-a067-dc6159be2fa0,January,Gross Production,ANDHRA PRADESH,Onshore,63,2025
+bcbb0eda-ca50-520b-ad66-8d36391948db,November,Net Production,EASTERN OFF SHORE,Offshore,919,2024
+41b79ee5-28c6-5eff-909e-ab685fc8d484,May,Gross Production,GUJARAT OFF SHORE,Offshore,20,2023
+54265e79-2fa7-5e57-aad7-9327f208f0f6,June,Gross Production,GUJARAT,Onshore,86,2025
+af0eb2d7-74ad-56d8-8ff1-0206873f46cd,February,Gross Production,ARUNACHAL PRADESH,Onshore,3,2024
+9b8d4364-c083-5efb-a278-574710abb713,May,Gross Production,TRIPURA,Onshore,109,2024
+0ded9214-ff4e-5a23-ba7a-b8d362e0b22a,April,Gross Production,WEST BENGAL (CBM),Onshore,34,2025
+c9451321-0a05-5a6f-b4f9-ae35739e822c,February,Gross Production,TAMIL NADU,Onshore,78,2025
+4a432d86-9cd7-5633-b3ee-6d8c612b708f,February,Gross Production,ASSAM,Onshore,258,2025
+a55949da-27aa-5f08-bd57-df913cf8984e,October,Gross Production,GUJARAT,Onshore,90,2024
+a0331ba0-b31b-543c-b0bf-2b4238d31481,June,Net Production,TRIPURA,Onshore,99,2025
+3dbf4ca5-308a-583f-af36-27f52afeab5b,March,Gross Production,ANDHRA PRADESH,Onshore,64,2024
+3746551e-953f-5a68-9ed6-4718bcd91be7,December,Gross Production,TAMIL NADU,Onshore,85,2024
+3ff214e4-b401-5559-ba4b-5a38791d4c0a,August,Net Production,TAMIL NADU,Onshore,91,2023
+c9cde04b-bf0d-5d6a-a926-fd8742c5822b,June,Net Production,MADHYA PRADESH  (CBM),Onshore,23,2024
+ee1b4df7-43a3-5efb-a797-3a6988feebbc,November,Gross Production,WEST BENGAL (CBM),Onshore,34,2023
+6da9d885-4dda-5a8b-8515-c3879dd022f6,September,Gross Production,ASSAM,Onshore,290,2024
+c78590c4-ec12-51ef-89ed-3e21ebfe31ab,July,Net Production,TAMIL NADU,Onshore,88,2024
+c050d284-e726-56b6-ad1d-3c33e6e607ff,May,Gross Production,ASSAM,Onshore,312,2024
+b7a8d16a-9366-5464-87b0-b93400b2fc96,December,Gross Production,RAJASTHAN,Onshore,177,2023
+5b8c2610-05e0-5ea4-910d-55068ef9cfde,June,Net Production,JHARKHAND (CBM),Onshore,8,2025
+b42ccc3e-a255-5491-a36c-38991a941260,September,Gross Production,GUJARAT OFF SHORE,Offshore,18,2023
+42427386-4538-555e-9698-040815315064,May,Gross Production,EASTERN OFF SHORE,Offshore,695,2023
+38d8d5d2-3542-5843-9831-285d3166e4ac,July,Gross Production,MUMBAI OFF SHORE,Offshore,1209,2025
+b285e8ee-d3e1-5a07-b65d-bc0ce4325baf,August,Gross Production,EASTERN OFF SHORE,Offshore,963,2024
+5c5404d1-23ec-5183-978e-e9079866ad4d,February,Net Production,EASTERN OFF SHORE,Offshore,864,2025
+60c7a7e4-9f88-50aa-a5e2-5723cc6e2504,May,Gross Production,EASTERN OFF SHORE,Offshore,978,2024
+648f04cd-86bc-562a-a294-1112ac7f7eb1,August,Gross Production,JHARKHAND (CBM),Onshore,0,2024
+85e68ccd-5f5d-5a32-ab63-53a139d6c2b9,July,Net Production,TAMIL NADU,Onshore,84,2025
+b15e7fdd-d8f7-5f66-9300-5d9a67a3a92b,June,Gross Production,MUMBAI OFF SHORE,Offshore,1184,2024
+611b436e-75da-5a5b-8fdc-d37e974d161e,August,Net Production,EASTERN OFF SHORE,Offshore,906,2025
+dd9bbfe1-ca40-5d37-963a-7c4adeaa03d2,July,Gross Production,WESTERN OFF SHORE,Offshore,0,2023
+110a4a78-a56b-52de-b879-fbd8f07e3eac,September,Net Production,TRIPURA,Onshore,101,2024
+7eaae38b-d143-5bc6-930c-c53f502bdf3b,July,Net Production,GUJARAT OFF SHORE,Offshore,14,2024
+9e839b18-ec52-5a47-8468-7349fcc5b368,July,Gross Production,MUMBAI OFF SHORE,Offshore,1228,2024
+3a9eb89d-3dc9-5020-ac48-b1aaf5c6ecab,April,Gross Production,RAJASTHAN,Onshore,192,2023
+fff18e0e-6ec2-5df4-92d2-67e7215bcdcd,May,Gross Production,WEST BENGAL (CBM),Onshore,35,2024
+9c193a67-a5d4-5f23-a60b-cd507801424e,April,Net Production,RAJASTHAN,Onshore,145,2024
+337b9faa-5bfd-5e4f-a004-5cd45b847307,May,Gross Production,EASTERN OFF SHORE,Offshore,933,2025
+e7f37978-bf42-5e04-b2a3-76d059b9e03f,June,Net Production,GUJARAT OFF SHORE,Offshore,20,2023
+f87f93f6-197f-59e0-8885-162f046c8e7e,June,Net Production,ASSAM,Onshore,240,2023
+b6833add-e150-588c-92e9-7e0e87068e34,August,Gross Production,RAJASTHAN,Onshore,197,2023
+d50a9095-7f3b-50fb-9999-458555e73577,May,Gross Production,MADHYA PRADESH  (CBM),Onshore,23,2024
+f9f858d2-a6b8-5414-b362-79d712c52375,June,Net Production,MUMBAI OFF SHORE,Offshore,1172,2024
+c7a0462a-872c-5678-85cc-06527f85a8e2,December,Net Production,JHARKHAND (CBM),Onshore,0,2023
+d36d9918-360c-5cc1-9dea-227dc5517fa3,August,Net Production,MUMBAI OFF SHORE,Offshore,1205,2025
+d58e2c69-25bd-5eab-aaaa-c5438b72f2b6,June,Gross Production,EASTERN OFF SHORE,Offshore,948,2024
+7040c8c9-02b3-56b0-9656-3e8729d8aa58,November,Net Production,WESTERN OFF SHORE,Offshore,4,2023
+5e721780-6fc8-5055-9155-8281c1568172,February,Net Production,TAMIL NADU,Onshore,61,2024
+3e831b66-8bae-555f-b1a4-b742b2902554,August,Net Production,WEST BENGAL (CBM),Onshore,34,2024
+484f5d2a-36a3-5ada-9081-033fddaac5b8,February,Gross Production,EASTERN OFF SHORE,Offshore,951,2024
+55c7a2de-dc9b-5b6f-a005-3e05d8f888e0,May,Net Production,GUJARAT,Onshore,86,2025
+a29c3304-c6a2-5960-b2dd-3b787e85b038,June,Gross Production,ANDHRA PRADESH,Onshore,63,2024
+930c1eb5-84cd-5e66-aae0-c8f6fbeafe48,April,Gross Production,RAJASTHAN,Onshore,135,2025
+c74d9147-39fd-513e-90f9-b0665f7fbbba,May,Net Production,ASSAM,Onshore,294,2025
+a0eb1a2b-d088-5a5e-ad07-bd9e58219b7e,April,Gross Production,MADHYA PRADESH  (CBM),Onshore,21,2024
+5d10a1c3-8f5e-5453-86b4-8440ffb4b80d,August,Gross Production,TAMIL NADU,Onshore,76,2025
+19e21656-412c-5b1c-b8b6-eb650711e51a,May,Net Production,GUJARAT OFF SHORE,Offshore,15,2025
+5102e4ad-d47c-5f4d-9ab8-f70b8a0a86cb,January,Gross Production,ARUNACHAL PRADESH,Onshore,3,2025
+ce628398-1940-5fa4-958d-2a3ec113b723,August,Net Production,ARUNACHAL PRADESH,Onshore,4,2025
+07ac9973-f9c4-5bd2-a94f-3ba23032cb0a,May,Gross Production,TRIPURA,Onshore,142,2023
+c768d9cd-f60a-5c0b-8cf9-8cf6d497cd02,September,Gross Production,RAJASTHAN,Onshore,140,2024
+af27717b-511f-5a8d-92ef-01097b8bccf6,April,Gross Production,WESTERN OFF SHORE,Offshore,4,2024
+fa6b1ea5-2260-5964-a117-568f805ed374,August,Gross Production,EASTERN OFF SHORE,Offshore,911,2025
+85009a28-dee2-53cb-95d9-dc6a1a25fcfa,March,Net Production,JHARKHAND (CBM),Onshore,6,2025
+3f8f7ca4-181c-5c7e-bc32-a99d2ba6dcb4,April,Gross Production,GUJARAT OFF SHORE,Offshore,18,2023
+d68c4e55-15b5-576f-a6a3-5ce97ef7dcc1,June,Gross Production,WESTERN OFF SHORE,Offshore,2,2024
+7304e03a-fcaf-5ba1-93a1-67796e89733c,June,Net Production,ARUNACHAL PRADESH,Onshore,1,2023
+a042e6bb-0a98-5057-9112-39e0e9fa4974,January,Gross Production,EASTERN OFF SHORE,Offshore,994,2024
+8cfb55cc-c5bd-5a1c-9a5c-2c275cc21acb,November,Net Production,ANDHRA PRADESH,Onshore,57,2023
+376021ee-20c4-517a-bafc-aca32a8c4609,July,Gross Production,TRIPURA,Onshore,99,2024
+81353718-3887-5e0b-8d2e-e9d3676206cc,November,Net Production,RAJASTHAN,Onshore,177,2023
+e934427b-a661-5209-a4ea-27023a780cba,May,Gross Production,JHARKHAND (CBM),Onshore,1,2023
+ec93b06d-5693-5a00-a2de-2e744226e681,September,Gross Production,TRIPURA,Onshore,131,2023
+2b459b4e-8786-523f-a1af-765973466e9a,July,Gross Production,ASSAM,Onshore,295,2024
+fff9eb6f-cf02-56d4-85f9-8cde96b1030b,August,Net Production,MADHYA PRADESH  (CBM),Onshore,20,2023
+1af23e38-d87b-584e-9778-729f11a16d09,April,Net Production,ANDHRA PRADESH,Onshore,62,2025
+0c6aef78-59ce-5bd6-94f4-760a9eca50dd,November,Gross Production,RAJASTHAN,Onshore,153,2024
+56c295ae-5066-5768-870c-45967ce1affa,October,Net Production,MUMBAI OFF SHORE,Offshore,1218,2023
+cc4f7e32-93ae-5d55-ae4d-d9969d93c148,September,Gross Production,GUJARAT,Onshore,85,2024
+5e6b1d6e-dd24-545f-a4ac-dc944b447e13,April,Net Production,GUJARAT,Onshore,81,2024
+c8c0fd3b-8225-5c47-8dfe-92f8f1265065,June,Gross Production,WESTERN OFF SHORE,Offshore,2,2025
+62cd53f1-d5b6-55a8-a4fc-9b3a91072fa7,July,Net Production,MADHYA PRADESH  (CBM),Onshore,25,2024
+f5bf2d25-4ef2-5921-bea4-0ed98346123c,December,Net Production,TRIPURA,Onshore,105,2024
+3f21252e-0e6f-5f9e-913e-051735f75c15,April,Gross Production,ANDHRA PRADESH,Onshore,65,2025
+83d5d499-b38d-551a-b46f-a7a884293593,March,Gross Production,GUJARAT OFF SHORE,Offshore,16,2024
+0b6c8285-bb2a-5040-bbba-97957be13c78,May,Net Production,GUJARAT OFF SHORE,Offshore,14,2024
+f9a5d036-93e8-5a9a-8dc3-32b0d0d26264,January,Net Production,ASSAM,Onshore,256,2024
+7e5ac9e3-c008-5fc3-99cd-01f3b71e052a,May,Net Production,MUMBAI OFF SHORE,Offshore,1218,2024
+c867778e-84d8-50e2-af53-38b69a69284d,April,Net Production,ARUNACHAL PRADESH,Onshore,4,2025
+241caff9-e2c5-5278-9b0d-257342b22489,February,Net Production,EASTERN OFF SHORE,Offshore,941,2024
+340b661a-613d-53d9-aaa0-d2c1a27450f2,June,Gross Production,ASSAM,Onshore,300,2024
+513f189a-c60e-5a8b-b030-e184fb3a07ce,July,Net Production,MUMBAI OFF SHORE,Offshore,1198,2025
+cf9e24e2-1965-599c-9e71-27869051d1ce,February,Net Production,MADHYA PRADESH (CBM),Onshore,24,2025
+46d43724-2325-5b52-9ec0-fc5fa4f7f626,April,Gross Production,GUJARAT,Onshore,84,2024
+ac44bb77-4aed-599e-a1c7-0955a61f64ff,May,Gross Production,ASSAM,Onshore,273,2023
+b1c15cd1-73e9-5e4d-a4a8-8721db4dbdc1,August,Gross Production,ANDHRA PRADESH,Onshore,64,2025
+abbdffd7-ec4d-5a23-8775-dc5a6027a0bc,April,Net Production,TRIPURA,Onshore,142,2023
+241c4e06-8b69-5892-9935-a9c4625d52db,March,Net Production,ARUNACHAL PRADESH,Onshore,1,2024
+3add3e15-9535-5441-a825-29c5d02d6c79,November,Gross Production,RAJASTHAN,Onshore,180,2023
+699bdb3e-793d-5c8d-ae2f-3d902847bf15,December,Net Production,TAMIL NADU,Onshore,84,2024
+e99bb3ba-00f3-570e-b8ab-57b1c6d8aed5,May,Net Production,WEST BENGAL (CBM),Onshore,34,2024
+f42acd6a-76a9-5d98-9175-8144721a1a3e,May,Net Production,TAMIL NADU,Onshore,92,2023
+2e2b2708-dd55-52f0-81d0-5c42e515e74b,April,Gross Production,WEST BENGAL (CBM),Onshore,34,2024
+9dc98feb-680e-5824-9e2e-8e83504ddbff,November,Net Production,MUMBAI OFF SHORE,Offshore,1190,2024
+0f19af82-f90d-5add-92c0-c6750295f4d4,January,Gross Production,RAJASTHAN,Onshore,172,2024
+6529a6e9-f801-54e1-b99a-115c8b0aa61e,March,Gross Production,ASSAM,Onshore,301,2025
+6d388791-845a-59d3-88a4-6a6f4d16eacd,January,Net Production,WESTERN OFF SHORE,Offshore,4,2024
+2ba6db2d-3010-54a4-b9bb-c3f7df39941d,October,Gross Production,WESTERN OFF SHORE,Offshore,7,2024
+31c5b683-95ff-53b7-a344-7bdb8cefa8ff,July,Net Production,ANDHRA PRADESH,Onshore,61,2024
+52daa0f2-e7e4-5742-bef6-229942403ef4,December,Gross Production,TRIPURA,Onshore,105,2024
+834ef7d6-6efb-55ab-835f-f050d0034cc7,September,Gross Production,ANDHRA PRADESH,Onshore,60,2024
+00f438d3-02f7-5e70-9ceb-4191bd8f5a01,June,Gross Production,EASTERN OFF SHORE,Offshore,900,2025
+be98a2a8-8501-57f0-8059-4baa37869e33,December,Gross Production,ARUNACHAL PRADESH,Onshore,2,2023
+94737ca0-ce05-5927-9af1-5d5d3f9fabbd,August,Net Production,WESTERN OFF SHORE,Offshore,0,2024
+7277eb87-ea58-5234-8ece-aeac4ed36f8d,September,Gross Production,EASTERN OFF SHORE,Offshore,918,2023
+7d89ff23-d707-5076-9dd8-c840c0eb4baf,March,Net Production,ANDHRA PRADESH,Onshore,61,2025
+0eec6d5b-1f9e-5926-bce8-13e999786503,August,Gross Production,RAJASTHAN,Onshore,129,2025
+1bd975b0-8cc7-50fb-952e-6e9a19cb340e,January,Gross Production,TRIPURA,Onshore,103,2025
+a1421756-d1ae-5db8-b585-916eb8940e97,April,Gross Production,GUJARAT OFF SHORE,Offshore,14,2024
+4afb2a21-97d4-5141-a51c-06f889f4e9b0,August,Net Production,RAJASTHAN,Onshore,149,2024
+de8661c7-86b2-5593-8098-466dc556712a,December,Net Production,MUMBAI OFF SHORE,Offshore,1219,2023
+e3f239ce-2db0-5910-9366-20aedef8f118,September,Gross Production,RAJASTHAN,Onshore,183,2023
+2d600846-bd4b-5189-b417-db64b21e974d,April,Net Production,GUJARAT OFF SHORE,Offshore,13,2025
+eaf757b0-08f4-57c2-95f2-8063a1f0f831,July,Gross Production,GUJARAT,Onshore,88,2024
+52ee8945-3ec9-5a73-a269-2dd0da85d4ef,January,Gross Production,ANDHRA PRADESH,Onshore,68,2024
+f28e959a-1db0-5a05-94ae-69e119475f0e,February,Net Production,WESTERN OFF SHORE,Offshore,4,2025
+cb956473-6b1a-568a-8ff3-60644568cab1,October,Net Production,TAMIL NADU,Onshore,85,2024
+3f01d75f-be35-5585-8182-59f429a1b819,November,Net Production,WEST BENGAL (CBM),Onshore,33,2023
+85761117-703c-539e-b021-2447352e28e3,April,Gross Production,JHARKHAND (CBM),Onshore,6,2025
+c1b659a4-b992-5413-a3e3-fd32d342dd74,October,Gross Production,ANDHRA PRADESH,Onshore,63,2023
+cce60d13-d0cf-5306-b5ae-0e564da86003,August,Gross Production,EASTERN OFF SHORE,Offshore,953,2023
+933c933d-65f3-5209-8ce0-d1ece237b460,June,Net Production,WESTERN OFF SHORE,Offshore,2,2025
+9200240b-d761-59be-bf3a-ef47c80942bf,July,Net Production,ARUNACHAL PRADESH,Onshore,3,2024
+eebc5cdb-b0ce-5bd0-aeab-7080b658454e,October,Net Production,WESTERN OFF SHORE,Offshore,6,2023
+441abdc9-0fee-5943-9184-0337c9bb3df4,February,Gross Production,RAJASTHAN,Onshore,158,2024
+1fc7e8b2-539d-5806-83f6-e5f392b968c9,October,Gross Production,ARUNACHAL PRADESH,Onshore,3,2024
+8c154c5f-ab1f-58fd-b067-fc282bc986c5,August,Gross Production,WESTERN OFF SHORE,Offshore,1,2025
+e71ae180-5075-56e0-83f8-e358cd4ff824,November,Gross Production,EASTERN OFF SHORE,Offshore,961,2023
+e90652a1-f491-5cc7-856c-55f5fe064efe,August,Net Production,ASSAM,Onshore,293,2023
+a910b44f-a898-5f02-9aad-2f42f15f8dcf,May,Net Production,ASSAM,Onshore,299,2024
+8844954e-a00d-5e88-a4ad-9a5a289327a6,June,Net Production,WEST BENGAL (CBM),Onshore,33,2025
+d31b2bd0-cdad-5d31-b558-ea5050b18835,January,Net Production,EASTERN OFF SHORE,Offshore,953,2025
+8602c9a3-e532-547d-9f40-42ea779ced94,April,Net Production,EASTERN OFF SHORE,Offshore,924,2024
+6ba535e0-2ab4-5cf7-9373-b7515492a5dd,May,Gross Production,JHARKHAND (CBM),Onshore,1,2024
+09c25380-fe0d-5ec4-9765-1378db258104,February,Net Production,RAJASTHAN,Onshore,156,2024
+7ae3113c-12f7-53c0-a5d9-0fd408352234,November,Gross Production,TRIPURA,Onshore,94,2024
+59bce6b4-4f91-5f6f-be13-8c686c6de149,January,Gross Production,MADHYA PRADESH (CBM),Onshore,26,2024
+c3a460c3-4568-58a2-9323-53a1ea8f52d0,November,Net Production,JHARKHAND (CBM),Onshore,0,2023
+64253568-fa89-54ab-9bfb-08cefb934ac2,October,Gross Production,GUJARAT OFF SHORE,Offshore,13,2024
+1a78a81f-f003-5ae2-958c-d6e46970b9b4,October,Gross Production,WEST BENGAL (CBM),Onshore,35,2024
+f97122c9-3545-55aa-8598-f54c9a0ea2fb,June,Gross Production,TRIPURA,Onshore,110,2023
+621527ab-3334-5030-9ca6-304515e3a650,March,Net Production,ASSAM,Onshore,284,2024
+9e001fc3-7a2b-5b6c-b172-13fda6329a2b,August,Net Production,TAMIL NADU,Onshore,75,2025
+f28a378f-a383-5ef3-a161-bb97767904d4,November,Gross Production,TAMIL NADU,Onshore,83,2024
+8af65922-006d-5513-8034-23c984d190a0,March,Gross Production,ARUNACHAL PRADESH,Onshore,4,2025
+737903e5-66a7-5a05-8637-8c78a467eaa0,April,Net Production,MUMBAI OFF SHORE,Offshore,1145,2024
+1af4436d-400f-5d29-95f3-eb8121051d87,June,Net Production,WEST BENGAL (CBM),Onshore,32,2023
+695211d0-f3b9-52a2-9e6f-9ca625ff36a5,March,Net Production,GUJARAT,Onshore,84,2024
+d1925694-ba94-5bd6-98ff-31d59d53e2f8,February,Net Production,ANDHRA PRADESH,Onshore,53,2025
+33af6f46-d1a9-5376-ab58-f4d3dbab08a8,April,Net Production,TAMIL NADU,Onshore,88,2023
+eba5dce0-cd7f-5ddc-911b-405b887ab5a0,May,Gross Production,GUJARAT OFF SHORE,Offshore,15,2025
+0ba3f2fb-31bd-59e1-8e7b-4ceaa56beaf1,April,Gross Production,ASSAM,Onshore,296,2025
+bc8adf3d-881e-5e90-8150-2f324512c9f7,April,Net Production,MADHYA PRADESH (CBM),Onshore,27,2025
+5582a9df-0130-545e-b2e3-1208aafe070e,January,Gross Production,MADHYA PRADESH  (CBM),Onshore,19,2024
+62827d94-e01e-5432-b838-7e422ebd9240,March,Gross Production,WESTERN OFF SHORE,Offshore,4,2025
+f0319f20-7f09-550c-91c8-856e68948b65,August,Gross Production,GUJARAT OFF SHORE,Offshore,20,2023
+69d5974b-b9bd-5c74-b5af-996129be4ce8,November,Gross Production,GUJARAT,Onshore,77,2023
+fbdafa91-4027-52b3-bddf-5e35470d685a,August,Net Production,GUJARAT,Onshore,86,2025
+d093e306-7b19-5bb9-9095-89f143844e5c,April,Gross Production,ARUNACHAL PRADESH,Onshore,4,2023
+a0bdd45e-ca2d-5cf1-8bbe-3ce6b919ac29,October,Gross Production,RAJASTHAN,Onshore,184,2023
+79929afa-3082-5aa8-90c6-64175e0e1182,July,Gross Production,MADHYA PRADESH (CBM),Onshore,27,2025
+42add546-5815-553c-8c50-17903c5a00da,April,Net Production,ARUNACHAL PRADESH,Onshore,1,2024
+7b9ed3b2-9f3c-5592-822d-5d1a1f277d69,September,Gross Production,MADHYA PRADESH  (CBM),Onshore,19,2023
+6f8daeda-3420-5912-bcc9-35f781b7cbb9,September,Gross Production,MADHYA PRADESH  (CBM),Onshore,24,2024
+026e3147-038b-5f78-9d9a-e1a78ce2a39b,April,Gross Production,ANDHRA PRADESH,Onshore,62,2024
+966fcbe5-6ad9-5ea5-8365-d6063330f1e4,September,Gross Production,WESTERN OFF SHORE,Offshore,5,2024
+5ee923b4-a4ab-5004-8772-3d15eec4e65e,November,Net Production,WEST BENGAL (CBM),Onshore,33,2024
+fdb0c129-ee86-50b6-add1-60c4f1ba2b8a,May,Net Production,MADHYA PRADESH  (CBM),Onshore,23,2024
+807f69bf-f591-5e1f-899d-d8b790c2ac34,November,Gross Production,MADHYA PRADESH  (CBM),Onshore,18,2023
+c5a13404-fa52-5a65-a65a-d17f881947b1,November,Gross Production,JHARKHAND (CBM),Onshore,3,2024
+78ae491d-2deb-5323-9dde-69650a2a857c,April,Net Production,MADHYA PRADESH  (CBM),Onshore,20,2024
+31648600-dc2c-53c8-801a-f0cbd54d84d0,June,Net Production,ASSAM,Onshore,288,2024
+7f30c18a-4c10-510d-a627-249e1f2f0709,October,Net Production,ASSAM,Onshore,305,2024
+d7097d82-f45c-5c83-bb3a-bca4a41ce091,February,Net Production,GUJARAT,Onshore,74,2024
+a47ea053-7cf0-59cc-81ed-ceb5ca39e24c,August,Net Production,GUJARAT,Onshore,73,2023
+48d9b7b0-f1ab-530a-a1e4-bf0bf9ddcbfc,March,Gross Production,JHARKHAND (CBM),Onshore,0,2024
+ca5483b2-49e6-5321-b3e6-ee04dc047bcd,October,Gross Production,WEST BENGAL (CBM),Onshore,35,2023
+3d8b0217-cb24-5b6a-9fbf-785f2005cbb9,January,Net Production,GUJARAT OFF SHORE,Offshore,16,2024
+13c1388e-2fad-5e94-b8d9-d8a9de0d4122,April,Net Production,WEST BENGAL (CBM),Onshore,33,2025
+1de7cbc2-d25a-51bc-96ef-e30c7109e3ae,July,Gross Production,JHARKHAND (CBM),Onshore,6,2024
+ccba8d95-94a0-5781-ab1d-81fe98a8db24,December,Gross Production,WESTERN OFF SHORE,Offshore,6,2024
+eb6d122c-84c3-5741-af52-61f7828d29d9,September,Net Production,ARUNACHAL PRADESH,Onshore,1,2023
+aca843db-8638-56f4-bd23-38113d18567e,May,Net Production,ARUNACHAL PRADESH,Onshore,4,2025
+456b3cb2-21b5-5fd7-8408-0cdae953b885,December,Net Production,GUJARAT,Onshore,77,2023
+95fd9843-283e-519a-9c1c-e04b20a032f0,May,Net Production,GUJARAT OFF SHORE,Offshore,20,2023
+44b1ea89-61fa-5db7-b1d0-f580320758fb,January,Gross Production,GUJARAT,Onshore,93,2025
+23f4ad08-0ae7-5e5e-b378-f2a242f8ffde,April,Gross Production,WESTERN OFF SHORE,Offshore,5,2025
+6783e843-f35e-5e3d-b1e1-3982f30a7ba3,October,Gross Production,WESTERN OFF SHORE,Offshore,6,2023
+b15937f4-d4dd-5abc-9dd8-f32c89c80e56,December,Net Production,EASTERN OFF SHORE,Offshore,957,2024
+bcd73543-11da-5cb1-b538-22ef7274fb9c,March,Net Production,JHARKHAND (CBM),Onshore,0,2024
+2c7d07e1-677b-5bdc-8975-50d0abbf5d95,August,Net Production,GUJARAT OFF SHORE,Offshore,13,2024
+1a66be9d-0798-50eb-babd-2e8e5bb7dfea,June,Gross Production,RAJASTHAN,Onshore,194,2023
+b17565b9-60c1-5560-9446-495bbae194c2,June,Gross Production,ASSAM,Onshore,265,2023
+f6851099-825f-5e86-8094-7807dc795009,February,Gross Production,TAMIL NADU,Onshore,63,2024
+0f54e96b-1267-5045-b863-4a71539d4124,August,Gross Production,MUMBAI OFF SHORE,Offshore,1205,2024
+db1952d1-ce57-5a6f-915a-11b3c51cad34,October,Net Production,MADHYA PRADESH  (CBM),Onshore,19,2023
+ea4f54e6-9d5f-5d97-8553-5a4b0e86c449,November,Gross Production,WESTERN OFF SHORE,Offshore,4,2023
+63823894-1c48-5797-b91e-67d965ddda96,May,Gross Production,JHARKHAND (CBM),Onshore,7,2025
+ce90dbc5-e0de-5534-bcb0-8d3bc1dc2c48,November,Net Production,ANDHRA PRADESH,Onshore,57,2024
+1224158c-bc36-5a0b-95e4-28ec128bbff9,April,Gross Production,RAJASTHAN,Onshore,149,2024
+6b293d26-1a07-5466-8456-7abe268b06f1,April,Net Production,RAJASTHAN,Onshore,187,2023
+5005385a-f05b-501c-902f-485d88dcd797,May,Net Production,TAMIL NADU,Onshore,87,2024
+076d950a-23d8-5f68-9c67-66c4ae687bd4,June,Net Production,GUJARAT,Onshore,81,2024
+5066e7da-9f5a-5590-a109-f006e5d05497,July,Net Production,GUJARAT,Onshore,86,2024
+341b4af8-5346-5588-808e-a78cc10e4018,April,Gross Production,TAMIL NADU,Onshore,80,2025
+4ddbcf05-d790-5577-9be0-c1d0f6116ffe,October,Gross Production,JHARKHAND (CBM),Onshore,4,2024
+743099d7-62b2-5688-a63b-749f3cdfe4f8,June,Gross Production,JHARKHAND (CBM),Onshore,1,2023
+8ac330f5-807b-510c-965f-7ccc0a5ad4b4,November,Net Production,RAJASTHAN,Onshore,150,2024
+f8c53272-5db7-5c52-9027-9e6512093b1e,April,Gross Production,EASTERN OFF SHORE,Offshore,933,2024
+b05b9c28-c73d-5db6-a23d-7734083017a0,July,Net Production,GUJARAT,Onshore,84,2025
+e3fc9746-8745-5434-a40b-248f6e850036,January,Gross Production,MUMBAI OFF SHORE,Offshore,1226,2025
+0e0d5752-6cc5-5d5d-a954-a0c5db50f39c,March,Gross Production,WESTERN OFF SHORE,Offshore,4,2024
+ce7bda93-2e38-5329-ab6f-4037a6dfc33d,July,Net Production,ASSAM,Onshore,273,2023
+55415031-29ac-5fc4-b216-4d704f985642,August,Gross Production,ASSAM,Onshore,305,2024
+6b3e4b46-fd2e-5e63-b266-0e25afdcf8bf,November,Gross Production,ANDHRA PRADESH,Onshore,60,2023
+12ff52cc-80ea-534b-95e2-44f5a0e7d221,June,Net Production,ANDHRA PRADESH,Onshore,53,2023
+94ba2a12-698e-5236-bd4d-8bbc2e44b55f,May,Gross Production,GUJARAT OFF SHORE,Offshore,14,2024
+d06b38f2-ad0f-54e1-815b-f5389ac4ca3d,December,Gross Production,ASSAM,Onshore,290,2024
+3b9349fc-37f1-5776-a57d-6d5168132817,March,Gross Production,ARUNACHAL PRADESH,Onshore,3,2024
+7811a20a-ab24-53d2-8f21-5336de4678ab,December,Net Production,MADHYA PRADESH (CBM),Onshore,26,2024
+a40a727c-7c3a-566c-906e-d166cd3804db,June,Gross Production,GUJARAT OFF SHORE,Offshore,16,2025
+2d7e9923-2774-5ca7-bf0d-b1fa334def71,March,Gross Production,TAMIL NADU,Onshore,77,2025
+6b2436ff-6074-54bb-8223-45321692d93d,November,Net Production,EASTERN OFF SHORE,Offshore,958,2023
+dbbc3ff2-43dc-5df0-8a53-8caba736fc69,April,Net Production,TRIPURA,Onshore,106,2024
+66b0fc0e-a414-5b6c-b9fb-9ae7c5a641b8,July,Gross Production,WEST BENGAL (CBM),Onshore,34,2023
+d76fe7e1-50f0-55f9-a78f-eb12ffde87cb,June,Gross Production,MADHYA PRADESH (CBM),Onshore,26,2025
+ba0d4954-1b56-55d1-9c24-3502bc3e8e96,January,Gross Production,ARUNACHAL PRADESH,Onshore,3,2024
+ad6b882a-6f7d-565c-b3fd-99fb50c6726d,April,Net Production,JHARKHAND (CBM),Onshore,6,2025
+711d2d48-25f9-5c45-90f7-fd0e410e4e37,February,Net Production,ASSAM,Onshore,244,2025
+4320527c-b385-5bfe-9f3d-053ffc8cf2af,May,Net Production,ARUNACHAL PRADESH,Onshore,1,2023
+372a69b3-1478-50ac-9b5a-445c50d4552b,April,Gross Production,ARUNACHAL PRADESH,Onshore,3,2024
+8247fa36-0c5c-5a4f-8fe6-09afb06f4a2c,July,Gross Production,MADHYA PRADESH  (CBM),Onshore,25,2024
+dd48f47a-8240-5b82-b68a-45362e58bbea,April,Gross Production,MADHYA PRADESH (CBM),Onshore,27,2025
+c767c063-99c4-5b0b-a0e4-4b364115256b,August,Net Production,TRIPURA,Onshore,102,2025
+84e6c305-7938-52d3-8853-bbd32de96aea,May,Gross Production,ASSAM,Onshore,306,2025

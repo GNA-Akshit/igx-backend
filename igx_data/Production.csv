@@ -1,0 +1,505 @@
+id,aws_id,state,month,year,value,production_type,production_location_type
+1,,Arunachal Pradesh,April,2023,4.0,Gross Production,Onshore
+2,,Assam,April,2023,265.0,Gross Production,Onshore
+3,,Rajasthan,April,2023,192.0,Gross Production,Onshore
+4,,Gujarat,April,2023,75.0,Gross Production,Onshore
+5,,Tamil Nadu,April,2023,90.0,Gross Production,Onshore
+6,,Andhra Pradesh,April,2023,55.0,Gross Production,Onshore
+7,,Tripura,April,2023,142.0,Gross Production,Onshore
+8,,Jharkhand (CBM),April,2023,1.0,Gross Production,Onshore
+9,,Madhya Pradesh (CBM),April,2023,20.0,Gross Production,Onshore
+10,,West Bengal (CBM),April,2023,32.0,Gross Production,Onshore
+11,,Mumbai Off shore,April,2023,1209.0,Gross Production,Offshore
+12,,Gujarat Off shore,April,2023,18.0,Gross Production,Offshore
+13,,Eastern Off shore,April,2023,627.0,Gross Production,Offshore
+14,,Western Off shore,April,2023,14.0,Gross Production,Offshore
+15,,Arunachal Pradesh,April,2023,1.0,Net Production,Onshore
+16,,Assam,April,2023,233.0,Net Production,Onshore
+17,,Rajasthan,April,2023,187.0,Net Production,Onshore
+18,,Gujarat,April,2023,72.0,Net Production,Onshore
+19,,Tamil Nadu,April,2023,88.0,Net Production,Onshore
+20,,Andhra Pradesh,April,2023,52.0,Net Production,Onshore
+21,,Tripura,April,2023,142.0,Net Production,Onshore
+22,,Jharkhand (CBM),April,2023,1.0,Net Production,Onshore
+23,,Madhya Pradesh (CBM),April,2023,20.0,Net Production,Onshore
+24,,West Bengal (CBM),April,2023,32.0,Net Production,Onshore
+25,,Mumbai Off shore,April,2023,1190.0,Net Production,Offshore
+26,,Gujarat Off shore,April,2023,18.0,Net Production,Offshore
+27,,Eastern Off shore,April,2023,622.0,Net Production,Offshore
+28,,Western Off shore,April,2023,13.0,Net Production,Offshore
+29,,Arunachal Pradesh,May,2023,4.0,Gross Production,Onshore
+30,,Assam,May,2023,273.0,Gross Production,Onshore
+31,,Rajasthan,May,2023,198.0,Gross Production,Onshore
+32,,Gujarat,May,2023,77.0,Gross Production,Onshore
+33,,Tamil Nadu,May,2023,95.0,Gross Production,Onshore
+34,,Andhra Pradesh,May,2023,57.0,Gross Production,Onshore
+35,,Tripura,May,2023,142.0,Gross Production,Onshore
+36,,Jharkhand (CBM),May,2023,1.0,Gross Production,Onshore
+37,,Madhya Pradesh (CBM),May,2023,21.0,Gross Production,Onshore
+38,,West Bengal (CBM),May,2023,33.0,Gross Production,Onshore
+39,,Mumbai Off shore,May,2023,1278.0,Gross Production,Offshore
+40,,Gujarat Off shore,May,2023,20.0,Gross Production,Offshore
+41,,Eastern Off shore,May,2023,695.0,Gross Production,Offshore
+42,,Western Off shore,May,2023,15.0,Gross Production,Offshore
+43,,Arunachal Pradesh,May,2023,1.0,Net Production,Onshore
+44,,Assam,May,2023,242.0,Net Production,Onshore
+45,,Rajasthan,May,2023,193.0,Net Production,Onshore
+46,,Gujarat,May,2023,74.0,Net Production,Onshore
+47,,Tamil Nadu,May,2023,92.0,Net Production,Onshore
+48,,Andhra Pradesh,May,2023,55.0,Net Production,Onshore
+49,,Tripura,May,2023,142.0,Net Production,Onshore
+50,,Jharkhand (CBM),May,2023,1.0,Net Production,Onshore
+51,,Madhya Pradesh (CBM),May,2023,21.0,Net Production,Onshore
+52,,West Bengal (CBM),May,2023,32.0,Net Production,Onshore
+53,,Mumbai Off shore,May,2023,1262.0,Net Production,Offshore
+54,,Gujarat Off shore,May,2023,20.0,Net Production,Offshore
+55,,Eastern Off shore,May,2023,690.0,Net Production,Offshore
+56,,Western Off shore,May,2023,14.0,Net Production,Offshore
+57,,Arunachal Pradesh,June,2023,4.0,Gross Production,Onshore
+58,,Assam,June,2023,265.0,Gross Production,Onshore
+59,,Rajasthan,June,2023,194.0,Gross Production,Onshore
+60,,Gujarat,June,2023,73.0,Gross Production,Onshore
+61,,Tamil Nadu,June,2023,92.0,Gross Production,Onshore
+62,,Andhra Pradesh,June,2023,55.0,Gross Production,Onshore
+63,,Tripura,June,2023,110.0,Gross Production,Onshore
+64,,Jharkhand (CBM),June,2023,0.0,Gross Production,Onshore
+65,,Madhya Pradesh (CBM),June,2023,20.0,Gross Production,Onshore
+66,,West Bengal (CBM),June,2023,33.0,Gross Production,Onshore
+67,,Mumbai Off shore,June,2023,1224.0,Gross Production,Offshore
+68,,Gujarat Off shore,June,2023,20.0,Gross Production,Offshore
+69,,Eastern Off shore,June,2023,811.0,Gross Production,Offshore
+70,,Western Off shore,June,2023,9.0,Gross Production,Offshore
+71,,Arunachal Pradesh,June,2023,1.0,Net Production,Onshore
+72,,Assam,June,2023,240.0,Net Production,Onshore
+73,,Rajasthan,June,2023,189.0,Net Production,Onshore
+74,,Gujarat,June,2023,70.0,Net Production,Onshore
+75,,Tamil Nadu,June,2023,89.0,Net Production,Onshore
+76,,Andhra Pradesh,June,2023,53.0,Net Production,Onshore
+77,,Tripura,June,2023,110.0,Net Production,Onshore
+78,,Jharkhand (CBM),June,2023,0.0,Net Production,Onshore
+79,,Madhya Pradesh (CBM),June,2023,20.0,Net Production,Onshore
+80,,West Bengal (CBM),June,2023,32.0,Net Production,Onshore
+81,,Mumbai Off shore,June,2023,1208.0,Net Production,Offshore
+82,,Gujarat Off shore,June,2023,20.0,Net Production,Offshore
+83,,Eastern Off shore,June,2023,804.0,Net Production,Offshore
+84,,Western Off shore,June,2023,8.0,Net Production,Offshore
+85,,Arunachal Pradesh,July,2023,4.0,Gross Production,Onshore
+86,,Assam,July,2023,294.0,Gross Production,Onshore
+87,,Rajasthan,July,2023,207.0,Gross Production,Onshore
+88,,Gujarat,July,2023,74.0,Gross Production,Onshore
+89,,Tamil Nadu,July,2023,95.0,Gross Production,Onshore
+90,,Andhra Pradesh,July,2023,58.0,Gross Production,Onshore
+91,,Tripura,July,2023,128.0,Gross Production,Onshore
+92,,Jharkhand (CBM),July,2023,1.0,Gross Production,Onshore
+93,,Madhya Pradesh (CBM),July,2023,20.0,Gross Production,Onshore
+94,,West Bengal (CBM),July,2023,34.0,Gross Production,Onshore
+95,,Mumbai Off shore,July,2023,1257.0,Gross Production,Offshore
+96,,Gujarat Off shore,July,2023,20.0,Gross Production,Offshore
+97,,Eastern Off shore,July,2023,931.0,Gross Production,Offshore
+98,,Western Off shore,July,2023,0.0,Gross Production,Offshore
+99,,Arunachal Pradesh,July,2023,1.0,Net Production,Onshore
+100,,Assam,July,2023,273.0,Net Production,Onshore
+101,,Rajasthan,July,2023,202.0,Net Production,Onshore
+102,,Gujarat,July,2023,71.0,Net Production,Onshore
+103,,Tamil Nadu,July,2023,92.0,Net Production,Onshore
+104,,Andhra Pradesh,July,2023,56.0,Net Production,Onshore
+105,,Tripura,July,2023,128.0,Net Production,Onshore
+106,,Jharkhand (CBM),July,2023,1.0,Net Production,Onshore
+107,,Madhya Pradesh (CBM),July,2023,20.0,Net Production,Onshore
+108,,West Bengal (CBM),July,2023,33.0,Net Production,Onshore
+109,,Mumbai Off shore,July,2023,1240.0,Net Production,Offshore
+110,,Gujarat Off shore,July,2023,20.0,Net Production,Offshore
+111,,Eastern Off shore,July,2023,927.0,Net Production,Offshore
+112,,Western Off shore,July,2023,0.0,Net Production,Offshore
+113,,Arunachal Pradesh,August,2023,3.0,Gross Production,Onshore
+114,,Assam,August,2023,312.0,Gross Production,Onshore
+115,,Rajasthan,August,2023,197.0,Gross Production,Onshore
+116,,Gujarat,August,2023,75.0,Gross Production,Onshore
+117,,Tamil Nadu,August,2023,94.0,Gross Production,Onshore
+118,,Andhra Pradesh,August,2023,58.0,Gross Production,Onshore
+119,,Tripura,August,2023,137.0,Gross Production,Onshore
+120,,Jharkhand (CBM),August,2023,1.0,Gross Production,Onshore
+121,,Madhya Pradesh (CBM),August,2023,20.0,Gross Production,Onshore
+122,,West Bengal (CBM),August,2023,35.0,Gross Production,Onshore
+123,,Mumbai Off shore,August,2023,1258.0,Gross Production,Offshore
+124,,Gujarat Off shore,August,2023,20.0,Gross Production,Offshore
+125,,Eastern Off shore,August,2023,953.0,Gross Production,Offshore
+126,,Western Off shore,August,2023,3.0,Gross Production,Offshore
+127,,Arunachal Pradesh,August,2023,1.0,Net Production,Onshore
+128,,Assam,August,2023,293.0,Net Production,Onshore
+129,,Rajasthan,August,2023,193.0,Net Production,Onshore
+130,,Gujarat,August,2023,73.0,Net Production,Onshore
+131,,Tamil Nadu,August,2023,91.0,Net Production,Onshore
+132,,Andhra Pradesh,August,2023,55.0,Net Production,Onshore
+133,,Tripura,August,2023,137.0,Net Production,Onshore
+134,,Jharkhand (CBM),August,2023,1.0,Net Production,Onshore
+135,,Madhya Pradesh (CBM),August,2023,20.0,Net Production,Onshore
+136,,West Bengal (CBM),August,2023,34.0,Net Production,Onshore
+137,,Mumbai Off shore,August,2023,1243.0,Net Production,Offshore
+138,,Gujarat Off shore,August,2023,20.0,Net Production,Offshore
+139,,Eastern Off shore,August,2023,950.0,Net Production,Offshore
+140,,Western Off shore,August,2023,2.0,Net Production,Offshore
+141,,Arunachal Pradesh,September,2023,3.0,Gross Production,Onshore
+142,,Assam,September,2023,300.0,Gross Production,Onshore
+143,,Rajasthan,September,2023,183.0,Gross Production,Onshore
+144,,Gujarat,September,2023,75.0,Gross Production,Onshore
+145,,Tamil Nadu,September,2023,91.0,Gross Production,Onshore
+146,,Andhra Pradesh,September,2023,59.0,Gross Production,Onshore
+147,,Tripura,September,2023,131.0,Gross Production,Onshore
+148,,Jharkhand (CBM),September,2023,0.0,Gross Production,Onshore
+149,,Madhya Pradesh (CBM),September,2023,19.0,Gross Production,Onshore
+150,,West Bengal (CBM),September,2023,34.0,Gross Production,Onshore
+151,,Mumbai Off shore,September,2023,1189.0,Gross Production,Offshore
+152,,Gujarat Off shore,September,2023,18.0,Gross Production,Offshore
+153,,Eastern Off shore,September,2023,918.0,Gross Production,Offshore
+154,,Western Off shore,September,2023,4.0,Gross Production,Offshore
+155,,Arunachal Pradesh,September,2023,1.0,Net Production,Onshore
+156,,Assam,September,2023,281.0,Net Production,Onshore
+157,,Rajasthan,September,2023,179.0,Net Production,Onshore
+158,,Gujarat,September,2023,74.0,Net Production,Onshore
+159,,Tamil Nadu,September,2023,88.0,Net Production,Onshore
+160,,Andhra Pradesh,September,2023,57.0,Net Production,Onshore
+161,,Tripura,September,2023,131.0,Net Production,Onshore
+162,,Jharkhand (CBM),September,2023,0.0,Net Production,Onshore
+163,,Madhya Pradesh (CBM),September,2023,19.0,Net Production,Onshore
+164,,West Bengal (CBM),September,2023,33.0,Net Production,Onshore
+165,,Mumbai Off shore,September,2023,1175.0,Net Production,Offshore
+166,,Gujarat Off shore,September,2023,18.0,Net Production,Offshore
+167,,Eastern Off shore,September,2023,916.0,Net Production,Offshore
+168,,Western Off shore,September,2023,4.0,Net Production,Offshore
+169,,Arunachal Pradesh,October,2023,3.0,Gross Production,Onshore
+170,,Assam,October,2023,315.0,Gross Production,Onshore
+171,,Rajasthan,October,2023,184.0,Gross Production,Onshore
+172,,Gujarat,October,2023,79.0,Gross Production,Onshore
+173,,Tamil Nadu,October,2023,93.0,Gross Production,Onshore
+174,,Andhra Pradesh,October,2023,63.0,Gross Production,Onshore
+175,,Tripura,October,2023,133.0,Gross Production,Onshore
+176,,Jharkhand (CBM),October,2023,0.0,Gross Production,Onshore
+177,,Madhya Pradesh (CBM),October,2023,19.0,Gross Production,Onshore
+178,,West Bengal (CBM),October,2023,35.0,Gross Production,Onshore
+179,,Mumbai Off shore,October,2023,1233.0,Gross Production,Offshore
+180,,Gujarat Off shore,October,2023,17.0,Gross Production,Offshore
+181,,Eastern Off shore,October,2023,979.0,Gross Production,Offshore
+182,,Western Off shore,October,2023,6.0,Gross Production,Offshore
+183,,Arunachal Pradesh,October,2023,1.0,Net Production,Onshore
+184,,Assam,October,2023,297.0,Net Production,Onshore
+185,,Rajasthan,October,2023,181.0,Net Production,Onshore
+186,,Gujarat,October,2023,77.0,Net Production,Onshore
+187,,Tamil Nadu,October,2023,90.0,Net Production,Onshore
+188,,Andhra Pradesh,October,2023,60.0,Net Production,Onshore
+189,,Tripura,October,2023,133.0,Net Production,Onshore
+190,,Jharkhand (CBM),October,2023,0.0,Net Production,Onshore
+191,,Madhya Pradesh (CBM),October,2023,19.0,Net Production,Onshore
+192,,West Bengal (CBM),October,2023,34.0,Net Production,Onshore
+193,,Mumbai Off shore,October,2023,1218.0,Net Production,Offshore
+194,,Gujarat Off shore,October,2023,17.0,Net Production,Offshore
+195,,Eastern Off shore,October,2023,977.0,Net Production,Offshore
+196,,Western Off shore,October,2023,6.0,Net Production,Offshore
+197,,Arunachal Pradesh,November,2023,2.0,Gross Production,Onshore
+198,,Assam,November,2023,296.0,Gross Production,Onshore
+199,,Rajasthan,November,2023,180.0,Gross Production,Onshore
+200,,Gujarat,November,2023,77.0,Gross Production,Onshore
+201,,Tamil Nadu,November,2023,73.0,Gross Production,Onshore
+202,,Andhra Pradesh,November,2023,60.0,Gross Production,Onshore
+203,,Tripura,November,2023,126.0,Gross Production,Onshore
+204,,Jharkhand (CBM),November,2023,0.0,Gross Production,Onshore
+205,,Madhya Pradesh (CBM),November,2023,18.0,Gross Production,Onshore
+206,,West Bengal (CBM),November,2023,34.0,Gross Production,Onshore
+207,,Mumbai Off shore,November,2023,1193.0,Gross Production,Offshore
+208,,Gujarat Off shore,November,2023,16.0,Gross Production,Offshore
+209,,Eastern Off shore,November,2023,961.0,Gross Production,Offshore
+210,,Western Off shore,November,2023,4.0,Gross Production,Offshore
+211,,Arunachal Pradesh,November,2023,1.0,Net Production,Onshore
+212,,Assam,November,2023,278.0,Net Production,Onshore
+213,,Rajasthan,November,2023,177.0,Net Production,Onshore
+214,,Gujarat,November,2023,75.0,Net Production,Onshore
+215,,Tamil Nadu,November,2023,70.0,Net Production,Onshore
+216,,Andhra Pradesh,November,2023,57.0,Net Production,Onshore
+217,,Tripura,November,2023,126.0,Net Production,Onshore
+218,,Jharkhand (CBM),November,2023,0.0,Net Production,Onshore
+219,,Madhya Pradesh (CBM),November,2023,18.0,Net Production,Onshore
+220,,West Bengal (CBM),November,2023,33.0,Net Production,Onshore
+221,,Mumbai Off shore,November,2023,1179.0,Net Production,Offshore
+222,,Gujarat Off shore,November,2023,16.0,Net Production,Offshore
+223,,Eastern Off shore,November,2023,958.0,Net Production,Offshore
+224,,Western Off shore,November,2023,4.0,Net Production,Offshore
+225,,Arunachal Pradesh,December,2023,2.0,Gross Production,Onshore
+226,,Assam,December,2023,295.0,Gross Production,Onshore
+227,,Rajasthan,December,2023,177.0,Gross Production,Onshore
+228,,Gujarat,December,2023,80.0,Gross Production,Onshore
+229,,Tamil Nadu,December,2023,76.0,Gross Production,Onshore
+230,,Andhra Pradesh,December,2023,65.0,Gross Production,Onshore
+231,,Tripura,December,2023,126.0,Gross Production,Onshore
+232,,Jharkhand (CBM),December,2023,0.0,Gross Production,Onshore
+233,,Madhya Pradesh (CBM),December,2023,19.0,Gross Production,Onshore
+234,,West Bengal (CBM),December,2023,35.0,Gross Production,Onshore
+235,,Mumbai Off shore,December,2023,1232.0,Gross Production,Offshore
+236,,Gujarat Off shore,December,2023,16.0,Gross Production,Offshore
+237,,Eastern Off shore,December,2023,1005.0,Gross Production,Offshore
+238,,Western Off shore,December,2023,4.0,Gross Production,Offshore
+239,,Arunachal Pradesh,December,2023,1.0,Net Production,Onshore
+240,,Assam,December,2023,271.0,Net Production,Onshore
+241,,Rajasthan,December,2023,173.0,Net Production,Onshore
+242,,Gujarat,December,2023,77.0,Net Production,Onshore
+243,,Tamil Nadu,December,2023,73.0,Net Production,Onshore
+244,,Andhra Pradesh,December,2023,61.0,Net Production,Onshore
+245,,Tripura,December,2023,126.0,Net Production,Onshore
+246,,Jharkhand (CBM),December,2023,0.0,Net Production,Onshore
+247,,Madhya Pradesh (CBM),December,2023,19.0,Net Production,Onshore
+248,,West Bengal (CBM),December,2023,34.0,Net Production,Onshore
+249,,Mumbai Off shore,December,2023,1219.0,Net Production,Offshore
+250,,Gujarat Off shore,December,2023,16.0,Net Production,Offshore
+251,,Eastern Off shore,December,2023,1004.0,Net Production,Offshore
+252,,Western Off shore,December,2023,4.0,Net Production,Offshore
+253,,Arunachal Pradesh,January,2024,3.0,Gross Production,Onshore
+254,,Assam,January,2024,282.0,Gross Production,Onshore
+255,,Rajasthan,January,2024,172.0,Gross Production,Onshore
+256,,Gujarat,January,2024,78.0,Gross Production,Onshore
+257,,Tamil Nadu,January,2024,75.0,Gross Production,Onshore
+258,,Andhra Pradesh,January,2024,68.0,Gross Production,Onshore
+259,,Tripura,January,2024,122.0,Gross Production,Onshore
+260,,Jharkhand (CBM),January,2024,0.0,Gross Production,Onshore
+261,,Madhya Pradesh (CBM),January,2024,19.0,Gross Production,Onshore
+262,,West Bengal (CBM),January,2024,35.0,Gross Production,Onshore
+263,,Mumbai Off shore,January,2024,1269.0,Gross Production,Offshore
+264,,Gujarat Off shore,January,2024,16.0,Gross Production,Offshore
+265,,Eastern Off shore,January,2024,994.0,Gross Production,Offshore
+266,,Western Off shore,January,2024,4.0,Gross Production,Offshore
+267,,Arunachal Pradesh,January,2024,1.0,Net Production,Onshore
+268,,Assam,January,2024,256.0,Net Production,Onshore
+269,,Rajasthan,January,2024,169.0,Net Production,Onshore
+270,,Gujarat,January,2024,76.0,Net Production,Onshore
+271,,Tamil Nadu,January,2024,72.0,Net Production,Onshore
+272,,Andhra Pradesh,January,2024,64.0,Net Production,Onshore
+273,,Tripura,January,2024,122.0,Net Production,Onshore
+274,,Jharkhand (CBM),January,2024,0.0,Net Production,Onshore
+275,,Madhya Pradesh (CBM),January,2024,19.0,Net Production,Onshore
+276,,West Bengal (CBM),January,2024,34.0,Net Production,Onshore
+277,,Mumbai Off shore,January,2024,1257.0,Net Production,Offshore
+278,,Gujarat Off shore,January,2024,16.0,Net Production,Offshore
+279,,Eastern Off shore,January,2024,982.0,Net Production,Offshore
+280,,Western Off shore,January,2024,4.0,Net Production,Offshore
+281,,Arunachal Pradesh,February,2024,3.0,Gross Production,Onshore
+282,,Assam,February,2024,279.0,Gross Production,Onshore
+283,,Rajasthan,February,2024,158.0,Gross Production,Onshore
+284,,Gujarat,February,2024,76.0,Gross Production,Onshore
+285,,Tamil Nadu,February,2024,63.0,Gross Production,Onshore
+286,,Andhra Pradesh,February,2024,60.0,Gross Production,Onshore
+287,,Tripura,February,2024,111.0,Gross Production,Onshore
+288,,Jharkhand (CBM),February,2024,0.0,Gross Production,Onshore
+289,,Madhya Pradesh (CBM),February,2024,19.0,Gross Production,Onshore
+290,,West Bengal (CBM),February,2024,34.0,Gross Production,Onshore
+291,,Mumbai Off shore,February,2024,1173.0,Gross Production,Offshore
+292,,Gujarat Off shore,February,2024,16.0,Gross Production,Offshore
+293,,Eastern Off shore,February,2024,951.0,Gross Production,Offshore
+294,,Western Off shore,February,2024,4.0,Gross Production,Offshore
+295,,Arunachal Pradesh,February,2024,1.0,Net Production,Onshore
+296,,Assam,February,2024,255.0,Net Production,Onshore
+297,,Rajasthan,February,2024,156.0,Net Production,Onshore
+298,,Gujarat,February,2024,74.0,Net Production,Onshore
+299,,Tamil Nadu,February,2024,61.0,Net Production,Onshore
+300,,Andhra Pradesh,February,2024,57.0,Net Production,Onshore
+301,,Tripura,February,2024,111.0,Net Production,Onshore
+302,,Jharkhand (CBM),February,2024,0.0,Net Production,Onshore
+303,,Madhya Pradesh (CBM),February,2024,19.0,Net Production,Onshore
+304,,West Bengal (CBM),February,2024,33.0,Net Production,Onshore
+305,,Mumbai Off shore,February,2024,1162.0,Net Production,Offshore
+306,,Gujarat Off shore,February,2024,16.0,Net Production,Offshore
+307,,Eastern Off shore,February,2024,941.0,Net Production,Offshore
+308,,Western Off shore,February,2024,3.0,Net Production,Offshore
+309,,Arunachal Pradesh,March,2024,3.0,Gross Production,Onshore
+310,,Assam,March,2024,312.0,Gross Production,Onshore
+311,,Rajasthan,March,2024,157.0,Gross Production,Onshore
+312,,Gujarat,March,2024,86.0,Gross Production,Onshore
+313,,Tamil Nadu,March,2024,78.0,Gross Production,Onshore
+314,,Andhra Pradesh,March,2024,64.0,Gross Production,Onshore
+315,,Tripura,March,2024,116.0,Gross Production,Onshore
+316,,Jharkhand (CBM),March,2024,0.0,Gross Production,Onshore
+317,,Madhya Pradesh (CBM),March,2024,21.0,Gross Production,Onshore
+318,,West Bengal (CBM),March,2024,36.0,Gross Production,Onshore
+319,,Mumbai Off shore,March,2024,1245.0,Gross Production,Offshore
+320,,Gujarat Off shore,March,2024,16.0,Gross Production,Offshore
+321,,Eastern Off shore,March,2024,999.0,Gross Production,Offshore
+322,,Western Off shore,March,2024,4.0,Gross Production,Offshore
+323,,Arunachal Pradesh,March,2024,1.0,Net Production,Onshore
+324,,Assam,March,2024,284.0,Net Production,Onshore
+325,,Rajasthan,March,2024,154.0,Net Production,Onshore
+326,,Gujarat,March,2024,84.0,Net Production,Onshore
+327,,Tamil Nadu,March,2024,76.0,Net Production,Onshore
+328,,Andhra Pradesh,March,2024,61.0,Net Production,Onshore
+329,,Tripura,March,2024,116.0,Net Production,Onshore
+330,,Jharkhand (CBM),March,2024,0.0,Net Production,Onshore
+331,,Madhya Pradesh (CBM),March,2024,20.0,Net Production,Onshore
+332,,West Bengal (CBM),March,2024,35.0,Net Production,Onshore
+333,,Mumbai Off shore,March,2024,1232.0,Net Production,Offshore
+334,,Gujarat Off shore,March,2024,16.0,Net Production,Offshore
+335,,Eastern Off shore,March,2024,989.0,Net Production,Offshore
+336,,Western Off shore,March,2024,4.0,Net Production,Offshore
+337,,Arunachal Pradesh,April,2024,3.0,Gross Production,Onshore
+338,,Assam,April,2024,303.0,Gross Production,Onshore
+339,,Rajasthan,April,2024,149.0,Gross Production,Onshore
+340,,Gujarat,April,2024,84.0,Gross Production,Onshore
+341,,Tamil Nadu,April,2024,88.0,Gross Production,Onshore
+342,,Andhra Pradesh,April,2024,62.0,Gross Production,Onshore
+343,,Tripura,April,2024,106.0,Gross Production,Onshore
+344,,Jharkhand (CBM),April,2024,0.0,Gross Production,Onshore
+345,,Madhya Pradesh (CBM),April,2024,21.0,Gross Production,Onshore
+346,,West Bengal (CBM),April,2024,34.0,Gross Production,Onshore
+347,,Mumbai Off shore,April,2024,1157.0,Gross Production,Offshore
+348,,Gujarat Off shore,April,2024,14.0,Gross Production,Offshore
+349,,Eastern Off shore,April,2024,933.0,Gross Production,Offshore
+350,,Western Off shore,April,2024,4.0,Gross Production,Offshore
+351,,Arunachal Pradesh,April,2024,1.0,Net Production,Onshore
+352,,Assam,April,2024,288.0,Net Production,Onshore
+353,,Rajasthan,April,2024,145.0,Net Production,Onshore
+354,,Gujarat,April,2024,81.0,Net Production,Onshore
+355,,Tamil Nadu,April,2024,86.0,Net Production,Onshore
+356,,Andhra Pradesh,April,2024,59.0,Net Production,Onshore
+357,,Tripura,April,2024,106.0,Net Production,Onshore
+358,,Jharkhand (CBM),April,2024,0.0,Net Production,Onshore
+359,,Madhya Pradesh (CBM),April,2024,20.0,Net Production,Onshore
+360,,West Bengal (CBM),April,2024,33.0,Net Production,Onshore
+361,,Mumbai Off shore,April,2024,1145.0,Net Production,Offshore
+362,,Gujarat Off shore,April,2024,14.0,Net Production,Offshore
+363,,Eastern Off shore,April,2024,924.0,Net Production,Offshore
+364,,Western Off shore,April,2024,4.0,Net Production,Offshore
+365,,Arunachal Pradesh,May,2024,3.0,Gross Production,Onshore
+366,,Assam,May,2024,312.0,Gross Production,Onshore
+367,,Rajasthan,May,2024,154.0,Gross Production,Onshore
+368,,Gujarat,May,2024,87.0,Gross Production,Onshore
+369,,Tamil Nadu,May,2024,88.0,Gross Production,Onshore
+370,,Andhra Pradesh,May,2024,66.0,Gross Production,Onshore
+371,,Tripura,May,2024,109.0,Gross Production,Onshore
+372,,Jharkhand (CBM),May,2024,1.0,Gross Production,Onshore
+373,,Madhya Pradesh (CBM),May,2024,23.0,Gross Production,Onshore
+374,,West Bengal (CBM),May,2024,35.0,Gross Production,Onshore
+375,,Mumbai Off shore,May,2024,1230.0,Gross Production,Offshore
+376,,Gujarat Off shore,May,2024,14.0,Gross Production,Offshore
+377,,Eastern Off shore,May,2024,978.0,Gross Production,Offshore
+378,,Western Off shore,May,2024,5.0,Gross Production,Offshore
+379,,Arunachal Pradesh,May,2024,2.0,Net Production,Onshore
+380,,Assam,May,2024,299.0,Net Production,Onshore
+381,,Rajasthan,May,2024,151.0,Net Production,Onshore
+382,,Gujarat,May,2024,84.0,Net Production,Onshore
+383,,Tamil Nadu,May,2024,87.0,Net Production,Onshore
+384,,Andhra Pradesh,May,2024,63.0,Net Production,Onshore
+385,,Tripura,May,2024,109.0,Net Production,Onshore
+386,,Jharkhand (CBM),May,2024,0.0,Net Production,Onshore
+387,,Madhya Pradesh (CBM),May,2024,23.0,Net Production,Onshore
+388,,West Bengal (CBM),May,2024,34.0,Net Production,Onshore
+389,,Mumbai Off shore,May,2024,1218.0,Net Production,Offshore
+390,,Gujarat Off shore,May,2024,14.0,Net Production,Offshore
+391,,Eastern Off shore,May,2024,969.0,Net Production,Offshore
+392,,Western Off shore,May,2024,5.0,Net Production,Offshore
+393,,Arunachal Pradesh,June,2024,3.0,Gross Production,Onshore
+394,,Assam,June,2024,300.0,Gross Production,Onshore
+395,,Rajasthan,June,2024,148.0,Gross Production,Onshore
+396,,Gujarat,June,2024,84.0,Gross Production,Onshore
+397,,Tamil Nadu,June,2024,86.0,Gross Production,Onshore
+398,,Andhra Pradesh,June,2024,63.0,Gross Production,Onshore
+399,,Tripura,June,2024,102.0,Gross Production,Onshore
+400,,Jharkhand (CBM),June,2024,3.0,Gross Production,Onshore
+401,,Madhya Pradesh (CBM),June,2024,23.0,Gross Production,Onshore
+402,,West Bengal (CBM),June,2024,34.0,Gross Production,Onshore
+403,,Mumbai Off shore,June,2024,1184.0,Gross Production,Offshore
+404,,Gujarat Off shore,June,2024,13.0,Gross Production,Offshore
+405,,Eastern Off shore,June,2024,948.0,Gross Production,Offshore
+406,,Western Off shore,June,2024,2.0,Gross Production,Offshore
+407,,Arunachal Pradesh,June,2024,3.0,Net Production,Onshore
+408,,Assam,June,2024,288.0,Net Production,Onshore
+409,,Rajasthan,June,2024,145.0,Net Production,Onshore
+410,,Gujarat,June,2024,81.0,Net Production,Onshore
+411,,Tamil Nadu,June,2024,85.0,Net Production,Onshore
+412,,Andhra Pradesh,June,2024,60.0,Net Production,Onshore
+413,,Tripura,June,2024,102.0,Net Production,Onshore
+414,,Jharkhand (CBM),June,2024,0.0,Net Production,Onshore
+415,,Madhya Pradesh (CBM),June,2024,23.0,Net Production,Onshore
+416,,West Bengal (CBM),June,2024,33.0,Net Production,Onshore
+417,,Mumbai Off shore,June,2024,1172.0,Net Production,Offshore
+418,,Gujarat Off shore,June,2024,13.0,Net Production,Offshore
+419,,Eastern Off shore,June,2024,938.0,Net Production,Offshore
+420,,Western Off shore,June,2024,2.0,Net Production,Offshore
+421,,Arunachal Pradesh,July,2024,3.0,Gross Production,Onshore
+422,,Assam,July,2024,295.0,Gross Production,Onshore
+423,,Rajasthan,July,2024,154.0,Gross Production,Onshore
+424,,Gujarat,July,2024,88.0,Gross Production,Onshore
+425,,Tamil Nadu,July,2024,89.0,Gross Production,Onshore
+426,,Andhra Pradesh,July,2024,65.0,Gross Production,Onshore
+427,,Tripura,July,2024,99.0,Gross Production,Onshore
+428,,Jharkhand (CBM),July,2024,6.0,Gross Production,Onshore
+429,,Madhya Pradesh (CBM),July,2024,25.0,Gross Production,Onshore
+430,,West Bengal (CBM),July,2024,35.0,Gross Production,Onshore
+431,,Mumbai Off shore,July,2024,1228.0,Gross Production,Offshore
+432,,Gujarat Off shore,July,2024,14.0,Gross Production,Offshore
+433,,Eastern Off shore,July,2024,973.0,Gross Production,Offshore
+434,,Western Off shore,July,2024,5.0,Gross Production,Offshore
+435,,Arunachal Pradesh,July,2024,3.0,Net Production,Onshore
+436,,Assam,July,2024,282.0,Net Production,Onshore
+437,,Rajasthan,July,2024,151.0,Net Production,Onshore
+438,,Gujarat,July,2024,86.0,Net Production,Onshore
+439,,Tamil Nadu,July,2024,88.0,Net Production,Onshore
+440,,Andhra Pradesh,July,2024,61.0,Net Production,Onshore
+441,,Tripura,July,2024,99.0,Net Production,Onshore
+442,,Jharkhand (CBM),July,2024,1.0,Net Production,Onshore
+443,,Madhya Pradesh (CBM),July,2024,25.0,Net Production,Onshore
+444,,West Bengal (CBM),July,2024,34.0,Net Production,Onshore
+445,,Mumbai Off shore,July,2024,1217.0,Net Production,Offshore
+446,,Gujarat Off shore,July,2024,14.0,Net Production,Offshore
+447,,Eastern Off shore,July,2024,964.0,Net Production,Offshore
+448,,Western Off shore,July,2024,5.0,Net Production,Offshore
+618,,Arunachal Pradesh,August,2024,4.0,Gross Production,Onshore
+619,,Assam,August,2024,306.0,Gross Production,Onshore
+620,,Rajasthan,August,2024,153.0,Gross Production,Onshore
+621,,Gujarat,August,2024,87.0,Gross Production,Onshore
+622,,Tamil Nadu,August,2024,88.0,Gross Production,Onshore
+623,,Andhra Pradesh,August,2024,65.0,Gross Production,Onshore
+624,,Tripura,August,2024,101.0,Gross Production,Onshore
+625,,Jharkhand (CBM),August,2024,0.0,Gross Production,Onshore
+626,,Madhya Pradesh (CBM),August,2024,25.0,Gross Production,Onshore
+627,,West Bengal (CBM),August,2024,35.0,Gross Production,Onshore
+628,,Mumbai Off shore,August,2024,1205.0,Gross Production,Offshore
+629,,Gujarat Off shore,August,2024,14.0,Gross Production,Offshore
+630,,Eastern Off shore,August,2024,963.0,Gross Production,Offshore
+631,,Western Off shore,August,2024,1.0,Gross Production,Offshore
+632,,Arunachal Pradesh,August,2024,4.0,Net Production,Onshore
+633,,Assam,August,2024,290.0,Net Production,Onshore
+634,,Rajasthan,August,2024,150.0,Net Production,Onshore
+635,,Gujarat,August,2024,85.0,Net Production,Onshore
+636,,Tamil Nadu,August,2024,88.0,Net Production,Onshore
+637,,Andhra Pradesh,August,2024,62.0,Net Production,Onshore
+638,,Tripura,August,2024,101.0,Net Production,Onshore
+639,,Jharkhand (CBM),August,2024,0.0,Net Production,Onshore
+640,,Madhya Pradesh (CBM),August,2024,25.0,Net Production,Onshore
+641,,West Bengal (CBM),August,2024,35.0,Net Production,Onshore
+642,,Mumbai Off shore,August,2024,1194.0,Net Production,Offshore
+643,,Gujarat Off shore,August,2024,14.0,Net Production,Offshore
+644,,Eastern Off shore,August,2024,951.0,Net Production,Offshore
+645,,Western Off shore,August,2024,1.0,Net Production,Offshore
+646,,Arunachal Pradesh,September,2024,4.0,Gross Production,Onshore
+647,,Assam,September,2024,291.0,Gross Production,Onshore
+648,,Rajasthan,September,2024,140.0,Gross Production,Onshore
+649,,Gujarat,September,2024,85.0,Gross Production,Onshore
+650,,Tamil Nadu,September,2024,78.0,Gross Production,Onshore
+651,,Andhra Pradesh,September,2024,61.0,Gross Production,Onshore
+652,,Tripura,September,2024,101.0,Gross Production,Onshore
+653,,Jharkhand (CBM),September,2024,3.0,Gross Production,Onshore
+654,,Madhya Pradesh (CBM),September,2024,24.0,Gross Production,Onshore
+655,,West Bengal (CBM),September,2024,35.0,Gross Production,Onshore
+656,,Mumbai Off shore,September,2024,1214.0,Gross Production,Offshore
+657,,Gujarat Off shore,September,2024,13.0,Gross Production,Offshore
+658,,Eastern Off shore,September,2024,922.0,Gross Production,Offshore
+659,,Western Off shore,September,2024,5.0,Gross Production,Offshore
+660,,Arunachal Pradesh,September,2024,4.0,Net Production,Onshore
+661,,Assam,September,2024,276.0,Net Production,Onshore
+662,,Rajasthan,September,2024,137.0,Net Production,Onshore
+663,,Gujarat,September,2024,83.0,Net Production,Onshore
+664,,Tamil Nadu,September,2024,78.0,Net Production,Onshore
+665,,Andhra Pradesh,September,2024,58.0,Net Production,Onshore
+666,,Tripura,September,2024,101.0,Net Production,Onshore
+667,,Jharkhand (CBM),September,2024,3.0,Net Production,Onshore
+668,,Madhya Pradesh (CBM),September,2024,24.0,Net Production,Onshore
+669,,West Bengal (CBM),September,2024,34.0,Net Production,Onshore
+670,,Mumbai Off shore,September,2024,1202.0,Net Production,Offshore
+671,,Gujarat Off shore,September,2024,13.0,Net Production,Offshore
+672,,Eastern Off shore,September,2024,917.0,Net Production,Offshore
+673,,Western Off shore,September,2024,5.0,Net Production,Offshore

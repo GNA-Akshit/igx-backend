@@ -1,0 +1,13 @@
+id,sector_name,sector_type
+1,Power,Energy Sector
+2,CGD,Energy Sector
+3,Refinery,Energy Sector
+4,I?C for P/L System,Energy Sector
+5,Agriculture(Tea Plantation),Energy Sector
+6,Industrial,Energy Sector
+7,Manufacturing,Energy Sector
+8,Other/Misc,Energy Sector
+9,Fertilizer,Non Energy Sector
+10,Petrochemical,Non Energy Sector
+11,LPG Shrinkage,Non Energy Sector
+12,Sponge Iron/Steel,Non Energy Sector

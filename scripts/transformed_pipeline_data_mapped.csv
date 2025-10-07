@@ -1,0 +1,37 @@
+nature,length_km,capacity_mmscmd,company,year,file_date
+Operational,11005.0,233.2,GAIL,2025,31.03.2025
+Operational,2815.0,43.0,GSPL,2026,31.03.2025
+Operational,1483.0,85.0,PL,2027,31.03.2025
+Operational,143.0,20.0,IOCL,2028,31.03.2025
+Operational,107.0,2.4,AGCL,2029,31.03.2025
+Operational,304.0,3.5,RGPL,2030,31.03.2025
+Operational,73.0,5.1,GGL,2031,31.03.2025
+Operational,42.0,0.7,DFPCL,2032,31.03.2025
+Operational,24.0,6.0,ONGC,2033,31.03.2025
+Operational,1302.0,0.0,GIGL,2034,31.03.2025
+Operational,0.0,0.0,GTIL,2035,31.03.2025
+Operational,560.0,0.0,Others*,2036,31.03.2025
+Partially commissioned,5064.0,0.0,GAIL,2049,31.03.2025
+Partially commissioned,0.0,0.0,GSPL,2050,31.03.2025
+Partially commissioned,0.0,0.0,PL,2051,31.03.2025
+Partially commissioned,1087.0,0.0,IOCL,2052,31.03.2025
+Partially commissioned,0.0,0.0,AGCL,2053,31.03.2025
+Partially commissioned,0.0,0.0,RGPL,2054,31.03.2025
+Partially commissioned,0.0,0.0,GGL,2055,31.03.2025
+Partially commissioned,0.0,0.0,DFPCL,2056,31.03.2025
+Partially commissioned,0.0,0.0,ONGC,2057,31.03.2025
+Partially commissioned,1302.0,0.0,GIGL,2058,31.03.2025
+Partially commissioned,0.0,0.0,GTIL,2059,31.03.2025
+Partially commissioned,560.0,0.0,Others*,2060,31.03.2025
+Under construction,16069.0,3605.0,GAIL,2073,31.03.2025
+Under construction,2815.0,100.0,GSPL,2074,31.03.2025
+Under construction,1483.0,0.0,PL,2075,31.03.2025
+Under construction,1230.0,409.0,IOCL,2076,31.03.2025
+Under construction,107.0,0.0,AGCL,2077,31.03.2025
+Under construction,304.0,0.0,RGPL,2078,31.03.2025
+Under construction,73.0,0.0,GGL,2079,31.03.2025
+Under construction,42.0,0.0,DFPCL,2080,31.03.2025
+Under construction,24.0,0.0,ONGC,2081,31.03.2025
+Under construction,1302.0,899.0,GIGL,2082,31.03.2025
+Under construction,0.0,220.0,GTIL,2083,31.03.2025
+Under construction,560.0,3961.0,Others*,2084,31.03.2025

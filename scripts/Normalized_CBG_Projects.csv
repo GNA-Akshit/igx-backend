@@ -1,0 +1,61 @@
+type,metric,value,unit,agency,year
+LOIs issued,no of plants,3084.0,No of plants,IOCL,2023
+LOIs issued,no of plants,474.0,No of plants,HPCL,2023
+LOIs issued,no of plants,318.0,No of plants,BPCL,2023
+LOIs issued,no of plants,289.0,No of plants,GAIL,2023
+LOIs issued,no of plants,50.0,No of plants,IGL,2023
+Expected CBG production against LOI issued,Tons per day,22396.0,No of plants,IOCL,2023
+Expected CBG production against LOI issued,Tons per day,2576.0,No of plants,HPCL,2023
+Expected CBG production against LOI issued,Tons per day,1412.0,No of plants,BPCL,2023
+Expected CBG production against LOI issued,Tons per day,1645.0,No of plants,GAIL,2023
+Expected CBG production against LOI issued,Tons per day,201.0,No of plants,IGL,2023
+No. of CBG plants commissioned/Sale initiated,No. of plants,20.0,No of plants,IOCL,2023
+No. of CBG plants commissioned/Sale initiated,No. of plants,4.0,No of plants,HPCL,2023
+No. of CBG plants commissioned/Sale initiated,No. of plants,,No of plants,BPCL,2023
+No. of CBG plants commissioned/Sale initiated,No. of plants,9.0,No of plants,GAIL,2023
+No. of CBG plants commissioned/Sale initiated,No. of plants,3.0,No of plants,IGL,2023
+Start of CBG sale from retail outlet(s),Nos,40.0,No of plants,IOCL,2023
+Start of CBG sale from retail outlet(s),Nos,23.0,No of plants,HPCL,2023
+Start of CBG sale from retail outlet(s),Nos,41.0,No of plants,BPCL,2023
+Start of CBG sale from retail outlet(s),Nos,1.0,No of plants,GAIL,2023
+Start of CBG sale from retail outlet(s),Nos,,No of plants,IGL,2023
+Injection/Supply of CBG in CGD network,GA Nos.,,No of plants,IOCL,2023
+Injection/Supply of CBG in CGD network,GA Nos.,,No of plants,HPCL,2023
+Injection/Supply of CBG in CGD network,GA Nos.,,No of plants,BPCL,2023
+Injection/Supply of CBG in CGD network,GA Nos.,12.0,No of plants,GAIL,2023
+Injection/Supply of CBG in CGD network,GA Nos.,2.0,No of plants,IGL,2023
+Total Sale of CBG (since Sep 2019),Tons,10498.0,No of plants,IOCL,2023
+Total Sale of CBG (since Sep 2019),Tons,1657.0,No of plants,HPCL,2023
+Total Sale of CBG (since Sep 2019),Tons,2322.0,No of plants,BPCL,2023
+Total Sale of CBG (since Sep 2019),Tons,,No of plants,GAIL,2023
+Total Sale of CBG (since Sep 2019),Tons,,No of plants,IGL,2023
+Total Sale of CBG by GAIL under synchronization scheme,Tons,,No of plants,IOCL,2023
+Total Sale of CBG by GAIL under synchronization scheme,Tons,,No of plants,HPCL,2023
+Total Sale of CBG by GAIL under synchronization scheme,Tons,,No of plants,BPCL,2023
+Total Sale of CBG by GAIL under synchronization scheme,Tons,4446.0,No of plants,GAIL,2023
+Total Sale of CBG by GAIL under synchronization scheme,Tons,,No of plants,IGL,2023
+No. of CBG plants commissioned and initiated sale of CBG,no of plants,25.0,No of plants,IOCL,2024
+No. of CBG plants commissioned and initiated sale of CBG,no of plants,7.0,No of plants,HPCL,2024
+No. of CBG plants commissioned and initiated sale of CBG,no of plants,6.0,No of plants,BPCL,2024
+No. of CBG plants commissioned and initiated sale of CBG,no of plants,10.0,No of plants,GAIL,2024
+No. of CBG plants commissioned and initiated sale of CBG,no of plants,5.0,No of plants,IGL,2024
+Start of CBG sale from retail outlet(s),no of plants,76.0,Nos.,IOCL,2024
+Start of CBG sale from retail outlet(s),no of plants,37.0,Nos.,HPCL,2024
+Start of CBG sale from retail outlet(s),no of plants,47.0,Nos.,BPCL,2024
+Start of CBG sale from retail outlet(s),no of plants,1.0,Nos.,GAIL,2024
+Start of CBG sale from retail outlet(s),no of plants,3.0,Nos.,IGL,2024
+Sale of CBG in 2022-23,no of plants,5822.0,Tons,IOCL,2024
+Sale of CBG in 2022-24,no of plants,77.0,Tons,HPCL,2024
+Sale of CBG in 2022-25,no of plants,6.0,Tons,BPCL,2024
+Sale of CBG in 2022-26,no of plants,5322.0,Tons,GAIL,2024
+Sale of CBG in 2022-27,no of plants,,Tons,IGL,2024
+"Sale of CBG in 2023-24 (up to February, 2023)",no of plants,5834.0,Tons,IOCL,2024
+"Sale of CBG in 2023-24 (up to February, 2023)",no of plants,234.0,Tons,HPCL,2024
+"Sale of CBG in 2023-24 (up to February, 2023)",no of plants,49.0,Tons,BPCL,2024
+"Sale of CBG in 2023-24 (up to February, 2023)",no of plants,9156.0,Tons,GAIL,2024
+"Sale of CBG in 2023-24 (up to February, 2023)",no of plants,,Tons,IGL,2024
+Sale of CBG in CGD network,no of plants,,GA Nos,IOCL,2024
+Sale of CBG in CGD network,no of plants,,GA Nos,HPCL,2024
+Sale of CBG in CGD network,no of plants,,GA Nos,BPCL,2024
+Sale of CBG in CGD network,no of plants,25.0,GA Nos,GAIL,2024
+Sale of CBG in CGD network,no of plants,,GA Nos,IGL,2024

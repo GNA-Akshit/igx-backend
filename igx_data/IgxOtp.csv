@@ -1,0 +1,19 @@
+id,email,otp,created_at,is_verified
+1,akshiittyagi@gmail.com,27677,2024-10-29 06:22:35.875268+00:00,False
+2,akshiittyagi@gmail.com,71929,2024-10-29 06:24:14.890143+00:00,False
+3,akshiittyagi@gmail.com,38589,2024-10-29 06:24:15.115757+00:00,False
+4,akshiittyagi@gmail.com,32336,2024-10-29 06:26:05.169850+00:00,False
+5,aksihittyagi@gmail.com,26830,2024-10-29 08:01:17.471607+00:00,False
+6,aksihittyagi@gmail.com,51082,2024-10-29 08:06:34.296546+00:00,True
+7,akshiittyagi77@gmail.com,97365,2024-10-29 08:12:27.863527+00:00,False
+8,akshiittyagi77@gmail.com,76137,2024-10-29 08:21:06.209463+00:00,True
+9,akshit@gna.energy,35108,2024-10-29 11:02:19.899937+00:00,False
+10,akshit@gna.energy,10462,2024-10-29 11:10:07.675378+00:00,False
+11,akshit@gna.energy,94449,2024-10-29 11:15:17.794509+00:00,False
+12,akshiittyagi@gmail.com,73741,2024-10-29 11:17:05.797043+00:00,True
+13,akshit@gna.energy,66580,2024-10-29 11:20:39.880569+00:00,True
+14,akshit@gna.energy,83802,2024-10-29 11:23:22.056593+00:00,True
+15,sanjeev@gna.energy,41732,2024-10-30 10:17:07.332512+00:00,True
+16,sadasdas@gmailc.om,65987,2024-10-30 11:23:46.895374+00:00,False
+17,aksihittyagi@gmail.com,44672,2024-11-16 04:40:04.015688+00:00,False
+18,aksihittyagi@gmail.com,45808,2025-01-01 10:33:18.395889+00:00,False

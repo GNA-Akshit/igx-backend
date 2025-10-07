@@ -1,0 +1,156 @@
+2025-08-27 09:57:22,298 - INFO - Starting automated data pipeline at 2025-08-27 09:57:22.298243
+2025-08-27 09:57:22,298 - INFO - Processing table 1/3: sectoral_consumption
+2025-08-27 09:57:22,299 - INFO - Processing table: sectoral_consumption
+2025-08-27 09:57:22,299 - INFO - Extracting data from sectoral_consumption...
+2025-08-27 09:57:22,483 - INFO - Successfully extracted sectoral_consumption to aws_data/igx/sectoral_consumption.csv
+2025-08-27 09:57:22,495 - INFO - Loaded 480 rows from aws_data/igx/sectoral_consumption.csv
+2025-08-27 09:57:22,501 - INFO - Inserting consumption data...
+2025-08-27 09:57:22,549 - INFO - Cleared existing consumption data
+2025-08-27 09:57:24,318 - INFO - Successfully inserted 480 consumption records
+2025-08-27 09:57:24,320 - INFO - Successfully processed table: sectoral_consumption
+2025-08-27 09:57:24,320 - INFO - Processing table 2/3: lng_import
+2025-08-27 09:57:24,321 - INFO - Processing table: lng_import
+2025-08-27 09:57:24,321 - INFO - Extracting data from lng_import...
+2025-08-27 09:57:24,426 - INFO - Successfully extracted lng_import to aws_data/igx/lng_import.csv
+2025-08-27 09:57:24,443 - INFO - Loaded 161 rows from aws_data/igx/lng_import.csv
+2025-08-27 09:57:24,467 - INFO - Inserting LNG import data...
+2025-08-27 09:57:24,484 - INFO - Cleared existing LNG import data
+2025-08-27 09:57:24,501 - INFO - Successfully inserted 40 LNG import records
+2025-08-27 09:57:24,502 - INFO - Successfully processed table: lng_import
+2025-08-27 09:57:24,502 - INFO - Processing table 3/3: natural_gas_gross_net_production
+2025-08-27 09:57:24,502 - INFO - Processing table: natural_gas_gross_net_production
+2025-08-27 09:57:24,503 - INFO - Extracting data from natural_gas_gross_net_production...
+2025-08-27 09:57:24,720 - INFO - Successfully extracted natural_gas_gross_net_production to aws_data/igx/natural_gas_gross_net_production.csv
+2025-08-27 09:57:24,745 - INFO - Loaded 785 rows from aws_data/igx/natural_gas_gross_net_production.csv
+2025-08-27 09:57:24,747 - INFO - Inserting production data...
+2025-08-27 09:57:24,786 - INFO - Cleared existing production data
+2025-08-27 09:57:27,250 - INFO - Successfully inserted 785 production records
+2025-08-27 09:57:27,251 - INFO - Successfully processed table: natural_gas_gross_net_production
+2025-08-27 09:57:27,252 - INFO - Pipeline completed in 0:00:04.953769
+2025-08-27 09:57:27,258 - INFO - Successfully processed 3/3 tables
+2025-08-27 09:57:27,258 - INFO - Data pipeline completed successfully!
+2025-08-27 09:58:11,014 - INFO - Starting automated data pipeline at 2025-08-27 09:58:11.014362
+2025-08-27 09:58:11,015 - INFO - Processing table 1/3: sectoral_consumption
+2025-08-27 09:58:11,016 - INFO - Processing table: sectoral_consumption
+2025-08-27 09:58:11,018 - INFO - Extracting data from sectoral_consumption...
+2025-08-27 09:58:11,231 - INFO - Successfully extracted sectoral_consumption to aws_data/igx/sectoral_consumption.csv
+2025-08-27 09:58:11,244 - INFO - Loaded 480 rows from aws_data/igx/sectoral_consumption.csv
+2025-08-27 09:58:11,246 - INFO - Inserting consumption data...
+2025-08-27 09:58:11,296 - INFO - Cleared existing consumption data
+2025-08-27 09:58:12,972 - INFO - Successfully inserted 480 consumption records
+2025-08-27 09:58:12,973 - INFO - Successfully processed table: sectoral_consumption
+2025-08-27 09:58:12,973 - INFO - Processing table 2/3: lng_import
+2025-08-27 09:58:12,974 - INFO - Processing table: lng_import
+2025-08-27 09:58:12,974 - INFO - Extracting data from lng_import...
+2025-08-27 09:58:11,583 - INFO - Successfully extracted lng_import to aws_data/igx/lng_import.csv
+2025-08-27 09:58:11,595 - INFO - Loaded 161 rows from aws_data/igx/lng_import.csv
+2025-08-27 09:58:11,606 - INFO - Inserting LNG import data...
+2025-08-27 09:58:11,635 - INFO - Cleared existing LNG import data
+2025-08-27 09:58:11,662 - INFO - Successfully inserted 40 LNG import records
+2025-08-27 09:58:11,662 - INFO - Successfully processed table: lng_import
+2025-08-27 09:58:11,662 - INFO - Processing table 3/3: natural_gas_gross_net_production
+2025-08-27 09:58:11,663 - INFO - Processing table: natural_gas_gross_net_production
+2025-08-27 09:58:11,663 - INFO - Extracting data from natural_gas_gross_net_production...
+2025-08-27 09:58:11,668 - WARNING - Clock skew detected: current tick (1756288691668755) was 1308786 microseconds behind the last generated timestamp (1756288692977541), returned timestamps will be artificially incremented to guarantee monotonicity.
+2025-08-27 09:58:11,878 - INFO - Successfully extracted natural_gas_gross_net_production to aws_data/igx/natural_gas_gross_net_production.csv
+2025-08-27 09:58:11,907 - INFO - Loaded 785 rows from aws_data/igx/natural_gas_gross_net_production.csv
+2025-08-27 09:58:11,909 - INFO - Inserting production data...
+2025-08-27 09:58:11,959 - INFO - Cleared existing production data
+2025-08-27 09:58:14,095 - INFO - Successfully inserted 785 production records
+2025-08-27 09:58:14,096 - INFO - Successfully processed table: natural_gas_gross_net_production
+2025-08-27 09:58:14,097 - INFO - Pipeline completed in 0:00:03.082948
+2025-08-27 09:58:14,098 - INFO - Successfully processed 3/3 tables
+2025-08-27 09:58:14,098 - INFO - Data pipeline completed successfully!
+2025-08-27 10:05:54,403 - INFO - Starting automated data pipeline at 2025-08-27 10:05:54.403045
+2025-08-27 10:05:54,403 - INFO - Processing table 1/3: sectoral_consumption
+2025-08-27 10:05:54,404 - INFO - Processing table: sectoral_consumption
+2025-08-27 10:05:54,404 - INFO - Extracting data from sectoral_consumption...
+2025-08-27 10:05:54,565 - INFO - Successfully extracted sectoral_consumption to aws_data/igx/sectoral_consumption.csv
+2025-08-27 10:05:54,590 - INFO - Loaded 480 rows from aws_data/igx/sectoral_consumption.csv
+2025-08-27 10:05:54,606 - INFO - Inserting consumption data...
+2025-08-27 10:05:54,677 - INFO - Cleared existing consumption data
+2025-08-27 10:05:54,982 - INFO - Successfully inserted 480 consumption records
+2025-08-27 10:05:54,982 - INFO - Successfully processed table: sectoral_consumption
+2025-08-27 10:05:54,982 - INFO - Processing table 2/3: lng_import
+2025-08-27 10:05:54,983 - INFO - Processing table: lng_import
+2025-08-27 10:05:54,983 - INFO - Extracting data from lng_import...
+2025-08-27 10:05:55,106 - INFO - Successfully extracted lng_import to aws_data/igx/lng_import.csv
+2025-08-27 10:05:55,123 - INFO - Loaded 161 rows from aws_data/igx/lng_import.csv
+2025-08-27 10:05:55,151 - INFO - Inserting LNG import data...
+2025-08-27 10:05:55,177 - INFO - Cleared existing LNG import data
+2025-08-27 10:05:55,200 - INFO - Successfully inserted 40 LNG import records
+2025-08-27 10:05:55,200 - INFO - Successfully processed table: lng_import
+2025-08-27 10:05:55,200 - INFO - Processing table 3/3: natural_gas_gross_net_production
+2025-08-27 10:05:55,201 - INFO - Processing table: natural_gas_gross_net_production
+2025-08-27 10:05:55,201 - INFO - Extracting data from natural_gas_gross_net_production...
+2025-08-27 10:05:55,456 - INFO - Successfully extracted natural_gas_gross_net_production to aws_data/igx/natural_gas_gross_net_production.csv
+2025-08-27 10:05:55,469 - INFO - Loaded 785 rows from aws_data/igx/natural_gas_gross_net_production.csv
+2025-08-27 10:05:55,473 - INFO - Inserting production data...
+2025-08-27 10:05:55,551 - INFO - Cleared existing production data
+2025-08-27 10:05:58,271 - INFO - Successfully inserted 785 production records
+2025-08-27 10:05:58,272 - INFO - Successfully processed table: natural_gas_gross_net_production
+2025-08-27 10:05:58,272 - INFO - Pipeline completed in 0:00:03.869795
+2025-08-27 10:05:58,273 - INFO - Successfully processed 3/3 tables
+2025-08-27 10:05:58,273 - INFO - Data pipeline completed successfully!
+2025-10-06 06:38:54,541 - INFO - Starting automated data pipeline at 2025-10-06 06:38:54.541631
+2025-10-06 06:38:54,542 - INFO - Processing table 1/3: sectoral_consumption
+2025-10-06 06:38:54,542 - INFO - Processing table: sectoral_consumption
+2025-10-06 06:38:54,543 - INFO - Extracting data from sectoral_consumption...
+2025-10-06 06:38:54,843 - INFO - Successfully extracted sectoral_consumption to aws_data/igx/sectoral_consumption.csv
+2025-10-06 06:38:54,863 - INFO - Loaded 492 rows from aws_data/igx/sectoral_consumption.csv
+2025-10-06 06:38:54,871 - INFO - Inserting consumption data...
+2025-10-06 06:38:54,910 - INFO - Cleared existing consumption data
+2025-10-06 06:38:56,877 - INFO - Successfully inserted 492 consumption records
+2025-10-06 06:38:56,878 - INFO - Successfully processed table: sectoral_consumption
+2025-10-06 06:38:56,879 - INFO - Processing table 2/3: lng_import
+2025-10-06 06:38:56,879 - INFO - Processing table: lng_import
+2025-10-06 06:38:56,879 - INFO - Extracting data from lng_import...
+2025-10-06 06:38:57,147 - INFO - Successfully extracted lng_import to aws_data/igx/lng_import.csv
+2025-10-06 06:38:57,175 - INFO - Loaded 165 rows from aws_data/igx/lng_import.csv
+2025-10-06 06:38:57,194 - INFO - Inserting LNG import data...
+2025-10-06 06:38:57,208 - INFO - Cleared existing LNG import data
+2025-10-06 06:38:57,225 - INFO - Successfully inserted 41 LNG import records
+2025-10-06 06:38:57,226 - INFO - Successfully processed table: lng_import
+2025-10-06 06:38:57,226 - INFO - Processing table 3/3: natural_gas_gross_net_production
+2025-10-06 06:38:57,226 - INFO - Processing table: natural_gas_gross_net_production
+2025-10-06 06:38:57,227 - INFO - Extracting data from natural_gas_gross_net_production...
+2025-10-06 06:38:57,542 - INFO - Successfully extracted natural_gas_gross_net_production to aws_data/igx/natural_gas_gross_net_production.csv
+2025-10-06 06:38:57,553 - INFO - Loaded 813 rows from aws_data/igx/natural_gas_gross_net_production.csv
+2025-10-06 06:38:57,555 - INFO - Inserting production data...
+2025-10-06 06:38:57,635 - INFO - Cleared existing production data
+2025-10-06 06:39:00,970 - INFO - Successfully inserted 813 production records
+2025-10-06 06:39:00,971 - INFO - Successfully processed table: natural_gas_gross_net_production
+2025-10-06 06:39:00,972 - INFO - Pipeline completed in 0:00:06.430601
+2025-10-06 06:39:00,972 - INFO - Successfully processed 3/3 tables
+2025-10-06 06:39:00,972 - INFO - Data pipeline completed successfully!
+2025-10-06 06:41:17,905 - INFO - Starting automated data pipeline at 2025-10-06 06:41:17.905626
+2025-10-06 06:41:17,906 - INFO - Processing table 1/3: sectoral_consumption
+2025-10-06 06:41:17,906 - INFO - Processing table: sectoral_consumption
+2025-10-06 06:41:17,906 - INFO - Extracting data from sectoral_consumption...
+2025-10-06 06:41:18,151 - INFO - Successfully extracted sectoral_consumption to aws_data/igx/sectoral_consumption.csv
+2025-10-06 06:41:18,177 - INFO - Loaded 492 rows from aws_data/igx/sectoral_consumption.csv
+2025-10-06 06:41:18,184 - INFO - Inserting consumption data...
+2025-10-06 06:41:18,238 - INFO - Cleared existing consumption data
+2025-10-06 06:41:19,976 - INFO - Successfully inserted 492 consumption records
+2025-10-06 06:41:19,977 - INFO - Successfully processed table: sectoral_consumption
+2025-10-06 06:41:19,978 - INFO - Processing table 2/3: lng_import
+2025-10-06 06:41:19,978 - INFO - Processing table: lng_import
+2025-10-06 06:41:19,978 - INFO - Extracting data from lng_import...
+2025-10-06 06:41:20,111 - INFO - Successfully extracted lng_import to aws_data/igx/lng_import.csv
+2025-10-06 06:41:20,133 - INFO - Loaded 165 rows from aws_data/igx/lng_import.csv
+2025-10-06 06:41:20,151 - INFO - Inserting LNG import data...
+2025-10-06 06:41:20,170 - INFO - Cleared existing LNG import data
+2025-10-06 06:41:20,191 - INFO - Successfully inserted 41 LNG import records
+2025-10-06 06:41:20,192 - INFO - Successfully processed table: lng_import
+2025-10-06 06:41:20,193 - INFO - Processing table 3/3: natural_gas_gross_net_production
+2025-10-06 06:41:20,193 - INFO - Processing table: natural_gas_gross_net_production
+2025-10-06 06:41:20,193 - INFO - Extracting data from natural_gas_gross_net_production...
+2025-10-06 06:41:20,450 - INFO - Successfully extracted natural_gas_gross_net_production to aws_data/igx/natural_gas_gross_net_production.csv
+2025-10-06 06:41:20,468 - INFO - Loaded 813 rows from aws_data/igx/natural_gas_gross_net_production.csv
+2025-10-06 06:41:20,469 - INFO - Inserting production data...
+2025-10-06 06:41:20,504 - INFO - Cleared existing production data
+2025-10-06 06:41:23,562 - INFO - Successfully inserted 813 production records
+2025-10-06 06:41:23,563 - INFO - Successfully processed table: natural_gas_gross_net_production
+2025-10-06 06:41:23,563 - INFO - Pipeline completed in 0:00:05.657864
+2025-10-06 06:41:23,563 - INFO - Successfully processed 3/3 tables
+2025-10-06 06:41:23,564 - INFO - Data pipeline completed successfully!
